@@ -108,14 +108,14 @@ function LeadModal({ kind, onClose }: { kind: LeadType; onClose: () => void }) {
 
         {status === "done" ? (
           <div className="py-6 text-center space-y-3">
-            <CheckCircle className="w-12 h-12 text-brand-teal mx-auto" />
+            <CheckCircle className="w-12 h-12 text-moss mx-auto" />
             <p className="font-semibold text-slate-900">Thanks — we've got it.</p>
             <p className="text-sm text-slate-500">
               {kind === "book_call"
                 ? "An adviser will be in touch shortly."
                 : "Check your inbox for the details."}
             </p>
-            <button onClick={onClose} className="mt-2 text-sm font-medium text-brand-blue hover:underline">
+            <button onClick={onClose} className="mt-2 text-sm font-medium text-sky hover:underline">
               Close
             </button>
           </div>
@@ -130,7 +130,7 @@ function LeadModal({ kind, onClose }: { kind: LeadType; onClose: () => void }) {
                     type={f.type}
                     value={values[f.key]}
                     onChange={(e) => setValues((v) => ({ ...v, [f.key]: e.target.value }))}
-                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none text-sm"
+                    className="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 focus:border-ocean focus:ring-2 focus:ring-sky/20 outline-none text-sm"
                   />
                 </div>
               ))}
@@ -146,7 +146,7 @@ function LeadModal({ kind, onClose }: { kind: LeadType; onClose: () => void }) {
             <button
               onClick={submit}
               disabled={status === "loading"}
-              className="w-full mt-5 py-3 bg-brand-blue hover:bg-brand-blue-dark text-white font-semibold rounded-xl transition-colors disabled:opacity-70 flex items-center justify-center gap-2"
+              className="w-full mt-5 py-3 bg-ocean hover:bg-moss text-white font-semibold rounded-xl transition-colors disabled:opacity-70 flex items-center justify-center gap-2"
             >
               {status === "loading" ? <Loader2 className="w-4 h-4 animate-spin" /> : null}
               {cfg.cta}
@@ -181,7 +181,7 @@ export default function LeadCtas() {
       <div className="flex flex-col sm:flex-row flex-wrap gap-3 justify-center">
         <button
           onClick={() => { trackEvent("retail_cta_click", { cta: "book_call" }); setModal("book_call"); }}
-          className="inline-flex items-center justify-center gap-2 bg-white text-brand-blue font-semibold px-7 py-3.5 rounded-xl hover:bg-blue-50 transition-colors shadow-lg"
+          className="inline-flex items-center justify-center gap-2 bg-white text-ocean font-semibold px-7 py-3.5 rounded-xl hover:bg-blue-50 transition-colors shadow-lg"
         >
           <Phone className="w-4 h-4" />
           Book a 10-min call
@@ -195,7 +195,7 @@ export default function LeadCtas() {
         </button>
         <button
           onClick={openStarted}
-          className="inline-flex items-center justify-center gap-2 bg-brand-teal hover:bg-brand-teal-dark text-white font-semibold px-7 py-3.5 rounded-xl transition-colors shadow-lg"
+          className="inline-flex items-center justify-center gap-2 bg-moss hover:bg-moss-dark text-white font-semibold px-7 py-3.5 rounded-xl transition-colors shadow-lg"
         >
           Get started
           <ArrowRight className="w-4 h-4" />

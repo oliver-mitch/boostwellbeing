@@ -122,7 +122,7 @@ export default function HomePage() {
                 href="/contact"
                 eventName="cta_click"
                 eventParams={{ label: 'get_free_consultation', section: 'hero' }}
-                className="group inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue-dark text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
+                className="group inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
               >
                 Get Your Free Consultation
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -155,7 +155,7 @@ export default function HomePage() {
                   >
                     <path
                       d="M13.3 4L6 11.3 2.7 8"
-                      stroke="#21B1A6"
+                      stroke="#14DDC0"
                       strokeWidth="2"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -188,8 +188,8 @@ export default function HomePage() {
 
             <div className="grid lg:grid-cols-3 gap-8">
               <ScrollReveal delay={0.1}>
-                <div className="bg-gradient-to-br from-brand-blue/5 to-white p-8 rounded-2xl border border-slate-200 shadow-sm h-full">
-                  <div className="w-14 h-14 bg-brand-blue rounded-2xl flex items-center justify-center mb-5 shadow-lg">
+                <div className="bg-gradient-to-br from-ocean/5 to-white p-8 rounded-2xl border border-slate-200 shadow-sm h-full">
+                  <div className="w-14 h-14 bg-ocean rounded-2xl flex items-center justify-center mb-5 shadow-lg">
                     <MessageSquare className="w-7 h-7 text-white" />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900 mb-3">Plain Language</h3>
@@ -200,8 +200,8 @@ export default function HomePage() {
               </ScrollReveal>
 
               <ScrollReveal delay={0.2}>
-                <div className="bg-gradient-to-br from-brand-blue/5 to-white p-8 rounded-2xl border border-slate-200 shadow-sm h-full">
-                  <div className="w-14 h-14 bg-brand-teal rounded-2xl flex items-center justify-center mb-5 shadow-lg">
+                <div className="bg-gradient-to-br from-ocean/5 to-white p-8 rounded-2xl border border-slate-200 shadow-sm h-full">
+                  <div className="w-14 h-14 bg-moss rounded-2xl flex items-center justify-center mb-5 shadow-lg">
                     <Users className="w-7 h-7 text-white" />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900 mb-3">Personal Service</h3>
@@ -212,8 +212,8 @@ export default function HomePage() {
               </ScrollReveal>
 
               <ScrollReveal delay={0.3}>
-                <div className="bg-gradient-to-br from-brand-blue/5 to-white p-8 rounded-2xl border border-slate-200 shadow-sm h-full">
-                  <div className="w-14 h-14 bg-brand-dark rounded-2xl flex items-center justify-center mb-5 shadow-lg">
+                <div className="bg-gradient-to-br from-sky/5 to-white p-8 rounded-2xl border border-slate-200 shadow-sm h-full">
+                  <div className="w-14 h-14 bg-sky rounded-2xl flex items-center justify-center mb-5 shadow-lg">
                     <Heart className="w-7 h-7 text-white" />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900 mb-3">Beyond the Policy</h3>
@@ -245,25 +245,25 @@ export default function HomePage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto mb-12">
             <ScrollReveal delay={0}>
               <div className="text-center bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-                <AnimatedCounter value="68%" className="text-4xl font-bold text-brand-blue mb-1" />
+                <AnimatedCounter value="68%" className="text-4xl font-bold text-ocean mb-1" />
                 <div className="text-sm text-slate-600">of all NZ health insurance claims</div>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.1}>
               <div className="text-center bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-                <AnimatedCounter value="94c" className="text-4xl font-bold text-brand-blue mb-1" delay={0.1} />
+                <AnimatedCounter value="94c" className="text-4xl font-bold text-ocean mb-1" delay={0.1} />
                 <div className="text-sm text-slate-600">per dollar paid in claims</div>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.2}>
               <div className="text-center bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-                <AnimatedCounter value="50%" className="text-4xl font-bold text-brand-blue mb-1" delay={0.2} />
+                <AnimatedCounter value="50%" className="text-4xl font-bold text-ocean mb-1" delay={0.2} />
                 <div className="text-sm text-slate-600">less time on waiting lists</div>
               </div>
             </ScrollReveal>
             <ScrollReveal delay={0.3}>
               <div className="text-center bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
-                <AnimatedCounter value="5+" className="text-4xl font-bold text-brand-blue mb-1" delay={0.3} />
+                <AnimatedCounter value="5+" className="text-4xl font-bold text-ocean mb-1" delay={0.3} />
                 <div className="text-sm text-slate-600">employees to get started</div>
               </div>
             </ScrollReveal>
@@ -274,15 +274,15 @@ export default function HomePage() {
             <div className="max-w-3xl mx-auto bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-blue mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
                   <p className="text-slate-700"><strong>Cut waiting times in half</strong> — employees with health insurance spend less than half the time on elective surgery waiting lists</p>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-teal mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-moss mt-1 flex-shrink-0" />
                   <p className="text-slate-700"><strong>Attract &amp; retain talent</strong> — Southern Cross signals genuine investment in your people and becomes a benefit they don&apos;t give up lightly</p>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-dark mt-1 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-sky mt-1 flex-shrink-0" />
                   <p className="text-slate-700"><strong>Predictable costs</strong> — group scheme pricing gives better value than individual plans with transparent premiums you can budget around</p>
                 </div>
               </div>
@@ -297,7 +297,7 @@ export default function HomePage() {
 
       {/* What Does It Cost — moved up per spec */}
       <section className="relative py-24 bg-white overflow-hidden">
-        <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(circle, #4D90DE 1px, transparent 1px)', backgroundSize: '24px 24px' }} />
+        <div className="absolute inset-0 opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(circle, #09436E 1px, transparent 1px)', backgroundSize: '24px 24px' }} />
         <div className="relative container mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-12">
@@ -323,11 +323,11 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.2}>
-              <div className="bg-gradient-to-br from-brand-blue/5 to-white p-8 rounded-2xl border-2 border-brand-blue/30 text-center relative h-full">
-                <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-blue text-white text-xs font-bold px-3 py-1 rounded-full">
+              <div className="bg-gradient-to-br from-ocean/5 to-white p-8 rounded-2xl border-2 border-ocean/30 text-center relative h-full">
+                <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-ocean text-white text-xs font-bold px-3 py-1 rounded-full">
                   Most Popular
                 </div>
-                <p className="text-sm font-semibold text-brand-blue uppercase tracking-wider mb-2">Comprehensive</p>
+                <p className="text-sm font-semibold text-ocean uppercase tracking-wider mb-2">Comprehensive</p>
                 <p className="text-4xl font-bold text-slate-900 mb-1">~$25</p>
                 <p className="text-slate-600 mb-4">per person / week</p>
                 <p className="text-sm text-slate-700">
@@ -364,7 +364,7 @@ export default function HomePage() {
               href="/group-health#calculator"
               eventName="cta_click"
               eventParams={{ label: 'try_cost_estimator', section: 'pricing' }}
-              className="inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue-dark text-white px-8 py-4 rounded-lg font-semibold transition-all"
+              className="inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-8 py-4 rounded-lg font-semibold transition-all"
             >
               Try the Cost Estimator
               <ArrowRight className="w-5 h-5" />
@@ -389,9 +389,9 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto mb-12">
             <ScrollReveal delay={0.1}>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-brand-blue/20 h-full">
+              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-ocean/20 h-full">
                 <div className="flex items-center gap-3 mb-4">
-                  <Building2 className="w-8 h-8 text-brand-blue" />
+                  <Building2 className="w-8 h-8 text-ocean" />
                   <div>
                     <h3 className="text-2xl font-bold text-slate-900">ORIX New Zealand</h3>
                     <p className="text-slate-600">Financial Services</p>
@@ -411,11 +411,11 @@ export default function HomePage() {
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-brand-blue mt-1 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
                     <span className="text-slate-700">90 staff across four offices covered</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-brand-blue mt-1 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
                     <span className="text-slate-700">Improved engagement and lower turnover</span>
                   </div>
                 </div>
@@ -423,16 +423,16 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.2}>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-brand-teal/20 h-full">
+              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-moss/20 h-full">
                 <div className="flex items-center gap-3 mb-4">
-                  <Building2 className="w-8 h-8 text-brand-blue" />
+                  <Building2 className="w-8 h-8 text-ocean" />
                   <div>
                     <h3 className="text-2xl font-bold text-slate-900">Beca</h3>
                     <p className="text-slate-600">Engineering &amp; Professional Services</p>
                   </div>
                 </div>
-                <div className="bg-brand-teal/5 p-4 rounded-lg mb-4">
-                  <p className="text-2xl font-bold text-brand-blue mb-1">&ldquo;A true partner&rdquo;</p>
+                <div className="bg-moss/5 p-4 rounded-lg mb-4">
+                  <p className="text-2xl font-bold text-ocean mb-1">&ldquo;A true partner&rdquo;</p>
                   <p className="text-sm text-slate-700">— Chloe Stewart Tyson</p>
                 </div>
                 <p className="text-slate-700 leading-relaxed mb-4">
@@ -440,11 +440,11 @@ export default function HomePage() {
                 </p>
                 <div className="space-y-2">
                   <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-brand-blue mt-1 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
                     <span className="text-slate-700">Immediate specialist care when needed</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-brand-blue mt-1 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
                     <span className="text-slate-700">Improved talent attraction and loyalty</span>
                   </div>
                 </div>
@@ -452,25 +452,25 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.3}>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-brand-dark/20 h-full">
+              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-sky/20 h-full">
                 <div className="flex items-center gap-3 mb-4">
-                  <Building2 className="w-8 h-8 text-brand-blue" />
+                  <Building2 className="w-8 h-8 text-sky" />
                   <div>
                     <h3 className="text-2xl font-bold text-slate-900">Ravensdown</h3>
                     <p className="text-slate-600">Agriculture &amp; Fertiliser</p>
                   </div>
                 </div>
-                <div className="bg-brand-dark/5 p-4 rounded-lg mb-4">
-                  <p className="text-2xl font-bold text-brand-blue mb-1">600+ employees</p>
+                <div className="bg-sky/5 p-4 rounded-lg mb-4">
+                  <p className="text-2xl font-bold text-sky mb-1">600+ employees</p>
                   <p className="text-sm text-slate-700">Fully subsidised coverage including families</p>
                 </div>
                 <div className="space-y-2">
                   <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-brand-blue mt-1 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-sky mt-1 flex-shrink-0" />
                     <span className="text-slate-700">Strong retention in competitive market</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-brand-blue mt-1 flex-shrink-0" />
+                    <CheckCircle className="w-5 h-5 text-sky mt-1 flex-shrink-0" />
                     <span className="text-slate-700">&ldquo;A benefit you don&apos;t give up lightly&rdquo; — Tracey Paterson, GM HR</span>
                   </div>
                 </div>
@@ -500,9 +500,9 @@ export default function HomePage() {
 
           <div className="max-w-5xl mx-auto space-y-8">
             <ScrollReveal delay={0.1}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-brand-blue/20">
+              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-ocean/20">
                 <div className="flex items-start gap-6">
-                  <div className="w-16 h-16 bg-brand-blue rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
+                  <div className="w-16 h-16 bg-ocean rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">1</span>
                   </div>
                   <div className="flex-1">
@@ -511,7 +511,7 @@ export default function HomePage() {
                       We learn about your workforce, budget, and goals. No obligation, no pressure — just a clear picture of your options.
                     </p>
                     <div className="flex items-center gap-2 text-slate-600 mt-3">
-                      <div className="w-2 h-2 bg-brand-blue rounded-full"></div>
+                      <div className="w-2 h-2 bg-ocean rounded-full"></div>
                       <span className="font-semibold">30-minute call</span>
                     </div>
                   </div>
@@ -520,9 +520,9 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.15}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-brand-teal/20">
+              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-moss/20">
                 <div className="flex items-start gap-6">
-                  <div className="w-16 h-16 bg-brand-teal rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
+                  <div className="w-16 h-16 bg-moss rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">2</span>
                   </div>
                   <div className="flex-1">
@@ -531,7 +531,7 @@ export default function HomePage() {
                       We design a Southern Cross scheme that fits your team — coverage levels, budget, and possible cover for pre-existing conditions.
                     </p>
                     <div className="flex items-center gap-2 text-slate-600 mt-3">
-                      <div className="w-2 h-2 bg-brand-teal/50 rounded-full"></div>
+                      <div className="w-2 h-2 bg-moss/50 rounded-full"></div>
                       <span className="font-semibold">2-3 days</span>
                     </div>
                   </div>
@@ -540,9 +540,9 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.2}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-brand-dark/20">
+              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-sky/20">
                 <div className="flex items-start gap-6">
-                  <div className="w-16 h-16 bg-brand-dark rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
+                  <div className="w-16 h-16 bg-sky rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">3</span>
                   </div>
                   <div className="flex-1">
@@ -551,7 +551,7 @@ export default function HomePage() {
                       We handle employee communications and digital enrolment. Your team signs up, and cover begins.
                     </p>
                     <div className="flex items-center gap-2 text-slate-600 mt-3">
-                      <div className="w-2 h-2 bg-brand-dark/50 rounded-full"></div>
+                      <div className="w-2 h-2 bg-sky/50 rounded-full"></div>
                       <span className="font-semibold">1-2 days</span>
                     </div>
                   </div>
@@ -560,9 +560,9 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.25}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-brand-dark/20">
+              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-ocean/20">
                 <div className="flex items-start gap-6">
-                  <div className="w-16 h-16 bg-brand-dark rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
+                  <div className="w-16 h-16 bg-ocean rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">4</span>
                   </div>
                   <div className="flex-1">
@@ -571,7 +571,7 @@ export default function HomePage() {
                       We stay involved — helping with new starters, renewals, and connecting you to BeingWellPlus wellbeing resources.
                     </p>
                     <div className="flex items-center gap-2 text-slate-600 mt-3">
-                      <div className="w-2 h-2 bg-brand-dark rounded-full"></div>
+                      <div className="w-2 h-2 bg-ocean rounded-full"></div>
                       <span className="font-semibold">Ongoing</span>
                     </div>
                   </div>
@@ -586,7 +586,7 @@ export default function HomePage() {
                 href="/contact"
                 eventName="cta_click"
                 eventParams={{ label: 'get_free_consultation', section: 'how_it_works' }}
-                className="inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue-dark text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-xl transition-all"
+                className="inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-xl transition-all"
               >
                 Get Your Free Consultation
                 <PhoneCall className="w-5 h-5" />
@@ -636,7 +636,7 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.25}>
-              <div className="bg-white p-8 rounded-2xl border-2 border-brand-blue/20 shadow-sm">
+              <div className="bg-white p-8 rounded-2xl border-2 border-ocean/20 shadow-sm">
                 <h3 className="text-xl font-bold text-slate-900 mb-3">Why work with BoostWellbeing instead of going to Southern Cross directly?</h3>
                 <p className="text-slate-700 leading-relaxed">
                   You absolutely can go direct. But most businesses that do end up with a policy nobody uses. We translate insurance into plain language, help you pick the right plan, handle all the employee communications and onboarding, and stay involved so your scheme actually delivers value.
@@ -648,7 +648,7 @@ export default function HomePage() {
       </section>
 
       {/* Final CTA */}
-      <section className="relative py-24 bg-brand-blue">
+      <section className="relative py-24 bg-ocean">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
@@ -662,7 +662,7 @@ export default function HomePage() {
               href="/contact"
               eventName="cta_click"
               eventParams={{ label: 'schedule_free_consultation', section: 'final_cta' }}
-              className="inline-flex items-center gap-3 bg-white text-brand-blue px-12 py-6 rounded-lg font-bold text-xl hover:bg-brand-blue/10 hover:text-white transition-all shadow-2xl"
+              className="inline-flex items-center gap-3 bg-white text-ocean px-12 py-6 rounded-lg font-bold text-xl hover:bg-ocean/10 hover:text-white transition-all shadow-2xl"
             >
               Schedule Your Free Consultation
               <ArrowRight className="w-6 h-6" />

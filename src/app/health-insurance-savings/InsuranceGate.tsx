@@ -20,7 +20,7 @@ function Panel({
       <h3 className="text-xl font-bold text-slate-900">{heading}</h3>
       <p className="text-slate-600 leading-relaxed">{body}</p>
       <div className="pt-2">
-        <div className="bg-brand-blue rounded-2xl p-6 space-y-4">
+        <div className="bg-ocean rounded-2xl p-6 space-y-4">
           <p className="text-blue-100 text-sm">
             Book a quick call, get the details by email, or get started — an adviser handles the rest.
           </p>
@@ -65,24 +65,24 @@ export default function InsuranceGate() {
               onClick={() => handleSelect(value)}
               className={`w-full flex items-center justify-between gap-4 px-5 py-4 rounded-xl border-2 font-medium text-left transition-all ${
                 selected === value
-                  ? "border-brand-blue bg-brand-blue/5 text-brand-blue"
-                  : "border-slate-200 text-slate-700 hover:border-brand-blue/40 hover:bg-slate-50"
+                  ? "border-ocean bg-ocean/5 text-ocean"
+                  : "border-slate-200 text-slate-700 hover:border-ocean/40 hover:bg-slate-50"
               }`}
             >
               <span className="flex items-center gap-3">
                 <span
                   className={`w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 ${
-                    selected === value ? "bg-brand-blue/10" : "bg-slate-100"
+                    selected === value ? "bg-ocean/10" : "bg-slate-100"
                   }`}
                 >
                   <Icon
-                    className={`w-5 h-5 ${selected === value ? "text-brand-blue" : "text-slate-500"}`}
+                    className={`w-5 h-5 ${selected === value ? "text-ocean" : "text-slate-500"}`}
                   />
                 </span>
                 {label}
               </span>
               <ChevronRight
-                className={`w-4 h-4 flex-shrink-0 ${selected === value ? "text-brand-blue" : "text-slate-400"}`}
+                className={`w-4 h-4 flex-shrink-0 ${selected === value ? "text-ocean" : "text-slate-400"}`}
               />
             </button>
           ))}

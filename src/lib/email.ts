@@ -20,7 +20,7 @@ function fromAddress(): string {
 
 const EMAIL_SHELL_STYLE = "font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 600px; margin: 0 auto; padding: 40px 20px;";
 const CARD_STYLE = 'background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 32px;';
-const BUTTON_STYLE = 'background: #4D90DE; color: #ffffff; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-size: 16px; font-weight: 600; display: inline-block;';
+const BUTTON_STYLE = 'background: #09436E; color: #ffffff; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-size: 16px; font-weight: 600; display: inline-block;';
 
 // Where landing-page lead notifications are sent. Override with LEADS_NOTIFY_EMAIL.
 const LEADS_NOTIFY_EMAIL = process.env.LEADS_NOTIFY_EMAIL || 'oliver@eighty8.co.nz';
@@ -53,16 +53,16 @@ export async function sendRetailSavingEmail(
       html: `
         <div style="${EMAIL_SHELL_STYLE}">
           <div style="text-align: center; margin-bottom: 32px;">
-            <h1 style="color: #0F172A; font-size: 24px; margin: 0;">
-              <span style="color: #4D90DE;">Boost</span>Wellbeing
+            <h1 style="color: #09436E; font-size: 24px; margin: 0;">
+              <span style="color: #09436E;">Boost</span>Wellbeing
             </h1>
           </div>
           <div style="${CARD_STYLE}">
-            <h2 style="color: #0F172A; font-size: 20px; margin: 0 0 16px;">Your estimated saving</h2>
+            <h2 style="color: #09436E; font-size: 20px; margin: 0 0 16px;">Your estimated saving</h2>
             <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 24px;">Hi${name ? ` ${name}` : ''},</p>
             <div style="text-align: center; background: #f0fdfa; border: 1px solid #99f6e4; border-radius: 12px; padding: 24px; margin: 0 0 24px;">
               <p style="color: #64748b; font-size: 14px; margin: 0 0 4px;">Estimated annual saving</p>
-              <p style="color: #21B1A6; font-size: 40px; font-weight: 700; margin: 0;">${nzd(s.annualSaving)}</p>
+              <p style="color: #14DDC0; font-size: 40px; font-weight: 700; margin: 0;">${nzd(s.annualSaving)}</p>
               <p style="color: #64748b; font-size: 14px; margin: 4px 0 0;">about ${nzd(s.monthlySaving)} / month</p>
             </div>
             <table style="width: 100%; font-size: 14px; color: #475569; border-collapse: collapse;">
@@ -115,7 +115,7 @@ export async function sendRetailLeadNotification(lead: {
       html: `
         <div style="${EMAIL_SHELL_STYLE}">
           <div style="${CARD_STYLE}">
-            <h2 style="color: #0F172A; font-size: 18px; margin: 0 0 16px;">New retail savings lead</h2>
+            <h2 style="color: #09436E; font-size: 18px; margin: 0 0 16px;">New retail savings lead</h2>
             <table style="width: 100%; font-size: 14px; color: #475569; border-collapse: collapse;">
               <tr><td style="padding: 6px 0;">Type</td><td style="padding: 6px 0; text-align: right; font-weight: 600;">${labels[lead.leadType] ?? lead.leadType}</td></tr>
               <tr><td style="padding: 6px 0;">Name</td><td style="padding: 6px 0; text-align: right; font-weight: 600;">${lead.name || '—'}</td></tr>
@@ -180,7 +180,7 @@ The saving is the difference between the Nil-excess and $500-excess premium on t
 
 Prefer I didn't follow up? Just reply and let me know.`;
 
-  const html = `<div style="font-family: Inter, Arial, Helvetica, sans-serif; font-size: 15px; color: #0F172A; line-height: 1.55; max-width: 600px;">
+  const html = `<div style="font-family: Inter, Arial, Helvetica, sans-serif; font-size: 15px; color: #09436E; line-height: 1.55; max-width: 600px;">
 <p>Hi ${greeting},</p>
 
 <p>Thanks for putting your hand up on Facebook. Here's how it works — it's simpler than it sounds.</p>
@@ -189,7 +189,7 @@ Prefer I didn't follow up? Just reply and let me know.`;
 
 <p>How much you save depends on where you're starting from, so the one thing I need to know is which of these is you:</p>
 
-<p><strong>Already with Southern Cross</strong> — the easy one. We move you to the $500-excess version of your plan, you keep the exact same cover, and pocket the difference. The calculator shows it in seconds: <a href="https://boostwellbeing.co.nz/southern-cross-savings#calculator" style="color:#4D90DE;">boostwellbeing.co.nz/southern-cross-savings</a></p>
+<p><strong>Already with Southern Cross</strong> — the easy one. We move you to the $500-excess version of your plan, you keep the exact same cover, and pocket the difference. The calculator shows it in seconds: <a href="https://boostwellbeing.co.nz/southern-cross-savings#calculator" style="color:#4EB9DC;">boostwellbeing.co.nz/southern-cross-savings</a></p>
 
 <p><strong>With another insurer</strong> — we can look at moving you across, but your saving depends on what you're paying now, and we'll check pre-existing conditions and stand-downs carefully before anything changes, so you don't lose cover you already rely on. A quick chat is the best way to see your real number.</p>
 
@@ -200,7 +200,7 @@ Prefer I didn't follow up? Just reply and let me know.`;
 <p>Cheers,<br>
 Ollie<br>
 BoostWellbeing — same cover, lower premium<br>
-021 720 710 · <a href="https://boostwellbeing.co.nz" style="color:#4D90DE;">boostwellbeing.co.nz</a></p>
+021 720 710 · <a href="https://boostwellbeing.co.nz" style="color:#4EB9DC;">boostwellbeing.co.nz</a></p>
 
 <p>P.S. The figure in our ad is what my family saved (2 adults, 2 kids) — your saving depends on your situation, so use the calculator or call us now to find yours.</p>
 
@@ -247,12 +247,12 @@ export async function sendPasswordResetEmail(
       html: `
         <div style="${EMAIL_SHELL_STYLE}">
           <div style="text-align: center; margin-bottom: 32px;">
-            <h1 style="color: #0F172A; font-size: 24px; margin: 0;">
-              <span style="color: #4D90DE;">Boost</span>Wellbeing
+            <h1 style="color: #09436E; font-size: 24px; margin: 0;">
+              <span style="color: #09436E;">Boost</span>Wellbeing
             </h1>
           </div>
           <div style="${CARD_STYLE}">
-            <h2 style="color: #0F172A; font-size: 20px; margin: 0 0 16px;">Reset your password</h2>
+            <h2 style="color: #09436E; font-size: 20px; margin: 0 0 16px;">Reset your password</h2>
             <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 16px;">Hi${userName ? ` ${userName}` : ''},</p>
             <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 24px;">
               We received a request to reset your BoostWellbeing password. Click the button below to choose a new one.
@@ -266,7 +266,7 @@ export async function sendPasswordResetEmail(
             <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0;" />
             <p style="color: #94a3b8; font-size: 12px; margin: 0;">
               If the button doesn't work, copy and paste this link into your browser:<br />
-              <a href="${resetUrl}" style="color: #4D90DE; word-break: break-all;">${resetUrl}</a>
+              <a href="${resetUrl}" style="color: #4EB9DC; word-break: break-all;">${resetUrl}</a>
             </p>
           </div>
         </div>
@@ -298,12 +298,12 @@ export async function sendInviteEmail(
       html: `
         <div style="${EMAIL_SHELL_STYLE}">
           <div style="text-align: center; margin-bottom: 32px;">
-            <h1 style="color: #0F172A; font-size: 24px; margin: 0;">
-              <span style="color: #4D90DE;">Boost</span>Wellbeing
+            <h1 style="color: #09436E; font-size: 24px; margin: 0;">
+              <span style="color: #09436E;">Boost</span>Wellbeing
             </h1>
           </div>
           <div style="${CARD_STYLE}">
-            <h2 style="color: #0F172A; font-size: 20px; margin: 0 0 16px;">You're invited</h2>
+            <h2 style="color: #09436E; font-size: 20px; margin: 0 0 16px;">You're invited</h2>
             <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 16px;">
               ${companyName ? `${companyName} has been set up with a` : 'You\'ve been invited to create a'} BoostWellbeing client portal account.
             </p>
@@ -319,7 +319,7 @@ export async function sendInviteEmail(
             <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 24px 0;" />
             <p style="color: #94a3b8; font-size: 12px; margin: 0;">
               If the button doesn't work, copy and paste this link into your browser:<br />
-              <a href="${inviteUrl}" style="color: #4D90DE; word-break: break-all;">${inviteUrl}</a>
+              <a href="${inviteUrl}" style="color: #4EB9DC; word-break: break-all;">${inviteUrl}</a>
             </p>
           </div>
         </div>

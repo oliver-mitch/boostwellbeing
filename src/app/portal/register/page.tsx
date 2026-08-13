@@ -95,7 +95,7 @@ function RegisterForm() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
         <div className="text-center">
-          <div className="w-16 h-16 border-4 border-brand-blue border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+          <div className="w-16 h-16 border-4 border-ocean border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-white">Validating invitation...</p>
         </div>
       </div>
@@ -114,7 +114,7 @@ function RegisterForm() {
             <p className="text-slate-600 mb-4">
               Your account has been created. You&apos;ll be redirected to the login page shortly.
             </p>
-            <Link href="/portal/login" className="inline-block bg-brand-blue text-white px-6 py-2 rounded-lg hover:bg-brand-blue-dark">
+            <Link href="/portal/login" className="inline-block bg-ocean text-white px-6 py-2 rounded-lg hover:bg-moss">
               Go to Login
             </Link>
           </div>
@@ -133,7 +133,7 @@ function RegisterForm() {
             </div>
             <h2 className="text-2xl font-bold text-slate-900 mb-2">Invalid Invitation</h2>
             <p className="text-slate-600 mb-4">{error}</p>
-            <Link href="/portal/login" className="text-brand-blue hover:underline">Go to Login</Link>
+            <Link href="/portal/login" className="text-sky hover:underline">Go to Login</Link>
           </div>
         </div>
       </div>
@@ -145,11 +145,11 @@ function RegisterForm() {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center gap-3 mb-4">
-            <div className="w-12 h-12 bg-brand-blue rounded-lg flex items-center justify-center shadow-lg">
+            <div className="w-12 h-12 bg-ocean rounded-lg flex items-center justify-center shadow-lg">
               <Shield className="w-7 h-7 text-white" />
             </div>
             <span className="text-3xl font-bold text-white">
-              <span className="text-brand-blue">Boost</span>Wellbeing
+              <span className="text-ocean">Boost</span>Wellbeing
             </span>
           </Link>
           <h1 className="text-2xl font-bold text-white mb-2">Create Your Account</h1>
@@ -161,7 +161,7 @@ function RegisterForm() {
             <p className="text-sm text-blue-800">
               <strong>Invitation for:</strong><br />
               {inviteData?.email}<br />
-              {inviteData?.company_name && <span className="text-brand-blue">{inviteData.company_name}</span>}
+              {inviteData?.company_name && <span className="text-ocean">{inviteData.company_name}</span>}
             </p>
           </div>
 
@@ -174,7 +174,7 @@ function RegisterForm() {
                   id="name" type="text" required
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-sky focus:border-transparent"
                   placeholder="Jane Smith"
                 />
               </div>
@@ -214,7 +214,7 @@ function RegisterForm() {
                   id="password" type="password" required minLength={8}
                   value={formData.password}
                   onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-sky focus:border-transparent"
                   placeholder="Min. 8 characters"
                 />
               </div>
@@ -228,7 +228,7 @@ function RegisterForm() {
                   id="confirmPassword" type="password" required
                   value={formData.confirmPassword}
                   onChange={(e) => setFormData({ ...formData, confirmPassword: e.target.value })}
-                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-brand-blue focus:border-transparent"
+                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-sky focus:border-transparent"
                   placeholder="Confirm your password"
                 />
               </div>
@@ -240,7 +240,7 @@ function RegisterForm() {
 
             <button
               type="submit" disabled={submitting}
-              className="w-full bg-brand-blue hover:bg-brand-blue-dark text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
+              className="w-full bg-ocean hover:bg-moss text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
             >
               {submitting ? 'Creating Account...' : 'Create Account'}
             </button>
@@ -249,7 +249,7 @@ function RegisterForm() {
           <div className="mt-6 text-center text-sm text-slate-600">
             <p>
               Already have an account?{' '}
-              <Link href="/portal/login" className="text-brand-blue hover:underline">Sign in</Link>
+              <Link href="/portal/login" className="text-sky hover:underline">Sign in</Link>
             </p>
           </div>
         </div>
@@ -263,7 +263,7 @@ export default function RegisterPage() {
     <Suspense fallback={
       <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
         <div className="text-center">
-          <div className="w-16 h-16 border-4 border-brand-blue border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+          <div className="w-16 h-16 border-4 border-ocean border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-white">Loading...</p>
         </div>
       </div>

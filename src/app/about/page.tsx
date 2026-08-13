@@ -49,17 +49,17 @@ export default function AboutPage() {
             <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
               <div className="grid lg:grid-cols-3 gap-8 p-8">
                 <div className="lg:col-span-1">
-                  <div className="w-48 h-48 bg-brand-blue rounded-2xl flex items-center justify-center mx-auto shadow-xl">
+                  <div className="w-48 h-48 bg-ocean rounded-2xl flex items-center justify-center mx-auto shadow-xl">
                     <Users className="w-24 h-24 text-white" />
                   </div>
                   <div className="text-center mt-6">
                     <h3 className="text-2xl font-bold text-slate-900">Oliver Mitch</h3>
-                    <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-brand-blue">Boost</span>Wellbeing</p>
+                    <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-ocean">Boost</span>Wellbeing</p>
                     <div className="flex flex-col items-center gap-2 mt-4">
-                      <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-brand-blue hover:text-brand-blue-dark transition-colors">
+                      <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">
                         <Phone className="w-4 h-4" /> 021 720 710
                       </a>
-                      <a href="mailto:contact@boostwellbeing.co.nz" className="inline-flex items-center gap-2 text-sm text-brand-blue hover:text-brand-blue-dark transition-colors">
+                      <a href="mailto:contact@boostwellbeing.co.nz" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">
                         <Mail className="w-4 h-4" /> contact@boostwellbeing.co.nz
                       </a>
                     </div>
@@ -85,17 +85,17 @@ export default function AboutPage() {
             <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
               <div className="grid lg:grid-cols-3 gap-8 p-8">
                 <div className="lg:col-span-1">
-                  <div className="w-48 h-48 bg-brand-teal rounded-2xl flex items-center justify-center mx-auto shadow-xl">
+                  <div className="w-48 h-48 bg-moss rounded-2xl flex items-center justify-center mx-auto shadow-xl">
                     <Heart className="w-24 h-24 text-white" />
                   </div>
                   <div className="text-center mt-6">
                     <h3 className="text-2xl font-bold text-slate-900">Ashley Griffiths</h3>
-                    <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-brand-blue">Boost</span>Wellbeing</p>
+                    <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-ocean">Boost</span>Wellbeing</p>
                     <div className="flex flex-col items-center gap-2 mt-4">
-                      <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-brand-teal hover:text-brand-teal-dark transition-colors">
+                      <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">
                         <Phone className="w-4 h-4" /> 021 720 710
                       </a>
-                      <a href="mailto:contact@boostwellbeing.co.nz" className="inline-flex items-center gap-2 text-sm text-brand-teal hover:text-brand-teal-dark transition-colors">
+                      <a href="mailto:contact@boostwellbeing.co.nz" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">
                         <Mail className="w-4 h-4" /> contact@boostwellbeing.co.nz
                       </a>
                     </div>
@@ -148,7 +148,7 @@ export default function AboutPage() {
               href="/contact"
               eventName="cta_click"
               eventParams={{ label: 'get_free_consultation', section: 'about_page' }}
-              className="inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue-dark text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
+              className="inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
             >
               Get Your Free Consultation
               <ArrowRight className="w-5 h-5" />

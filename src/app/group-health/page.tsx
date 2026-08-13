@@ -23,7 +23,7 @@ export default function BoostWellbeingGroupHealthPage() {
       <SiteNav variant="light" />
 
       {/* Hero Section */}
-      <section className="py-20 bg-gradient-to-br from-slate-900 via-brand-dark to-slate-900">
+      <section className="py-20 bg-gradient-to-br from-slate-900 via-ocean to-slate-900">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full text-sm font-medium mb-8">
@@ -32,7 +32,7 @@ export default function BoostWellbeingGroupHealthPage() {
             </div>
             <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
               Invest in Health.<br />
-              <span className="text-brand-blue">Gain Competitive Advantage.</span>
+              <span className="text-ocean">Gain Competitive Advantage.</span>
             </h1>
             <p className="text-xl text-white/80 max-w-3xl mx-auto mb-10">
               Southern Cross Group Health Insurance delivers measurable returns through reduced turnover,
@@ -40,11 +40,11 @@ export default function BoostWellbeingGroupHealthPage() {
             </p>
             <div className="flex items-center justify-center gap-4 text-sm">
               <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/20 text-white">
-                <Users className="w-4 h-4 text-brand-blue" />
+                <Users className="w-4 h-4 text-ocean" />
                 <span>Southern Cross Authorised Partner</span>
               </div>
               <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-lg border border-white/20 text-white">
-                <Shield className="w-4 h-4 text-brand-teal" />
+                <Shield className="w-4 h-4 text-moss" />
                 <span>950,000+ members</span>
               </div>
             </div>
@@ -66,97 +66,97 @@ export default function BoostWellbeingGroupHealthPage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
             {/* ROI Benefit */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-brand-blue/10 hover:border-brand-blue/30 transition-all">
+            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-ocean/10 hover:border-ocean/30 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-brand-blue/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <TrendingUp className="w-6 h-6 text-brand-blue" />
+                <div className="w-12 h-12 bg-ocean/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <TrendingUp className="w-6 h-6 text-ocean" />
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-2 text-lg">2:1 Return on Investment</h3>
                   <p className="text-sm text-slate-600 mb-3">
                     95% of companies measuring ROI see positive returns—most achieving $2+ for every $1 invested through reduced absenteeism and increased productivity.
                   </p>
-                  <div className="text-xs text-brand-blue font-semibold">Research-backed ROI</div>
+                  <div className="text-xs text-ocean font-semibold">Research-backed ROI</div>
                 </div>
               </div>
             </div>
 
             {/* Retention Benefit */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-brand-teal/10 hover:border-brand-teal/30 transition-all">
+            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-moss/10 hover:border-moss/30 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <UserCheck className="w-6 h-6 text-brand-teal" />
+                <div className="w-12 h-12 bg-moss/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <UserCheck className="w-6 h-6 text-moss" />
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-2 text-lg">Attract & Retain Top Talent</h3>
                   <p className="text-sm text-slate-600 mb-3">
                     53% of workers say health plans are a top reason they stay with their employer. Health insurance is now a must-have benefit for competitive recruitment.
                   </p>
-                  <div className="text-xs text-brand-teal font-semibold">Reduce turnover costs</div>
+                  <div className="text-xs text-moss font-semibold">Reduce turnover costs</div>
                 </div>
               </div>
             </div>
 
             {/* Productivity Benefit */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-brand-dark/10 hover:border-brand-dark/30 transition-all">
+            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-sky/10 hover:border-sky/30 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-brand-dark/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <TrendingDown className="w-6 h-6 text-brand-dark" />
+                <div className="w-12 h-12 bg-sky/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <TrendingDown className="w-6 h-6 text-sky" />
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-2 text-lg">85% Reduction in Sick Days</h3>
                   <p className="text-sm text-slate-600 mb-3">
                     85% of employers credit wellness programs with reducing absenteeism and recruitment costs. Faster access to treatment means healthier, more present teams.
                   </p>
-                  <div className="text-xs text-brand-dark font-semibold">Minimize downtime</div>
+                  <div className="text-xs text-sky font-semibold">Minimize downtime</div>
                 </div>
               </div>
             </div>
 
             {/* Pre-existing Conditions */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-brand-blue/10 hover:border-brand-blue/30 transition-all">
+            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-ocean/10 hover:border-ocean/30 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-brand-blue/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <Shield className="w-6 h-6 text-brand-blue" />
+                <div className="w-12 h-12 bg-ocean/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <Shield className="w-6 h-6 text-ocean" />
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-2 text-lg">Pre-existing Coverage from Day 1</h3>
                   <p className="text-sm text-slate-600 mb-3">
                     Group plans cover pre-existing conditions immediately—a unique benefit that provides peace of mind and comprehensive coverage for your entire team.
                   </p>
-                  <div className="text-xs text-brand-blue font-semibold">Inclusive coverage</div>
+                  <div className="text-xs text-ocean font-semibold">Inclusive coverage</div>
                 </div>
               </div>
             </div>
 
             {/* Zero Admin */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-brand-teal/10 hover:border-brand-teal/30 transition-all">
+            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-moss/10 hover:border-moss/30 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-brand-teal/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <Clock className="w-6 h-6 text-brand-teal" />
+                <div className="w-12 h-12 bg-moss/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <Clock className="w-6 h-6 text-moss" />
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-2 text-lg">Zero Admin Burden for HR</h3>
                   <p className="text-sm text-slate-600 mb-3">
                     We handle all setup, employee onboarding, policy management, and ongoing support. Your HR team can focus on strategic initiatives, not administration.
                   </p>
-                  <div className="text-xs text-brand-teal font-semibold">Turnkey solution</div>
+                  <div className="text-xs text-moss font-semibold">Turnkey solution</div>
                 </div>
               </div>
             </div>
 
             {/* Family Benefits */}
-            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-brand-dark/10 hover:border-brand-dark/30 transition-all">
+            <div className="bg-white p-6 rounded-2xl shadow-lg border-2 border-sky/10 hover:border-sky/30 transition-all">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 bg-brand-dark/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                  <Heart className="w-6 h-6 text-brand-dark" />
+                <div className="w-12 h-12 bg-sky/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <Heart className="w-6 h-6 text-sky" />
                 </div>
                 <div>
                   <h3 className="font-bold text-slate-900 mb-2 text-lg">Family Discounts up to 25%</h3>
                   <p className="text-sm text-slate-600 mb-3">
                     Employees can add partners and dependents at discounted group rates—extending care beyond the workplace and increasing the perceived value of your benefits package.
                   </p>
-                  <div className="text-xs text-brand-dark font-semibold">Enhanced employee value</div>
+                  <div className="text-xs text-sky font-semibold">Enhanced employee value</div>
                 </div>
               </div>
             </div>
@@ -165,7 +165,7 @@ export default function BoostWellbeingGroupHealthPage() {
       </section>
 
       {/* ROI Statistics Banner */}
-      <section className="py-16 bg-brand-blue">
+      <section className="py-16 bg-ocean">
         <div className="container mx-auto px-6">
           <div className="text-center mb-8">
             <BarChart3 className="w-12 h-12 mx-auto mb-4 text-white/90" />
@@ -214,7 +214,7 @@ export default function BoostWellbeingGroupHealthPage() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-6">
           <div className="max-w-5xl mx-auto">
-            <div className="bg-white p-10 rounded-2xl shadow-lg border-2 border-brand-blue/20">
+            <div className="bg-white p-10 rounded-2xl shadow-lg border-2 border-ocean/20">
               <div className="text-center mb-10">
                 <h2 className="text-3xl font-bold text-slate-900 mb-3">
                   Why NZ Businesses Choose Southern Cross
@@ -222,42 +222,42 @@ export default function BoostWellbeingGroupHealthPage() {
               </div>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-blue mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-ocean mt-0.5 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">NZ's Most Trusted Health Insurer</h4>
                     <p className="text-sm text-slate-600">950,000 members and nearly 90 years of healthcare expertise</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-blue mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-ocean mt-0.5 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">No Waiting Periods for Group Plans</h4>
                     <p className="text-sm text-slate-600">Employees can access care immediately, unlike individual policies</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-blue mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-ocean mt-0.5 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">Fast Access to Diagnostics & Treatment</h4>
                     <p className="text-sm text-slate-600">Get your team back to full health and productivity faster</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-blue mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-ocean mt-0.5 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">BeingWellPlus Workplace Resources</h4>
                     <p className="text-sm text-slate-600">Self-service health and wellbeing hub for your team</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-blue mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-ocean mt-0.5 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">24/7 Health Helpline</h4>
                     <p className="text-sm text-slate-600">Expert medical advice anytime your team needs it</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-brand-blue mt-0.5 flex-shrink-0" />
+                  <CheckCircle className="w-5 h-5 text-ocean mt-0.5 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-slate-900 mb-1">Flexible Contribution Options</h4>
                     <p className="text-sm text-slate-600">Subsidize all, part, or offer discounted group rates</p>
@@ -270,7 +270,7 @@ export default function BoostWellbeingGroupHealthPage() {
       </section>
 
       {/* Contact CTA Section */}
-      <section id="contact" className="py-24 bg-brand-blue">
+      <section id="contact" className="py-24 bg-ocean">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center">
             <div className="w-16 h-16 bg-white/10 backdrop-blur-sm rounded-2xl flex items-center justify-center mx-auto mb-6 border border-white/20">
@@ -285,7 +285,7 @@ export default function BoostWellbeingGroupHealthPage() {
               href="/contact"
               eventName="cta_click"
               eventParams={{ label: 'request_business_quote', section: 'group_health' }}
-              className="inline-flex items-center gap-3 bg-white text-brand-blue px-10 py-5 rounded-lg font-bold text-lg hover:bg-white/90 transition-all shadow-2xl mb-10"
+              className="inline-flex items-center gap-3 bg-white text-ocean px-10 py-5 rounded-lg font-bold text-lg hover:bg-white/90 transition-all shadow-2xl mb-10"
             >
               <Mail className="w-5 h-5" />
               Request a Business Quote

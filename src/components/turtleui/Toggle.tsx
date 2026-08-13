@@ -25,8 +25,8 @@ export function Toggle({ label, enabled, onChange, description, className = '' }
       <button
         type="button"
         onClick={() => onChange(!enabled)}
-        className={`relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-brand-blue focus:ring-offset-2 ${
-          enabled ? 'bg-brand-blue' : 'bg-slate-300'
+        className={`relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-sky focus:ring-offset-2 ${
+          enabled ? 'bg-ocean' : 'bg-slate-300'
         }`}
         role="switch"
         aria-checked={enabled}
@@ -65,7 +65,7 @@ export function ToggleCard({
       onClick={() => onChange(!enabled)}
       className={`w-full text-left p-5 rounded-2xl border-2 transition-all duration-200 ${
         enabled
-          ? 'border-brand-blue bg-blue-50'
+          ? 'border-ocean bg-blue-50'
           : 'border-slate-200 bg-white hover:border-slate-300'
       } ${className}`}
     >
@@ -91,7 +91,7 @@ export function ToggleCard({
 
         {/* Toggle indicator */}
         <div className={`flex-shrink-0 w-5 h-5 rounded-full border-2 flex items-center justify-center ${
-          enabled ? 'border-brand-blue bg-brand-blue' : 'border-slate-300'
+          enabled ? 'border-ocean bg-ocean' : 'border-slate-300'
         }`}>
           {enabled && (
             <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">

@@ -280,7 +280,7 @@ export default function WellbeingResults({
           <div className="grid md:grid-cols-2 gap-6">
             {dimensionScores.map((ds, index) => {
               const Icon = ds.dimension.icon;
-              const barColorClass = ds.score >= 70 ? 'bg-brand-blue' : ds.score >= 50 ? 'bg-blue-500' : 'bg-orange-500';
+              const barColorClass = ds.score >= 70 ? 'bg-ocean' : ds.score >= 50 ? 'bg-blue-500' : 'bg-orange-500';
               const dimColors = getColorClasses(ds.dimension.color);
 
               return (
@@ -343,7 +343,7 @@ export default function WellbeingResults({
             <div className="space-y-4">
               {recommendations.map((rec, index) => (
                 <div key={index} className="flex items-start gap-3 p-4 bg-slate-50 rounded-xl">
-                  <div className="w-6 h-6 bg-brand-blue rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <div className="w-6 h-6 bg-ocean rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-white text-sm font-bold">{index + 1}</span>
                   </div>
                   <p className="text-slate-700">{rec}</p>
@@ -363,7 +363,7 @@ export default function WellbeingResults({
           {/* Team Health Insurance CTA */}
           <div className="bg-white rounded-2xl shadow-lg border border-slate-200/50 p-8 bg-gradient-to-br from-blue-50 to-blue-100">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-brand-blue rounded-xl flex items-center justify-center">
+              <div className="w-10 h-10 bg-ocean rounded-xl flex items-center justify-center">
                 <Heart className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-xl font-bold text-slate-900">For Employers</h3>

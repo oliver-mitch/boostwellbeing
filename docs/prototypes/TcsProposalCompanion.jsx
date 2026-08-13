@@ -5,7 +5,7 @@
  * Calculation logic and section order are the authoritative reference for
  * the production page at src/app/portal/clients/tcs/page.tsx.
  *
- * Design: Poppins headings · Inter body · brand #4D90DE blue, #21B1A6 teal, #0F172A navy
+ * Design: Poppins headings · Inter body · brand v2.0 — #09436E ocean, #14DDC0 moss, #4EB9DC sky, #2B3A4A ink
  *
  * Acceptance criteria (defaults: Entry risk, Wellbeing One $500, 39 staff, age 46):
  *   Combined:  ~$61/person/week · $124,371/year
@@ -62,18 +62,18 @@ function calcMetrics(risk, plan, age, staff) {
 const fmt = (n) => '$' + Math.round(n).toLocaleString('en-NZ');
 
 // ─── Styles ───────────────────────────────────────────────────────────────────
-const BLUE  = '#4D90DE';
-const TEAL  = '#21B1A6';
-const NAVY  = '#0F172A';
-const BLUE2 = '#3A7AC8';
+const OCEAN = '#09436E';
+const MOSS  = '#14DDC0';
+const INK   = '#2B3A4A';
+const SKY   = '#4EB9DC';
 
 const styles = {
   page:    { fontFamily: 'Inter, system-ui, sans-serif', background: '#F8FAFC', minHeight: '100vh', padding: '0 0 48px' },
-  header:  { background: NAVY, color: '#fff', padding: '16px 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' },
+  header:  { background: OCEAN, color: '#fff', padding: '16px 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' },
   h1:      { fontFamily: 'Poppins, sans-serif', fontSize: 20, fontWeight: 700, margin: 0 },
   main:    { maxWidth: 960, margin: '0 auto', padding: '24px 16px', display: 'flex', flexDirection: 'column', gap: 24 },
   card:    { background: '#fff', borderRadius: 16, border: '1px solid #E2E8F0', padding: 24 },
-  hero:    { background: `linear-gradient(135deg, ${NAVY}, #2C4258)`, borderRadius: 16, padding: 24, color: '#fff' },
+  hero:    { background: `linear-gradient(135deg, ${OCEAN}, #062F4E)`, borderRadius: 16, padding: 24, color: '#fff' },
   label:   { fontSize: 12, fontFamily: 'Poppins, sans-serif', fontWeight: 600, textTransform: 'uppercase', letterSpacing: 1, color: '#94A3B8' },
   bigNum:  { fontFamily: 'Poppins, sans-serif', fontSize: 36, fontWeight: 700, margin: '4px 0' },
   grid4:   { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12 },
@@ -84,7 +84,7 @@ const styles = {
     background: active ? color : '#F8FAFC', color: active ? '#fff' : '#475569',
     fontWeight: 600, cursor: 'pointer', fontSize: 13, textAlign: 'left', transition: 'all .15s',
   }),
-  pill:    { fontSize: 10, fontWeight: 700, background: `${TEAL}18`, color: TEAL, padding: '2px 7px', borderRadius: 99, marginLeft: 6 },
+  pill:    { fontSize: 10, fontWeight: 700, background: `${MOSS}18`, color: MOSS, padding: '2px 7px', borderRadius: 99, marginLeft: 6 },
 };
 
 // ─── Prototype component ──────────────────────────────────────────────────────
@@ -97,10 +97,10 @@ export default function TcsProposalCompanion() {
   const m = useMemo(() => calcMetrics(risk, plan, age, staff), [risk, plan, age, staff]);
 
   const metrics = [
-    { label: 'Absenteeism',    sub: 'Sick days & recovery', value: m.absenteeism,  color: BLUE },
-    { label: 'Presenteeism',   sub: 'Lost productivity',    value: m.presenteeism,  color: TEAL },
-    { label: 'Staff Turnover', sub: 'Health-related exits', value: m.turnover,      color: BLUE2 },
-    { label: 'Health Coverage',sub: 'Annual plan value',    value: m.healthValue,   color: NAVY },
+    { label: 'Absenteeism',    sub: 'Sick days & recovery', value: m.absenteeism,  color: OCEAN },
+    { label: 'Presenteeism',   sub: 'Lost productivity',    value: m.presenteeism,  color: MOSS },
+    { label: 'Staff Turnover', sub: 'Health-related exits', value: m.turnover,      color: SKY },
+    { label: 'Health Coverage',sub: 'Annual plan value',    value: m.healthValue,   color: INK },
   ];
 
   return (
@@ -139,7 +139,7 @@ export default function TcsProposalCompanion() {
               <p style={{ fontSize: 13, fontWeight: 600, color: '#374151', marginBottom: 8 }}>Risk profile</p>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
                 {['entry', 'enhanced'].map(r => (
-                  <button key={r} onClick={() => setRisk(r)} style={styles.btn(risk === r, BLUE)}>
+                  <button key={r} onClick={() => setRisk(r)} style={styles.btn(risk === r, OCEAN)}>
                     {r === 'entry' ? 'Entry' : 'Enhanced'}
                   </button>
                 ))}
@@ -151,7 +151,7 @@ export default function TcsProposalCompanion() {
               <p style={{ fontSize: 13, fontWeight: 600, color: '#374151', marginBottom: 8 }}>Health plan</p>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
                 {PLANS.map(p => (
-                  <button key={p.code} onClick={() => setPlan(p.code)} style={styles.btn(plan === p.code, BLUE)}>
+                  <button key={p.code} onClick={() => setPlan(p.code)} style={styles.btn(plan === p.code, OCEAN)}>
                     <span style={{ display: 'block' }}>{p.label}</span>
                     <span style={{ fontSize: 11, fontWeight: 400, color: plan === p.code ? '#BFDBFE' : '#94A3B8' }}>
                       {p.sub}
@@ -165,19 +165,19 @@ export default function TcsProposalCompanion() {
             {/* Staff slider */}
             <div>
               <label style={{ fontSize: 13, fontWeight: 600, color: '#374151', display: 'flex', justifyContent: 'space-between' }}>
-                <span>Staff count</span><span style={{ color: BLUE }}>{staff}</span>
+                <span>Staff count</span><span style={{ color: OCEAN }}>{staff}</span>
               </label>
               <input type="range" min={5} max={200} value={staff} onChange={e => setStaff(+e.target.value)}
-                style={{ width: '100%', accentColor: BLUE, marginTop: 6 }} />
+                style={{ width: '100%', accentColor: OCEAN, marginTop: 6 }} />
             </div>
 
             {/* Age slider */}
             <div>
               <label style={{ fontSize: 13, fontWeight: 600, color: '#374151', display: 'flex', justifyContent: 'space-between' }}>
-                <span>Average age</span><span style={{ color: BLUE }}>{age} yrs</span>
+                <span>Average age</span><span style={{ color: OCEAN }}>{age} yrs</span>
               </label>
               <input type="range" min={25} max={65} value={age} onChange={e => setAge(+e.target.value)}
-                style={{ width: '100%', accentColor: BLUE, marginTop: 6 }} />
+                style={{ width: '100%', accentColor: OCEAN, marginTop: 6 }} />
             </div>
           </div>
         </div>
@@ -210,7 +210,7 @@ export default function TcsProposalCompanion() {
               ].map(([k, v], i) => (
                 <tr key={k} style={{ borderBottom: '1px solid #F1F5F9' }}>
                   <td style={{ padding: '10px 0', color: '#64748B' }}>{k}</td>
-                  <td style={{ padding: '10px 0', textAlign: 'right', fontWeight: i >= 4 ? 700 : 500, color: i >= 4 ? NAVY : '#1E293B' }}>
+                  <td style={{ padding: '10px 0', textAlign: 'right', fontWeight: i >= 4 ? 700 : 500, color: i >= 4 ? OCEAN : '#1E293B' }}>
                     {v}
                   </td>
                 </tr>

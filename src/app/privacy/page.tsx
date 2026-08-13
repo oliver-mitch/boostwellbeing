@@ -66,7 +66,7 @@ export default function PrivacyPage() {
             <section>
               <h2 className="text-2xl font-semibold text-slate-900 mb-3">Your Rights</h2>
               <p className="text-slate-700 leading-relaxed">
-                Under the New Zealand Privacy Act 2020, you have the right to access, correct, or request deletion of your personal information. Contact us at <a href="mailto:contact@boostwellbeing.co.nz" className="text-brand-blue hover:underline">contact@boostwellbeing.co.nz</a> to make a request.
+                Under the New Zealand Privacy Act 2020, you have the right to access, correct, or request deletion of your personal information. Contact us at <a href="mailto:contact@boostwellbeing.co.nz" className="text-sky hover:underline">contact@boostwellbeing.co.nz</a> to make a request.
               </p>
             </section>
 
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
             <section>
               <h2 className="text-2xl font-semibold text-slate-900 mb-3">Contact</h2>
               <p className="text-slate-700 leading-relaxed">
-                If you have questions about this policy, contact us at <a href="mailto:contact@boostwellbeing.co.nz" className="text-brand-blue hover:underline">contact@boostwellbeing.co.nz</a>.
+                If you have questions about this policy, contact us at <a href="mailto:contact@boostwellbeing.co.nz" className="text-sky hover:underline">contact@boostwellbeing.co.nz</a>.
               </p>
             </section>
           </div>

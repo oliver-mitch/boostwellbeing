@@ -24,7 +24,7 @@ export default function HealthInsuranceSavingsPage() {
       <section className="max-w-3xl mx-auto px-4 sm:px-6 pt-16 pb-10 text-center">
         <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 leading-tight mb-5">
           Save over $1,000 a year on your{" "}
-          <span className="text-brand-teal">family&apos;s health insurance</span>
+          <span className="text-moss">family&apos;s health insurance</span>
         </h1>
         <p className="text-xl text-slate-600 leading-relaxed max-w-xl mx-auto">
           Same cover. Lower premium. A real adviser, at no cost to you. Answer

@@ -9,17 +9,30 @@ export default {
   theme: {
     extend: {
       colors: {
-        brand: {
-          blue: '#4D90DE',      // Primary blue - trust, care, professionalism
-          teal: '#21B1A6',      // Teal - freshness, wellbeing, growth
-          dark: '#2C4258',      // Dark - depth, sophistication, warmth
-          'blue-light': '#6BA4E6',
-          'blue-dark': '#3A7AC8',
-          'teal-light': '#3DC9BD',
-          'teal-dark': '#1A8F85',
-          'dark-light': '#3D5A77',
-          'dark-darker': '#1E2F40',
+        // BoostWellbeing v2.0 palette (rebrand Stage 1 — replaces the retired
+        // brand.blue/teal/dark tokens). Named by role, not by hue:
+        //   ocean — primary brand colour, headings, body text, dark backgrounds, CTAs
+        //   cream — page backgrounds
+        //   sky   — links, highlights, decorative accents (never body text on cream)
+        //   moss  — CTA hover accent, success/positive states
+        ocean: {
+          DEFAULT: '#09436E',
+          light: '#1F5D8C',
+          dark: '#062F4E',
         },
+        cream: {
+          DEFAULT: '#FFFFF4',
+        },
+        sky: {
+          DEFAULT: '#4EB9DC',
+          dark: '#2E9BC0',
+        },
+        moss: {
+          DEFAULT: '#14DDC0',
+          dark: '#0FB69D',
+        },
+        // Secondary body text permitted on cream backgrounds (never sky/moss).
+        ink: '#2B3A4A',
       },
       fontFamily: {
         sans: ['var(--font-inter)', 'Inter', 'system-ui', 'sans-serif'],

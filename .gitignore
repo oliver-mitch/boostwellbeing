@@ -25,5 +25,9 @@ dist-ssr
 .env
 .next/
 backend/tsconfig.tsbuildinfo
+tsconfig.tsbuildinfo
 
 .vercel
+
+# Supabase CLI local cache
+supabase/.temp/

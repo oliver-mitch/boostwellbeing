@@ -126,7 +126,7 @@ function donutSlicePath(
   ].join(' ');
 }
 
-const CHART_COLORS = ['#4D90DE', '#21B1A6', '#3A7AC8', '#0F172A'];
+const CHART_COLORS = ['#09436E', '#14DDC0', '#4EB9DC', '#2B3A4A']; // ocean, moss, sky, ink
 
 interface DonutChartProps {
   values: number[];
@@ -156,7 +156,7 @@ function DonutChart({ values, labels, total }: DonutChartProps) {
           />
         );
       })}
-      <text x={cx} y={cy - 8} textAnchor="middle" className="text-2xl font-bold" fill="#0F172A" fontSize="22" fontWeight="700">
+      <text x={cx} y={cy - 8} textAnchor="middle" className="text-2xl font-bold" fill="#09436E" fontSize="22" fontWeight="700">
         ${total.toLocaleString()}
       </text>
       <text x={cx} y={cy + 14} textAnchor="middle" fill="#64748b" fontSize="10">
@@ -182,7 +182,7 @@ function Slider({ label, value, min, max, step, format, onChange }: SliderProps)
     <div>
       <div className="flex justify-between mb-1">
         <span className="text-sm font-medium text-slate-700">{label}</span>
-        <span className="text-sm font-semibold text-brand-blue">{format(value)}</span>
+        <span className="text-sm font-semibold text-ocean">{format(value)}</span>
       </div>
       <input
         type="range"
@@ -191,7 +191,7 @@ function Slider({ label, value, min, max, step, format, onChange }: SliderProps)
         step={step}
         value={value}
         onChange={e => onChange(Number(e.target.value))}
-        className="w-full accent-brand-blue"
+        className="w-full accent-ocean"
       />
       <div className="flex justify-between mt-0.5 text-xs text-slate-400">
         <span>{format(min)}</span>
@@ -228,47 +228,47 @@ export default function TcsProposalCompanion() {
       sub: 'Fidelity Life — life cover',
       value: m.life,
       icon: Users,
-      color: '#4D90DE',
+      color: '#09436E', // ocean
       bg: 'bg-blue-50',
       border: 'border-blue-200',
-      text: 'text-[#4D90DE]',
+      text: 'text-[#09436E]',
     },
     {
       label: 'Trauma',
       sub: 'Fidelity Life — trauma cover',
       value: m.trauma,
       icon: HeartPulse,
-      color: '#21B1A6',
+      color: '#14DDC0', // moss
       bg: 'bg-teal-50',
       border: 'border-teal-200',
-      text: 'text-[#21B1A6]',
+      text: 'text-[#0FB69D]', // moss-dark, for AA contrast on light bg
     },
     {
       label: 'Income Protection',
       sub: 'Fidelity Life — IP cover',
       value: m.ip,
       icon: TrendingDown,
-      color: '#3A7AC8',
+      color: '#4EB9DC', // sky
       bg: 'bg-indigo-50',
       border: 'border-indigo-200',
-      text: 'text-[#3A7AC8]',
+      text: 'text-[#2E9BC0]', // sky-dark, for AA contrast on light bg
     },
     {
       label: 'Health',
       sub: 'Southern Cross Wellbeing premium',
       value: m.health,
       icon: Clock,
-      color: '#0F172A',
+      color: '#2B3A4A', // ink
       bg: 'bg-slate-50',
       border: 'border-slate-200',
-      text: 'text-[#0F172A]',
+      text: 'text-[#2B3A4A]',
     },
   ];
 
   if (status === 'loading') {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50">
-        <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-brand-blue" />
+        <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-ocean" />
       </div>
     );
   }
@@ -314,7 +314,7 @@ export default function TcsProposalCompanion() {
         {/* ── Hero banner ─────────────────────────────────────────────────── */}
         <div
           className="rounded-2xl p-6 sm:p-8 text-white"
-          style={{ background: 'linear-gradient(135deg, #0F172A 0%, #2C4258 100%)' }}
+          style={{ background: 'linear-gradient(135deg, #09436E 0%, #062F4E 100%)' }}
         >
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
@@ -361,8 +361,8 @@ export default function TcsProposalCompanion() {
                       onClick={() => setRisk(r)}
                       className={`py-2.5 px-4 rounded-xl text-sm font-semibold transition-all border ${
                         risk === r
-                          ? 'bg-brand-blue text-white border-brand-blue shadow'
-                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-blue'
+                          ? 'bg-ocean text-white border-ocean shadow'
+                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-ocean'
                       }`}
                     >
                       {r === 'entry' ? 'Entry' : 'Enhanced'}
@@ -386,8 +386,8 @@ export default function TcsProposalCompanion() {
                       onClick={() => setPlan(p.code)}
                       className={`relative py-2.5 px-3 rounded-xl text-left text-sm transition-all border ${
                         plan === p.code
-                          ? 'bg-brand-blue text-white border-brand-blue shadow'
-                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-brand-blue'
+                          ? 'bg-ocean text-white border-ocean shadow'
+                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-ocean'
                       }`}
                     >
                       <span className="block font-semibold leading-tight">{p.label}</span>
@@ -399,7 +399,7 @@ export default function TcsProposalCompanion() {
                           className={`absolute top-1.5 right-1.5 inline-flex items-center gap-0.5 text-[10px] font-bold px-1.5 py-0.5 rounded-full ${
                             plan === p.code
                               ? 'bg-white/20 text-white'
-                              : 'bg-brand-teal/10 text-brand-teal'
+                              : 'bg-moss/10 text-moss'
                           }`}
                         >
                           <BadgeCheck className="w-2.5 h-2.5" />
@@ -410,7 +410,7 @@ export default function TcsProposalCompanion() {
                   ))}
                 </div>
                 {PLANS.find(p => p.code === plan)?.onUs && (
-                  <p className="text-xs text-brand-teal font-medium mt-1.5 flex items-center gap-1">
+                  <p className="text-xs text-moss font-medium mt-1.5 flex items-center gap-1">
                     <BadgeCheck className="w-3.5 h-3.5" />
                     $500 excess — we cover it. We pay it on the first claim, so that person has no excess for the year.
                   </p>
@@ -520,7 +520,7 @@ export default function TcsProposalCompanion() {
               </div>
               <div className="flex justify-between items-center py-3 border-b border-slate-100">
                 <span className="text-sm text-slate-600">Risk profile</span>
-                <span className={`text-sm font-semibold ${risk === 'entry' ? 'text-brand-teal' : 'text-amber-600'}`}>
+                <span className={`text-sm font-semibold ${risk === 'entry' ? 'text-moss' : 'text-amber-600'}`}>
                   {risk === 'entry' ? 'Entry' : 'Enhanced'}
                 </span>
               </div>
@@ -543,7 +543,7 @@ export default function TcsProposalCompanion() {
                 </div>
                 <div
                   className="flex justify-between items-center py-3 rounded-xl px-3 text-white"
-                  style={{ background: 'linear-gradient(135deg, #4D90DE, #21B1A6)' }}
+                  style={{ background: 'linear-gradient(135deg, #09436E, #14DDC0)' }}
                 >
                   <span className="text-sm font-semibold">Total ({staff} staff)</span>
                   <span className="text-xl font-bold font-poppins">{fmt(m.annual)}</span>

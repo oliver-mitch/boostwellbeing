@@ -75,7 +75,7 @@ Read the full spec before making any changes. Follow phases in order (1 → 6). 
 ## Project context
 
 - **Stack:** Next.js / React / Tailwind CSS on Vercel + Railway + Supabase
-- **Brand colours:** Blue #4D90DE, Teal #21B1A6, Dark #0F172A
+- **Brand colours (v2.0, rebrand Stage 1 — `rebrand/v2-palette`):** Ocean #09436E (primary/headings/body text/dark backgrounds/CTAs), Cream #FFFFF4 (page backgrounds), Sky #4EB9DC (links/highlights/accents only), Moss #14DDC0 (CTA hover accent/success states). Old blue/teal/dark palette retired — do not reintroduce.
 - **Font:** Inter throughout — no other fonts permitted
 - **Spelling:** UK English (authorised, organised, colour, etc.)
 - **Insurer:** Southern Cross Health Society is the ONLY insurer — never reference others

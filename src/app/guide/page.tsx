@@ -58,7 +58,7 @@ export default function GuidePage() {
       <main className="py-20">
         <div className="container mx-auto px-6 max-w-3xl">
           <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 bg-brand-blue/10 text-brand-blue text-sm font-semibold px-4 py-2 rounded-full mb-4">
+            <div className="inline-flex items-center gap-2 bg-ocean/10 text-ocean text-sm font-semibold px-4 py-2 rounded-full mb-4">
               <HelpCircle className="w-4 h-4" />
               Free Guide
             </div>
@@ -74,7 +74,7 @@ export default function GuidePage() {
             {QUESTIONS.map((q) => (
               <div key={q.number} className="bg-white p-8 rounded-2xl border-2 border-slate-200 shadow-sm">
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="w-10 h-10 bg-brand-blue rounded-full flex items-center justify-center flex-shrink-0">
+                  <div className="w-10 h-10 bg-ocean rounded-full flex items-center justify-center flex-shrink-0">
                     <span className="text-lg font-bold text-white">{q.number}</span>
                   </div>
                   <h2 className="text-2xl font-bold text-slate-900">{q.question}</h2>
@@ -82,9 +82,9 @@ export default function GuidePage() {
                 <p className="text-slate-700 leading-relaxed mb-4 pl-14">
                   {q.explanation}
                 </p>
-                <div className="pl-14 bg-brand-blue/5 p-4 rounded-xl">
+                <div className="pl-14 bg-ocean/5 p-4 rounded-xl">
                   <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-brand-blue flex-shrink-0 mt-0.5" />
+                    <CheckCircle className="w-5 h-5 text-ocean flex-shrink-0 mt-0.5" />
                     <p className="text-sm text-slate-800 font-medium">{q.tip}</p>
                   </div>
                 </div>
@@ -92,7 +92,7 @@ export default function GuidePage() {
             ))}
           </div>
 
-          <div className="bg-brand-blue rounded-2xl p-8 text-center">
+          <div className="bg-ocean rounded-2xl p-8 text-center">
             <h3 className="text-2xl font-bold text-white mb-3">
               Ready to talk through these questions?
             </h3>
@@ -103,7 +103,7 @@ export default function GuidePage() {
               href="/contact"
               eventName="cta_click"
               eventParams={{ label: 'book_free_consultation', section: 'guide_page' }}
-              className="inline-flex items-center gap-2 bg-white text-brand-blue px-8 py-4 rounded-lg font-semibold text-lg hover:bg-brand-blue/10 hover:text-white transition-all"
+              className="inline-flex items-center gap-2 bg-white text-ocean px-8 py-4 rounded-lg font-semibold text-lg hover:bg-ocean/10 hover:text-white transition-all"
             >
               Book Your Free Consultation
               <ArrowRight className="w-5 h-5" />

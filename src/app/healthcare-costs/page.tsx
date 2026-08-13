@@ -113,7 +113,7 @@ export default function HealthcareCostsPage() {
             </div>
 
             {/* CTA */}
-            <div className="bg-brand-blue rounded-2xl p-8 text-center">
+            <div className="bg-ocean rounded-2xl p-8 text-center">
               <h3 className="text-2xl font-bold text-white mb-3">
                 Protect your team from unexpected healthcare costs
               </h3>
@@ -124,7 +124,7 @@ export default function HealthcareCostsPage() {
                 href="/contact"
                 eventName="cta_click"
                 eventParams={{ label: 'get_free_quote', section: 'healthcare_costs' }}
-                className="inline-flex items-center gap-2 bg-white text-brand-blue px-8 py-4 rounded-lg font-semibold text-lg hover:bg-brand-blue/10 hover:text-white transition-all"
+                className="inline-flex items-center gap-2 bg-white text-ocean px-8 py-4 rounded-lg font-semibold text-lg hover:bg-ocean/10 hover:text-white transition-all"
               >
                 Get a Free Quote
                 <ArrowRight className="w-5 h-5" />

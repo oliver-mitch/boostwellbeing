@@ -127,7 +127,7 @@ export default function AdminPage() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center">
         <div className="text-center">
-          <div className="w-16 h-16 border-4 border-brand-blue border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+          <div className="w-16 h-16 border-4 border-ocean border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-slate-600">Loading admin panel...</p>
         </div>
       </div>
@@ -144,13 +144,13 @@ export default function AdminPage() {
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link href="/" className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-brand-dark rounded-lg flex items-center justify-center shadow-lg">
+              <div className="w-10 h-10 bg-ocean rounded-lg flex items-center justify-center shadow-lg">
                 <BoostIcon className="w-6 h-6 text-white" />
               </div>
               <span className="text-2xl font-bold text-slate-800">Admin Portal</span>
             </Link>
             <div className="flex items-center gap-4">
-              <Link href="/portal" className="text-brand-blue hover:underline">Client Portal</Link>
+              <Link href="/portal" className="text-sky hover:underline">Client Portal</Link>
               <button
                 onClick={() => signOut({ callbackUrl: '/' })}
                 className="flex items-center gap-2 px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg transition-colors"
@@ -181,12 +181,12 @@ export default function AdminPage() {
           <div className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8 mb-8">
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-2">
-                <Mail className="w-6 h-6 text-brand-blue" />
+                <Mail className="w-6 h-6 text-ocean" />
                 <h2 className="text-2xl font-bold text-slate-900">Client Invitations</h2>
               </div>
               <button
                 onClick={() => setShowInviteForm(!showInviteForm)}
-                className="flex items-center gap-2 bg-brand-blue text-white px-4 py-2 rounded-lg hover:bg-brand-blue-dark transition-colors"
+                className="flex items-center gap-2 bg-ocean text-white px-4 py-2 rounded-lg hover:bg-moss transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 Create Invite
@@ -213,7 +213,7 @@ export default function AdminPage() {
                   />
                 </div>
                 <div className="flex gap-2">
-                  <button onClick={createInvite} className="bg-brand-blue text-white px-4 py-2 rounded-lg hover:bg-brand-blue-dark">
+                  <button onClick={createInvite} className="bg-ocean text-white px-4 py-2 rounded-lg hover:bg-moss">
                     Send Invitation
                   </button>
                   <button onClick={() => setShowInviteForm(false)} className="bg-slate-200 text-slate-700 px-4 py-2 rounded-lg hover:bg-slate-300">
@@ -265,7 +265,7 @@ export default function AdminPage() {
                               {!invite.used && (
                                 <button
                                   onClick={() => copyInviteLink(invite.token)}
-                                  className="p-2 text-brand-blue hover:bg-blue-50 rounded"
+                                  className="p-2 text-ocean hover:bg-blue-50 rounded"
                                   title="Copy invite link"
                                 >
                                   {copiedToken === invite.token ? <CheckCircle className="w-4 h-4 text-green-600" /> : <Copy className="w-4 h-4" />}

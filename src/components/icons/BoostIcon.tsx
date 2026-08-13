@@ -15,7 +15,7 @@ interface IconProps {
  *
  * Usage:
  * <BoostIcon className="w-6 h-6 text-white" />
- * <BoostIcon variant="monogram" className="w-8 h-8 text-brand-blue" />
+ * <BoostIcon variant="monogram" className="w-8 h-8 text-ocean" />
  */
 export const BoostIcon: FC<IconProps> = ({ className = '', variant = 'arrow' }) => {
   // Variation A: "B" with Upward Arrow

@@ -34,12 +34,12 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-brand-blue rounded-lg flex items-center justify-center shadow-lg">
+            <div className="w-10 h-10 bg-ocean rounded-lg flex items-center justify-center shadow-lg">
               <BoostIcon className="w-6 h-6 text-white" />
             </div>
             <div className="flex flex-col">
               <span className="text-2xl font-bold">
-                <span className="text-brand-blue">Boost</span>
+                <span className="text-ocean">Boost</span>
                 <span className={isDark ? 'text-white' : 'text-slate-900'}>Wellbeing</span>
               </span>
               {isDark && (
@@ -60,7 +60,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
                   href={link.href}
                   className={
                     isActive
-                      ? 'text-brand-blue font-semibold'
+                      ? 'text-ocean font-semibold'
                       : isDark
                         ? 'text-white/80 hover:text-white transition-colors font-medium'
                         : 'text-slate-600 hover:text-slate-900 transition-colors font-medium'
@@ -92,7 +92,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
             <Link
               href="/contact"
               onClick={() => trackEvent('cta_click', { label: 'get_started', location: 'navbar_desktop' })}
-              className="bg-brand-blue hover:bg-brand-blue-dark text-white px-6 py-2.5 rounded-lg font-semibold hover:shadow-xl transition-all"
+              className="bg-ocean hover:bg-moss text-white px-6 py-2.5 rounded-lg font-semibold hover:shadow-xl transition-all"
             >
               Get Started
             </Link>
@@ -123,7 +123,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
                     onClick={() => setMobileOpen(false)}
                     className={`py-3 px-4 rounded-lg text-lg font-medium ${
                       isActive
-                        ? 'text-brand-blue bg-brand-blue/10'
+                        ? 'text-ocean bg-ocean/10'
                         : isDark
                           ? 'text-white/80 hover:text-white hover:bg-white/5'
                           : 'text-slate-700 hover:text-slate-900 hover:bg-slate-50'
@@ -164,7 +164,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
                   trackEvent('cta_click', { label: 'get_started', location: 'navbar_mobile' });
                   setMobileOpen(false);
                 }}
-                className="mt-2 bg-brand-blue hover:bg-brand-blue-dark text-white px-6 py-3 rounded-lg font-semibold text-center text-lg hover:shadow-xl transition-all"
+                className="mt-2 bg-ocean hover:bg-moss text-white px-6 py-3 rounded-lg font-semibold text-center text-lg hover:shadow-xl transition-all"
               >
                 Get Started
               </Link>

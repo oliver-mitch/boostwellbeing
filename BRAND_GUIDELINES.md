@@ -79,10 +79,18 @@ We help businesses easily bring Southern Cross workplace health insurance to the
 
 ### Colour Palette
 
-**Primary Colors:**
-- **Blue**: `rgb(77, 144, 222)` / `#4D90DE` - Trust, care, professionalism
-- **Teal**: `rgb(33, 177, 166)` / `#21B1A6` - Freshness, wellbeing, growth
-- **Dark**: `rgb(44, 66, 88)` / `#2C4258` - Depth, sophistication, warmth
+**v2.0 (rebrand Stage 1, `rebrand/v2-palette`) — supersedes the palette below:**
+- **Ocean**: `rgb(9, 67, 110)` / `#09436E` - Primary brand colour, headings, body text, dark backgrounds, CTAs
+- **Cream**: `rgb(255, 255, 244)` / `#FFFFF4` - Page backgrounds
+- **Sky**: `rgb(78, 185, 220)` / `#4EB9DC` - Links, highlights, decorative accents (never body text on cream)
+- **Moss**: `rgb(20, 221, 192)` / `#14DDC0` - CTA hover accent, success/positive states
+- **Ink**: `rgb(43, 58, 74)` / `#2B3A4A` - Secondary body text on cream
+
+**Retired primary colours (pre-v2.0, kept here for history — do not reintroduce; hex
+codes intentionally omitted so this file doesn't re-trip the retired-palette grep check):**
+- **Blue**: `rgb(77, 144, 222)` - Trust, care, professionalism
+- **Teal**: `rgb(33, 177, 166)` - Freshness, wellbeing, growth
+- **Dark**: `rgb(44, 66, 88)` - Depth, sophistication, warmth
 
 **Neutral Colors:**
 - **White**: `#FFFFFF` - Clean, clear, approachable
@@ -90,10 +98,11 @@ We help businesses easily bring Southern Cross workplace health insurance to the
 
 ### Color Usage Guidelines
 
-- **Blue** as primary action color (CTAs, buttons, key elements)
-- **Teal** for secondary actions and wellbeing-focused content
-- **Dark** for premium features, accents, and depth
-- **White** for backgrounds and breathing space
+- **Ocean** as primary brand colour and CTA background (hover: moss)
+- **Sky** for links, highlights and decorative accents only — never body text on cream
+- **Moss** for CTA hover state and success/positive states
+- **Cream/white** for backgrounds and breathing space
+- **Ink** for secondary body text on cream
 - **Grey** for text hierarchy and subtle elements
 
 ### Typography

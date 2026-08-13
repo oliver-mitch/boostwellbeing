@@ -47,14 +47,14 @@ export default function SouthernCrossSavingsPage() {
           {/* Left: copy */}
           <div className="space-y-6 lg:pt-4">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 bg-brand-blue/10 text-brand-blue text-sm font-semibold px-3 py-1.5 rounded-full">
+            <div className="inline-flex items-center gap-2 bg-ocean/10 text-ocean text-sm font-semibold px-3 py-1.5 rounded-full">
               <Shield className="w-3.5 h-3.5" />
               Southern Cross distribution partner
             </div>
 
             <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 leading-tight">
               Same Southern Cross cover. Lower premium.{" "}
-              <span className="text-brand-teal">We pay your $500 excess.</span>
+              <span className="text-moss">We pay your $500 excess.</span>
             </h1>
 
             <p className="text-xl text-slate-600 leading-relaxed">
@@ -72,7 +72,7 @@ export default function SouthernCrossSavingsPage() {
                 "Personal adviser included, at no extra charge",
               ].map((point) => (
                 <li key={point} className="flex items-center gap-2.5 text-slate-700">
-                  <CheckCircle className="w-4 h-4 text-brand-teal flex-shrink-0" />
+                  <CheckCircle className="w-4 h-4 text-moss flex-shrink-0" />
                   <span>{point}</span>
                 </li>
               ))}
@@ -82,14 +82,14 @@ export default function SouthernCrossSavingsPage() {
             <div className="flex flex-col sm:flex-row gap-3">
               <a
                 href="#calculator"
-                className="lg:hidden inline-flex items-center justify-center gap-2 bg-brand-teal hover:bg-brand-teal-dark text-white font-semibold px-6 py-3 rounded-xl transition-colors shadow-lg"
+                className="lg:hidden inline-flex items-center justify-center gap-2 bg-moss hover:bg-moss-dark text-white font-semibold px-6 py-3 rounded-xl transition-colors shadow-lg"
               >
                 See your saving
                 <ArrowRight className="w-4 h-4 rotate-90" />
               </a>
               <a
                 href="#get-started"
-                className="inline-flex items-center justify-center gap-2 border border-slate-300 text-slate-700 font-semibold px-6 py-3 rounded-xl hover:border-brand-blue hover:text-brand-blue transition-colors"
+                className="inline-flex items-center justify-center gap-2 border border-slate-300 text-slate-700 font-semibold px-6 py-3 rounded-xl hover:border-ocean hover:text-ocean transition-colors"
               >
                 <Phone className="w-4 h-4" />
                 Book a 10-min call
@@ -120,8 +120,8 @@ export default function SouthernCrossSavingsPage() {
                 key={item.heading}
                 className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 space-y-3"
               >
-                <div className="w-10 h-10 rounded-xl bg-brand-blue/10 flex items-center justify-center">
-                  <Icon className="w-5 h-5 text-brand-blue" />
+                <div className="w-10 h-10 rounded-xl bg-ocean/10 flex items-center justify-center">
+                  <Icon className="w-5 h-5 text-ocean" />
                 </div>
                 <h3 className="font-semibold text-slate-900">{item.heading}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{item.body}</p>
@@ -132,7 +132,7 @@ export default function SouthernCrossSavingsPage() {
       </section>
 
       {/* ── CTA band ── */}
-      <section id="get-started" className="bg-brand-blue scroll-mt-20">
+      <section id="get-started" className="bg-ocean scroll-mt-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-12 text-center space-y-5">
           <h2 className="text-2xl sm:text-3xl font-bold text-white">
             Ready to get covered for less?

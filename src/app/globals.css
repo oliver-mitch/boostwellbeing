@@ -6,19 +6,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap');
 
 :root {
-  /* BoostWellbeing Brand Colors */
-  --color-blue: #4D90DE;          /* Primary blue - trust, care, professionalism */
-  --color-teal: #21B1A6;          /* Teal - freshness, wellbeing, growth */
-  --color-dark: #2C4258;          /* Dark - depth, sophistication, warmth */
-  --color-blue-light: #6BA4E6;
-  --color-blue-dark: #3A7AC8;
-  --color-teal-light: #3DC9BD;
-  --color-teal-dark: #1A8F85;
-  --color-dark-light: #3D5A77;
-  --color-dark-darker: #1E2F40;
+  /* BoostWellbeing Brand Colors — v2.0 palette (rebrand Stage 1) */
+  --color-ocean: #09436E;         /* Primary — headings, body text, dark backgrounds, CTAs */
+  --color-cream: #FFFFF4;         /* Page backgrounds */
+  --color-sky: #4EB9DC;           /* Links, highlights, decorative accents only */
+  --color-moss: #14DDC0;          /* CTA hover accent, success/positive states */
+  --color-ocean-light: #1F5D8C;
+  --color-ocean-dark: #062F4E;
+  --color-sky-dark: #2E9BC0;
+  --color-moss-dark: #0FB69D;
+  --color-ink: #2B3A4A;           /* Secondary body text, cream backgrounds only */
 
   /* System colors */
-  --color-success: #21B1A6;       /* Teal */
+  --color-success: #14DDC0;       /* Moss */
   --color-warning: #F39C12;       /* Orange */
   --color-error: #E74C3C;         /* Red */
 
@@ -33,7 +33,9 @@
   --color-slate-600: #475569;
   --color-slate-700: #334155;
   --color-slate-800: #1E293B;
-  --color-slate-900: #0F172A;
+  /* --color-slate-900 removed: unused var() that duplicated Tailwind's own
+     default slate-900 hex, which is also the retired brand-dark value. Use
+     the `slate-900` Tailwind utility (unaffected by this rebrand) instead. */
 }
 
 @layer base {
@@ -59,20 +61,20 @@
 
   .card-brand:hover {
     @apply shadow-2xl;
-    border-color: rgba(77, 144, 222, 0.3);
+    border-color: rgba(78, 185, 220, 0.3); /* sky highlight accent */
   }
 
   /* Button styles */
   .btn-primary {
-    @apply px-6 py-3 bg-brand-blue text-white font-semibold rounded-lg hover:bg-brand-blue-dark transition-colors shadow-lg;
+    @apply px-6 py-3 bg-ocean text-white font-semibold rounded-lg hover:bg-moss transition-colors shadow-lg;
   }
 
   .btn-secondary {
-    @apply px-6 py-3 bg-brand-teal text-white font-semibold rounded-lg hover:bg-brand-teal-dark transition-colors shadow-lg;
+    @apply px-6 py-3 bg-moss text-white font-semibold rounded-lg hover:bg-moss-dark transition-colors shadow-lg;
   }
 
   .btn-accent {
-    @apply px-6 py-3 bg-brand-dark text-white font-semibold rounded-lg hover:bg-brand-dark-light transition-colors shadow-lg;
+    @apply px-6 py-3 bg-ocean text-white font-semibold rounded-lg hover:bg-ocean-light transition-colors shadow-lg;
   }
 }
 

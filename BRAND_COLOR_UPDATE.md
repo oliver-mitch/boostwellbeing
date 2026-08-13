@@ -3,6 +3,12 @@
 **Date:** November 26, 2025
 **Status:** ✅ Complete and Deployed
 
+> **Superseded 2026-08-13** by the v2.0 rebrand (`rebrand/v2-palette`): ocean #09436E,
+> cream #FFFFF4, sky #4EB9DC, moss #14DDC0. See [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md)
+> for the current palette. This document is kept as a historical record only — the two
+> hex codes below that matched the retired palette have been stripped to RGB-only so this
+> file doesn't re-trip the retired-palette grep check.
+
 ---
 
 ## New Brand Color Palette
@@ -11,8 +17,8 @@
 
 | Color | Hex Code | RGB | Usage |
 |-------|----------|-----|-------|
-| **Blue** | `#4D90DE` | `rgb(77, 144, 222)` | Primary action color - CTAs, buttons, key elements |
-| **Teal** | `#21B1A6` | `rgb(33, 177, 166)` | Secondary actions, wellbeing-focused content |
+| **Blue** | *(retired)* | `rgb(77, 144, 222)` | Primary action color - CTAs, buttons, key elements |
+| **Teal** | *(retired)* | `rgb(33, 177, 166)` | Secondary actions, wellbeing-focused content |
 | **Dark** | `#904258` | `rgb(144, 66, 88)` | Premium features, accents, depth |
 
 ### Color Variations

@@ -58,7 +58,7 @@ function AgeInput({
     <div className="flex flex-col gap-1.5">
       <div className="flex justify-between text-sm font-medium text-slate-700">
         <span>{label}</span>
-        <span className="text-brand-blue font-semibold">{ageLabel(age)}</span>
+        <span className="text-ocean font-semibold">{ageLabel(age)}</span>
       </div>
       <input
         type="range"
@@ -66,7 +66,7 @@ function AgeInput({
         max={70}
         value={age}
         onChange={(e) => onChange(Number(e.target.value))}
-        className="w-full accent-brand-blue cursor-pointer h-2 rounded-lg"
+        className="w-full accent-ocean cursor-pointer h-2 rounded-lg"
         aria-label={label}
       />
       <div className="flex justify-between text-xs text-slate-400">
@@ -212,7 +212,7 @@ export default function SavingsCalculator() {
               onClick={() => { setPlan(p.code); setResult(null); }}
               className={`py-4 px-5 text-left transition-colors ${
                 plan === p.code
-                  ? "bg-brand-blue text-white"
+                  ? "bg-ocean text-white"
                   : "bg-white text-slate-700 hover:bg-slate-50"
               }`}
               aria-pressed={plan === p.code}
@@ -234,8 +234,8 @@ export default function SavingsCalculator() {
             <div className="flex items-center gap-3">
               <button
                 onClick={() => { setHasPartner(!hasPartner); setResult(null); }}
-                className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-brand-blue focus:ring-offset-2 ${
-                  hasPartner ? "bg-brand-blue" : "bg-slate-200"
+                className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-sky focus:ring-offset-2 ${
+                  hasPartner ? "bg-ocean" : "bg-slate-200"
                 }`}
                 aria-checked={hasPartner}
                 role="switch"
@@ -270,8 +270,8 @@ export default function SavingsCalculator() {
                   onClick={() => { setKids(n); setResult(null); }}
                   className={`h-9 w-9 rounded-lg text-sm font-semibold border transition-colors ${
                     kids === n
-                      ? "bg-brand-blue border-brand-blue text-white"
-                      : "border-slate-200 text-slate-700 hover:border-brand-blue/50"
+                      ? "bg-ocean border-ocean text-white"
+                      : "border-slate-200 text-slate-700 hover:border-ocean/50"
                   }`}
                   aria-pressed={kids === n}
                 >
@@ -293,11 +293,11 @@ export default function SavingsCalculator() {
               type="checkbox"
               checked={healthyLifestyle}
               onChange={(e) => { setHealthyLifestyle(e.target.checked); setResult(null); }}
-              className="mt-0.5 h-4 w-4 rounded accent-brand-teal cursor-pointer"
+              className="mt-0.5 h-4 w-4 rounded accent-moss cursor-pointer"
             />
             <span className="text-sm text-slate-700">
               <span className="font-medium flex items-center gap-1.5">
-                <Heart className="w-3.5 h-3.5 text-brand-teal" />
+                <Heart className="w-3.5 h-3.5 text-moss" />
                 Healthy Lifestyle Reward
               </span>
               <span className="text-xs text-slate-500">
@@ -310,7 +310,7 @@ export default function SavingsCalculator() {
           <button
             onClick={fetchQuote}
             disabled={loading}
-            className="w-full py-3.5 bg-brand-teal hover:bg-brand-teal-dark text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl disabled:opacity-70 flex items-center justify-center gap-2"
+            className="w-full py-3.5 bg-moss hover:bg-moss-dark text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl disabled:opacity-70 flex items-center justify-center gap-2"
           >
             {loading ? (
               <>
@@ -335,10 +335,10 @@ export default function SavingsCalculator() {
 
           {/* Result */}
           {result && !error && (
-            <div className="rounded-xl border border-brand-teal/20 bg-gradient-to-br from-teal-50 to-white p-5 space-y-4">
+            <div className="rounded-xl border border-moss/20 bg-gradient-to-br from-teal-50 to-white p-5 space-y-4">
               <div className="text-center">
                 <p className="text-sm font-medium text-slate-500 mb-1">Estimated annual saving</p>
-                <p className="text-5xl font-bold text-brand-teal tabular-nums">
+                <p className="text-5xl font-bold text-moss tabular-nums">
                   {formatNZD(result.annualSaving)}
                 </p>
                 <p className="text-sm text-slate-500 mt-1">
@@ -366,7 +366,7 @@ export default function SavingsCalculator() {
                   </div>
                   <div className="h-2.5 rounded-full bg-slate-100 overflow-hidden">
                     <div
-                      className="h-full rounded-full bg-brand-teal transition-all"
+                      className="h-full rounded-full bg-moss transition-all"
                       style={{ width: `${yourBarPct}%` }}
                     />
                   </div>
@@ -375,16 +375,16 @@ export default function SavingsCalculator() {
 
               {/* $500 excess — on us chip */}
               <div className="flex items-center justify-center">
-                <span className="inline-flex items-center gap-1.5 bg-brand-blue/10 text-brand-blue text-xs font-semibold px-3 py-1.5 rounded-full">
+                <span className="inline-flex items-center gap-1.5 bg-ocean/10 text-ocean text-xs font-semibold px-3 py-1.5 rounded-full">
                   <ShieldCheck className="w-3.5 h-3.5" />
                   Your $500 excess — we cover it
                 </span>
               </div>
 
               {/* Send me my saving */}
-              <div className="border-t border-brand-teal/10 pt-3">
+              <div className="border-t border-moss/10 pt-3">
                 {savingStatus === "done" ? (
-                  <p className="text-sm text-center text-brand-teal font-medium flex items-center justify-center gap-1.5">
+                  <p className="text-sm text-center text-moss font-medium flex items-center justify-center gap-1.5">
                     <Check className="w-4 h-4" /> Sent — check your inbox.
                   </p>
                 ) : (
@@ -396,12 +396,12 @@ export default function SavingsCalculator() {
                         onChange={(e) => setSavingEmail(e.target.value)}
                         placeholder="you@email.com"
                         aria-label="Your email"
-                        className="flex-1 px-3 py-2 rounded-lg border border-slate-200 text-sm focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/20 outline-none"
+                        className="flex-1 px-3 py-2 rounded-lg border border-slate-200 text-sm focus:border-ocean focus:ring-2 focus:ring-sky/20 outline-none"
                       />
                       <button
                         onClick={sendSaving}
                         disabled={savingStatus === "loading"}
-                        className="inline-flex items-center justify-center gap-1.5 bg-brand-blue hover:bg-brand-blue-dark text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors disabled:opacity-70 whitespace-nowrap"
+                        className="inline-flex items-center justify-center gap-1.5 bg-ocean hover:bg-moss text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors disabled:opacity-70 whitespace-nowrap"
                       >
                         {savingStatus === "loading" ? <Loader2 className="w-4 h-4 animate-spin" /> : <Mail className="w-4 h-4" />}
                         Send me my saving

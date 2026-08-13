@@ -74,11 +74,11 @@ function ResetPasswordForm() {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center gap-3 mb-4">
-            <div className="w-12 h-12 bg-brand-blue rounded-lg flex items-center justify-center shadow-lg">
+            <div className="w-12 h-12 bg-ocean rounded-lg flex items-center justify-center shadow-lg">
               <BoostIcon className="w-7 h-7 text-white" />
             </div>
             <span className="text-3xl font-bold text-white">
-              <span className="text-brand-blue">Boost</span>Wellbeing
+              <span className="text-ocean">Boost</span>Wellbeing
             </span>
           </Link>
           <h1 className="text-2xl font-bold text-white mb-2">Set New Password</h1>

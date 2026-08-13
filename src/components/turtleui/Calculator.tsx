@@ -58,7 +58,7 @@ export function CalculatorSection({
           onClick={() => setIsOpen(!isOpen)}
           className="flex items-center justify-between w-full text-left mb-4 group"
         >
-          <h3 className="text-xl font-semibold text-slate-900 group-hover:text-brand-blue transition-colors">
+          <h3 className="text-xl font-semibold text-slate-900 group-hover:text-ocean transition-colors">
             {title}
           </h3>
           <svg

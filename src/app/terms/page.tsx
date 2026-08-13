@@ -87,7 +87,7 @@ export default function TermsPage() {
             <section>
               <h2 className="text-2xl font-semibold text-slate-900 mb-3">Contact</h2>
               <p className="text-slate-700 leading-relaxed">
-                Questions about these terms? Contact us at <a href="mailto:contact@boostwellbeing.co.nz" className="text-brand-blue hover:underline">contact@boostwellbeing.co.nz</a>.
+                Questions about these terms? Contact us at <a href="mailto:contact@boostwellbeing.co.nz" className="text-sky hover:underline">contact@boostwellbeing.co.nz</a>.
               </p>
             </section>
           </div>
