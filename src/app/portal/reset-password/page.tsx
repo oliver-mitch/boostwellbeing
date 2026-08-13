@@ -4,7 +4,7 @@ import { useState, useEffect, Suspense, type FormEvent } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { Lock, CheckCircle } from 'lucide-react';
-import { BoostIcon } from '@/components/icons/BoostIcon';
+import { BrandLogo } from '@/components/BrandLogo';
 
 function ResetPasswordForm() {
   const router = useRouter();
@@ -74,12 +74,7 @@ function ResetPasswordForm() {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center gap-3 mb-4">
-            <div className="w-12 h-12 bg-ocean rounded-lg flex items-center justify-center shadow-lg">
-              <BoostIcon className="w-7 h-7 text-white" />
-            </div>
-            <span className="text-3xl font-bold text-white">
-              <span className="text-ocean">Boost</span>Wellbeing
-            </span>
+            <BrandLogo variant="negative" className="h-11 w-auto" priority />
           </Link>
           <h1 className="text-2xl font-bold text-white mb-2">Set New Password</h1>
           <p className="text-slate-400">Create a strong password for your account</p>

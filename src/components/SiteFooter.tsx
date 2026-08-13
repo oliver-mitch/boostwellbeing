@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { BoostIcon } from '@/components/icons/BoostIcon';
+import { BrandLogo } from '@/components/BrandLogo';
 
 interface SiteFooterProps {
   showReferences?: boolean;
@@ -20,14 +20,8 @@ export function SiteFooter({ showReferences = false, additionalDisclaimer }: Sit
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           <div>
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-ocean rounded-lg flex items-center justify-center">
-                <BoostIcon className="w-6 h-6 text-white" />
-              </div>
-              <span className="text-xl font-bold">
-                <span className="text-ocean">Boost</span>
-                <span className="text-white">Wellbeing</span>
-              </span>
+            <div className="mb-4">
+              <BrandLogo variant="negative" className="h-8 w-auto" />
             </div>
             <p className="text-sm text-white/60">
               Distributor of Southern Cross Health Society plans

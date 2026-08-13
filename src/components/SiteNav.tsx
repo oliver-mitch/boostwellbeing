@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Phone, Menu, X } from 'lucide-react';
-import { BoostIcon } from '@/components/icons/BoostIcon';
+import { BrandLogo } from '@/components/BrandLogo';
 import { trackEvent } from '@/lib/analytics';
 
 interface SiteNavProps {
@@ -34,16 +34,10 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-ocean rounded-lg flex items-center justify-center shadow-lg">
-              <BoostIcon className="w-6 h-6 text-white" />
-            </div>
             <div className="flex flex-col">
-              <span className="text-2xl font-bold">
-                <span className="text-ocean">Boost</span>
-                <span className={isDark ? 'text-white' : 'text-ocean'}>Wellbeing</span>
-              </span>
+              <BrandLogo variant={isDark ? 'negative' : 'positive'} className="h-9 w-auto" priority />
               {isDark && (
-                <span className="text-xs text-white/70 font-medium">
+                <span className="text-xs text-white/70 font-medium mt-1">
                   Better Health Starts at Work
                 </span>
               )}

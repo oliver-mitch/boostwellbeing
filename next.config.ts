@@ -9,6 +9,10 @@ const nextConfig: NextConfig = {
   },
   images: {
     domains: ['boostwellbeing.co.nz'],
+    // Brand logo lock-ups in public/brand are SVGs served through next/image.
+    dangerouslyAllowSVG: true,
+    contentDispositionType: 'attachment',
+    contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
   },
   webpack: (config) => {
     config.resolve.alias = {

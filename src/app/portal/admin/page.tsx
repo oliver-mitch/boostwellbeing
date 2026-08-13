@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { Users, Mail, Trash2, Copy, CheckCircle, Plus, LogOut } from 'lucide-react';
 import { signOut } from 'next-auth/react';
 import Link from 'next/link';
-import { BoostIcon } from '@/components/icons/BoostIcon';
+import { BrandLogo } from '@/components/BrandLogo';
 
 interface InviteToken {
   id: string;
@@ -144,10 +144,8 @@ export default function AdminPage() {
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
             <Link href="/" className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-ocean rounded-lg flex items-center justify-center shadow-lg">
-                <BoostIcon className="w-6 h-6 text-white" />
-              </div>
-              <span className="text-2xl font-bold text-slate-800">Admin Portal</span>
+              <BrandLogo variant="positive" className="h-8 w-auto" />
+              <span className="text-lg font-semibold text-slate-500 border-l border-slate-200 pl-3">Admin</span>
             </Link>
             <div className="flex items-center gap-4">
               <Link href="/portal" className="text-sky hover:underline">Client Portal</Link>

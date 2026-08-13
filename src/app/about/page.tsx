@@ -54,7 +54,7 @@ export default function AboutPage() {
                   </div>
                   <div className="text-center mt-6">
                     <h3 className="text-2xl font-bold text-ocean">Oliver Mitch</h3>
-                    <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-ocean">Boost</span>Wellbeing</p>
+                    <p className="text-slate-600 font-semibold">Co-Founder, BoostWellbeing</p>
                     <div className="flex flex-col items-center gap-2 mt-4">
                       <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">
                         <Phone className="w-4 h-4" /> 021 720 710
@@ -90,7 +90,7 @@ export default function AboutPage() {
                   </div>
                   <div className="text-center mt-6">
                     <h3 className="text-2xl font-bold text-ocean">Ashley Griffiths</h3>
-                    <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-ocean">Boost</span>Wellbeing</p>
+                    <p className="text-slate-600 font-semibold">Co-Founder, BoostWellbeing</p>
                     <div className="flex flex-col items-center gap-2 mt-4">
                       <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">
                         <Phone className="w-4 h-4" /> 021 720 710
