@@ -78,7 +78,7 @@ export function ToggleCard({
           )}
           <div className="flex-1">
             <div className="flex items-center gap-2">
-              <h4 className="text-base font-semibold text-slate-900">{title}</h4>
+              <h4 className="text-base font-semibold text-ocean">{title}</h4>
               {badge && (
                 <span className="px-2 py-0.5 text-xs font-medium bg-amber-100 text-amber-700 rounded-full">
                   {badge}

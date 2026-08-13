@@ -259,7 +259,7 @@ export default function TcsProposalCompanion() {
       value: m.health,
       icon: Clock,
       color: '#2B3A4A', // ink
-      bg: 'bg-slate-50',
+      bg: 'bg-cream',
       border: 'border-slate-200',
       text: 'text-[#2B3A4A]',
     },
@@ -267,7 +267,7 @@ export default function TcsProposalCompanion() {
 
   if (status === 'loading') {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-slate-50">
+      <div className="min-h-screen flex items-center justify-center bg-cream">
         <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-ocean" />
       </div>
     );
@@ -275,7 +275,7 @@ export default function TcsProposalCompanion() {
   if (!session) return null;
 
   return (
-    <div className="min-h-screen bg-slate-50">
+    <div className="min-h-screen bg-cream">
 
       {/* ── Header ─────────────────────────────────────────────────────────── */}
       <header className="sticky top-0 z-20 bg-white border-b border-slate-200 shadow-sm">
@@ -291,7 +291,7 @@ export default function TcsProposalCompanion() {
             <span className="text-slate-300">|</span>
             <div>
               <p className="text-xs text-slate-400 leading-none">Proposal Companion</p>
-              <h1 className="text-base font-semibold text-slate-900 leading-tight font-poppins">
+              <h1 className="text-base font-semibold text-ocean leading-tight font-poppins">
                 TCS NZ
               </h1>
             </div>
@@ -344,7 +344,7 @@ export default function TcsProposalCompanion() {
 
         {/* ── Configuration ───────────────────────────────────────────────── */}
         <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
-          <h3 className="text-lg font-semibold text-slate-900 font-poppins mb-6">
+          <h3 className="text-lg font-semibold text-ocean font-poppins mb-6">
             Configure your scenario
           </h3>
 
@@ -362,7 +362,7 @@ export default function TcsProposalCompanion() {
                       className={`py-2.5 px-4 rounded-xl text-sm font-semibold transition-all border ${
                         risk === r
                           ? 'bg-ocean text-white border-ocean shadow'
-                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-ocean'
+                          : 'bg-cream text-slate-700 border-slate-200 hover:border-ocean'
                       }`}
                     >
                       {r === 'entry' ? 'Entry' : 'Enhanced'}
@@ -387,7 +387,7 @@ export default function TcsProposalCompanion() {
                       className={`relative py-2.5 px-3 rounded-xl text-left text-sm transition-all border ${
                         plan === p.code
                           ? 'bg-ocean text-white border-ocean shadow'
-                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:border-ocean'
+                          : 'bg-cream text-slate-700 border-slate-200 hover:border-ocean'
                       }`}
                     >
                       <span className="block font-semibold leading-tight">{p.label}</span>
@@ -470,7 +470,7 @@ export default function TcsProposalCompanion() {
 
           {/* Donut chart */}
           <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
-            <h3 className="text-lg font-semibold text-slate-900 font-poppins mb-6">
+            <h3 className="text-lg font-semibold text-ocean font-poppins mb-6">
               Premium breakdown per employee
             </h3>
             <div className="flex flex-col sm:flex-row items-center gap-6">
@@ -492,7 +492,7 @@ export default function TcsProposalCompanion() {
                       <span className="text-sm text-slate-700">{label}</span>
                     </div>
                     <div className="text-right">
-                      <span className="text-sm font-semibold text-slate-900">{fmt(value)}</span>
+                      <span className="text-sm font-semibold text-ocean">{fmt(value)}</span>
                       <span className="text-xs text-slate-400 ml-1">
                         ({Math.round((value / m.perHead) * 100)}%)
                       </span>
@@ -505,18 +505,18 @@ export default function TcsProposalCompanion() {
 
           {/* Recap table */}
           <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 sm:p-8">
-            <h3 className="text-lg font-semibold text-slate-900 font-poppins mb-6">
+            <h3 className="text-lg font-semibold text-ocean font-poppins mb-6">
               Premium summary
             </h3>
 
             <div className="space-y-3">
               <div className="flex justify-between items-center py-3 border-b border-slate-100">
                 <span className="text-sm text-slate-600">Staff headcount</span>
-                <span className="text-sm font-semibold text-slate-900">{staff}</span>
+                <span className="text-sm font-semibold text-ocean">{staff}</span>
               </div>
               <div className="flex justify-between items-center py-3 border-b border-slate-100">
                 <span className="text-sm text-slate-600">Average age</span>
-                <span className="text-sm font-semibold text-slate-900">{age} years</span>
+                <span className="text-sm font-semibold text-ocean">{age} years</span>
               </div>
               <div className="flex justify-between items-center py-3 border-b border-slate-100">
                 <span className="text-sm text-slate-600">Risk profile</span>
@@ -526,7 +526,7 @@ export default function TcsProposalCompanion() {
               </div>
               <div className="flex justify-between items-center py-3 border-b border-slate-100">
                 <span className="text-sm text-slate-600">Plan</span>
-                <span className="text-sm font-semibold text-slate-900 text-right">
+                <span className="text-sm font-semibold text-ocean text-right">
                   {PLANS.find(p => p.code === plan)?.label}{' '}
                   <span className="font-normal text-slate-500">
                     {PLANS.find(p => p.code === plan)?.sub}
@@ -535,9 +535,9 @@ export default function TcsProposalCompanion() {
               </div>
 
               <div className="pt-2 space-y-2">
-                <div className="flex justify-between items-center py-2 rounded-xl px-3 bg-slate-50">
+                <div className="flex justify-between items-center py-2 rounded-xl px-3 bg-cream">
                   <span className="text-sm font-medium text-slate-700">Per head (annual)</span>
-                  <span className="text-base font-bold text-slate-900 font-poppins">
+                  <span className="text-base font-bold text-ocean font-poppins">
                     {fmt(m.perHead)}
                   </span>
                 </div>
@@ -563,7 +563,7 @@ export default function TcsProposalCompanion() {
         <div className="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
           <button
             onClick={() => setShowDisclaimer(d => !d)}
-            className="w-full flex items-center justify-between px-6 py-4 text-left hover:bg-slate-50 transition-colors"
+            className="w-full flex items-center justify-between px-6 py-4 text-left hover:bg-cream transition-colors"
           >
             <span className="text-sm font-medium text-slate-600">Notes &amp; methodology</span>
             {showDisclaimer ? (

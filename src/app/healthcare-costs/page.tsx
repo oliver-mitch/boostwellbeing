@@ -41,7 +41,7 @@ export default function HealthcareCostsPage() {
       <main className="py-20">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto">
-            <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+            <h1 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
               The Real Cost of Healthcare in New Zealand
             </h1>
             <p className="text-xl text-slate-600 mb-4 leading-relaxed">
@@ -66,7 +66,7 @@ export default function HealthcareCostsPage() {
                   <div key={proc.name} className="group">
                     <div className="flex items-center justify-between mb-1">
                       <span className="text-sm font-medium text-slate-800">{proc.name}</span>
-                      <span className="text-sm font-semibold text-slate-900 tabular-nums">
+                      <span className="text-sm font-semibold text-ocean tabular-nums">
                         {formatCost(proc.low)} – {formatCost(proc.high)}
                       </span>
                     </div>
@@ -102,7 +102,7 @@ export default function HealthcareCostsPage() {
               <div className="flex items-start gap-4">
                 <AlertTriangle className="w-8 h-8 text-amber-600 flex-shrink-0 mt-1" />
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-2">
+                  <h3 className="text-xl font-bold text-ocean mb-2">
                     Public waiting lists are long and getting longer
                   </h3>
                   <p className="text-slate-700 leading-relaxed">

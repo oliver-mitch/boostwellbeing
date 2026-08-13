@@ -31,7 +31,7 @@ export function FAQ({ items, className = '' }: FAQProps) {
             onClick={() => toggleItem(index)}
             className="w-full px-6 py-5 flex items-center justify-between text-left group"
           >
-            <span className="text-lg font-semibold text-slate-900 group-hover:text-ocean transition-colors pr-4">
+            <span className="text-lg font-semibold text-ocean group-hover:text-ocean transition-colors pr-4">
               {item.question}
             </span>
             <ChevronDown
@@ -67,7 +67,7 @@ export function FAQSection({ title, description, items, className = '' }: FAQSec
   return (
     <div className={`space-y-8 ${className}`}>
       <div className="text-center space-y-4">
-        <h2 className="text-3xl md:text-4xl font-bold text-slate-900">{title}</h2>
+        <h2 className="text-3xl md:text-4xl font-bold text-ocean">{title}</h2>
         {description && (
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">{description}</p>
         )}

@@ -125,7 +125,7 @@ export default function AdminPage() {
 
   if (status === 'loading' || loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-br from-cream to-slate-100 flex items-center justify-center">
         <div className="text-center">
           <div className="w-16 h-16 border-4 border-ocean border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-slate-600">Loading admin panel...</p>
@@ -139,7 +139,7 @@ export default function AdminPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-cream to-slate-100">
       <header className="bg-white shadow-sm border-b border-slate-200">
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
@@ -182,7 +182,7 @@ export default function AdminPage() {
             <div className="flex items-center justify-between mb-6">
               <div className="flex items-center gap-2">
                 <Mail className="w-6 h-6 text-ocean" />
-                <h2 className="text-2xl font-bold text-slate-900">Client Invitations</h2>
+                <h2 className="text-2xl font-bold text-ocean">Client Invitations</h2>
               </div>
               <button
                 onClick={() => setShowInviteForm(!showInviteForm)}
@@ -288,7 +288,7 @@ export default function AdminPage() {
           <div className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8">
             <div className="flex items-center gap-2 mb-6">
               <Users className="w-6 h-6 text-green-600" />
-              <h2 className="text-2xl font-bold text-slate-900">Registered Users</h2>
+              <h2 className="text-2xl font-bold text-ocean">Registered Users</h2>
             </div>
             <div className="overflow-x-auto">
               <table className="w-full">

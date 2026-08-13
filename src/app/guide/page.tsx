@@ -62,7 +62,7 @@ export default function GuidePage() {
               <HelpCircle className="w-4 h-4" />
               Free Guide
             </div>
-            <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+            <h1 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
               5 Questions Before Choosing Workplace Health Insurance
             </h1>
             <p className="text-xl text-slate-600 leading-relaxed">
@@ -77,7 +77,7 @@ export default function GuidePage() {
                   <div className="w-10 h-10 bg-ocean rounded-full flex items-center justify-center flex-shrink-0">
                     <span className="text-lg font-bold text-white">{q.number}</span>
                   </div>
-                  <h2 className="text-2xl font-bold text-slate-900">{q.question}</h2>
+                  <h2 className="text-2xl font-bold text-ocean">{q.question}</h2>
                 </div>
                 <p className="text-slate-700 leading-relaxed mb-4 pl-14">
                   {q.explanation}

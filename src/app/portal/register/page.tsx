@@ -93,7 +93,7 @@ function RegisterForm() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
+      <div className="min-h-screen bg-gradient-to-br from-ocean to-ocean-dark flex items-center justify-center p-6">
         <div className="text-center">
           <div className="w-16 h-16 border-4 border-ocean border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-white">Validating invitation...</p>
@@ -104,13 +104,13 @@ function RegisterForm() {
 
   if (success) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
+      <div className="min-h-screen bg-gradient-to-br from-ocean to-ocean-dark flex items-center justify-center p-6">
         <div className="w-full max-w-md">
           <div className="bg-white rounded-2xl shadow-2xl p-8 text-center">
             <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
               <Shield className="w-8 h-8 text-green-600" />
             </div>
-            <h2 className="text-2xl font-bold text-slate-900 mb-2">Account Created</h2>
+            <h2 className="text-2xl font-bold text-ocean mb-2">Account Created</h2>
             <p className="text-slate-600 mb-4">
               Your account has been created. You&apos;ll be redirected to the login page shortly.
             </p>
@@ -125,13 +125,13 @@ function RegisterForm() {
 
   if (error && !inviteData) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
+      <div className="min-h-screen bg-gradient-to-br from-ocean to-ocean-dark flex items-center justify-center p-6">
         <div className="w-full max-w-md">
           <div className="bg-white rounded-2xl shadow-2xl p-8 text-center">
             <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
               <Shield className="w-8 h-8 text-red-600" />
             </div>
-            <h2 className="text-2xl font-bold text-slate-900 mb-2">Invalid Invitation</h2>
+            <h2 className="text-2xl font-bold text-ocean mb-2">Invalid Invitation</h2>
             <p className="text-slate-600 mb-4">{error}</p>
             <Link href="/portal/login" className="text-sky hover:underline">Go to Login</Link>
           </div>
@@ -141,7 +141,7 @@ function RegisterForm() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
+    <div className="min-h-screen bg-gradient-to-br from-ocean to-ocean-dark flex items-center justify-center p-6">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center gap-3 mb-4">
@@ -187,7 +187,7 @@ function RegisterForm() {
                 <input
                   id="email" type="email" disabled
                   value={inviteData?.email || ''}
-                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg bg-slate-50 text-slate-600"
+                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg bg-cream text-slate-600"
                 />
               </div>
             </div>
@@ -200,7 +200,7 @@ function RegisterForm() {
                   <input
                     id="company" type="text" disabled
                     value={inviteData.company_name}
-                    className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg bg-slate-50 text-slate-600"
+                    className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg bg-cream text-slate-600"
                   />
                 </div>
               </div>
@@ -261,7 +261,7 @@ function RegisterForm() {
 export default function RegisterPage() {
   return (
     <Suspense fallback={
-      <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
+      <div className="min-h-screen bg-gradient-to-br from-ocean to-ocean-dark flex items-center justify-center p-6">
         <div className="text-center">
           <div className="w-16 h-16 border-4 border-ocean border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-white">Loading...</p>

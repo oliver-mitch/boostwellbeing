@@ -27,7 +27,7 @@ export default function BoostWellbeingSurveyPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50">
+    <div className="min-h-screen bg-gradient-to-br from-cream via-white to-blue-50">
       <SiteNav variant="light" />
 
       {/* Hero Section */}
@@ -42,7 +42,7 @@ export default function BoostWellbeingSurveyPage() {
             <Brain className="w-4 h-4" />
             Free Science-Backed Assessment
           </div>
-          <h1 className="text-4xl md:text-6xl font-bold text-slate-900 mb-4">
+          <h1 className="text-4xl md:text-6xl font-bold text-ocean mb-4">
             How's your workplace wellbeing?
           </h1>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto mb-8">
@@ -89,7 +89,7 @@ export default function BoostWellbeingSurveyPage() {
             <div className="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-4">
               <Brain className="w-6 h-6 text-purple-600" />
             </div>
-            <h3 className="font-semibold text-slate-900 mb-2">Career Wellbeing</h3>
+            <h3 className="font-semibold text-ocean mb-2">Career Wellbeing</h3>
             <p className="text-sm text-slate-600">
               Measure job satisfaction, purpose, and growth opportunities in your role
             </p>
@@ -104,7 +104,7 @@ export default function BoostWellbeingSurveyPage() {
             <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-4">
               <Heart className="w-6 h-6 text-green-600" />
             </div>
-            <h3 className="font-semibold text-slate-900 mb-2">Physical & Mental Health</h3>
+            <h3 className="font-semibold text-ocean mb-2">Physical & Mental Health</h3>
             <p className="text-sm text-slate-600">
               Assess stress levels, work-life balance, and overall vitality
             </p>
@@ -119,7 +119,7 @@ export default function BoostWellbeingSurveyPage() {
             <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
               <Users className="w-6 h-6 text-blue-600" />
             </div>
-            <h3 className="font-semibold text-slate-900 mb-2">Social Connection</h3>
+            <h3 className="font-semibold text-ocean mb-2">Social Connection</h3>
             <p className="text-sm text-slate-600">
               Evaluate relationships with colleagues, managers, and sense of belonging
             </p>
@@ -134,7 +134,7 @@ export default function BoostWellbeingSurveyPage() {
             <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-4">
               <TrendingUp className="w-6 h-6 text-orange-600" />
             </div>
-            <h3 className="font-semibold text-slate-900 mb-2">Autonomy & Control</h3>
+            <h3 className="font-semibold text-ocean mb-2">Autonomy & Control</h3>
             <p className="text-sm text-slate-600">
               Understand your level of decision-making power and workplace flexibility
             </p>
@@ -149,7 +149,7 @@ export default function BoostWellbeingSurveyPage() {
             <div className="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center mb-4">
               <Award className="w-6 h-6 text-yellow-600" />
             </div>
-            <h3 className="font-semibold text-slate-900 mb-2">Recognition & Growth</h3>
+            <h3 className="font-semibold text-ocean mb-2">Recognition & Growth</h3>
             <p className="text-sm text-slate-600">
               Measure how valued you feel and your progress toward meaningful goals
             </p>
@@ -164,7 +164,7 @@ export default function BoostWellbeingSurveyPage() {
             <div className="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-4">
               <Shield className="w-6 h-6 text-indigo-600" />
             </div>
-            <h3 className="font-semibold text-slate-900 mb-2">Financial Security</h3>
+            <h3 className="font-semibold text-ocean mb-2">Financial Security</h3>
             <p className="text-sm text-slate-600">
               Assess financial stress, job security confidence, and benefits satisfaction
             </p>
@@ -179,7 +179,7 @@ export default function BoostWellbeingSurveyPage() {
           className="mt-16 bg-gradient-to-br from-purple-50 via-blue-50 to-green-50 rounded-3xl p-10"
         >
           <div className="text-center mb-8">
-            <h2 className="text-3xl font-bold text-slate-900 mb-3">
+            <h2 className="text-3xl font-bold text-ocean mb-3">
               Why take this assessment?
             </h2>
             <p className="text-lg text-slate-600 max-w-2xl mx-auto">
@@ -194,7 +194,7 @@ export default function BoostWellbeingSurveyPage() {
                   <CheckCircle className="w-5 h-5 text-purple-600" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-slate-900 mb-2">Self-awareness</h4>
+                  <h4 className="font-semibold text-ocean mb-2">Self-awareness</h4>
                   <p className="text-sm text-slate-600">
                     Gain clarity on which areas of your work life are thriving and which need attention
                   </p>
@@ -208,7 +208,7 @@ export default function BoostWellbeingSurveyPage() {
                   <CheckCircle className="w-5 h-5 text-green-600" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-slate-900 mb-2">Actionable insights</h4>
+                  <h4 className="font-semibold text-ocean mb-2">Actionable insights</h4>
                   <p className="text-sm text-slate-600">
                     Receive personalised recommendations based on your unique results
                   </p>
@@ -222,7 +222,7 @@ export default function BoostWellbeingSurveyPage() {
                   <CheckCircle className="w-5 h-5 text-blue-600" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-slate-900 mb-2">Benchmarking</h4>
+                  <h4 className="font-semibold text-ocean mb-2">Benchmarking</h4>
                   <p className="text-sm text-slate-600">
                     See how your wellbeing compares to workplace wellbeing standards
                   </p>
@@ -236,7 +236,7 @@ export default function BoostWellbeingSurveyPage() {
                   <CheckCircle className="w-5 h-5 text-orange-600" />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-slate-900 mb-2">Track progress</h4>
+                  <h4 className="font-semibold text-ocean mb-2">Track progress</h4>
                   <p className="text-sm text-slate-600">
                     Retake quarterly to monitor improvements and identify trends over time
                   </p>
@@ -264,7 +264,7 @@ export default function BoostWellbeingSurveyPage() {
           className="mt-12 bg-white rounded-2xl shadow-lg border border-slate-200/50 p-8"
         >
           <div className="text-center mb-6">
-            <h3 className="text-2xl font-bold text-slate-900 mb-3">
+            <h3 className="text-2xl font-bold text-ocean mb-3">
               Built on proven research
             </h3>
             <p className="text-slate-600 max-w-3xl mx-auto">
@@ -273,16 +273,16 @@ export default function BoostWellbeingSurveyPage() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 text-sm text-slate-600">
-            <div className="text-center p-4 bg-slate-50 rounded-xl">
-              <p className="font-semibold text-slate-900 mb-2">Gallup Wellbeing Model</p>
+            <div className="text-center p-4 bg-cream rounded-xl">
+              <p className="font-semibold text-ocean mb-2">Gallup Wellbeing Model</p>
               <p>5 essential elements of wellbeing validated across 150+ countries</p>
             </div>
-            <div className="text-center p-4 bg-slate-50 rounded-xl">
-              <p className="font-semibold text-slate-900 mb-2">PERMA Framework</p>
+            <div className="text-center p-4 bg-cream rounded-xl">
+              <p className="font-semibold text-ocean mb-2">PERMA Framework</p>
               <p>Positive psychology's evidence-based model for human flourishing</p>
             </div>
-            <div className="text-center p-4 bg-slate-50 rounded-xl">
-              <p className="font-semibold text-slate-900 mb-2">WEMWBS Scale</p>
+            <div className="text-center p-4 bg-cream rounded-xl">
+              <p className="font-semibold text-ocean mb-2">WEMWBS Scale</p>
               <p>Warwick-Edinburgh Mental Wellbeing validated measurement scale</p>
             </div>
           </div>

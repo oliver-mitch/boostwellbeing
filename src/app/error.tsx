@@ -15,12 +15,12 @@ export default function Error({
   }, [error]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center p-6">
+    <div className="min-h-screen bg-gradient-to-br from-cream to-slate-100 flex items-center justify-center p-6">
       <div className="max-w-md w-full text-center">
         <div className="w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
           <span className="text-3xl">⚠</span>
         </div>
-        <h1 className="text-2xl font-bold text-slate-900 mb-3">
+        <h1 className="text-2xl font-bold text-ocean mb-3">
           Something went wrong
         </h1>
         <p className="text-slate-600 mb-8">

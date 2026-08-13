@@ -193,7 +193,7 @@ export default function WellbeingResults({
   const statusColors = getColorClasses(overallStatus.color);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-cream via-white to-slate-100">
       <div className="container mx-auto px-6 py-8">
         {/* Header */}
         <motion.div
@@ -206,7 +206,7 @@ export default function WellbeingResults({
             <CheckCircle className="w-4 h-4" />
             Assessment Complete
           </div>
-          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+          <h1 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
             Your Wellbeing Results
           </h1>
           <p className="text-xl text-slate-600 max-w-2xl mx-auto">
@@ -226,7 +226,7 @@ export default function WellbeingResults({
               <div className="text-center md:text-left">
                 <div className="flex items-center justify-center md:justify-start gap-3 mb-4">
                   <StatusIcon className={`w-10 h-10 ${statusColors.text}`} />
-                  <h2 className="text-3xl font-bold text-slate-900">{overallStatus.label}</h2>
+                  <h2 className="text-3xl font-bold text-ocean">{overallStatus.label}</h2>
                 </div>
                 <p className="text-lg text-slate-700 mb-2">{overallStatus.description}</p>
                 <p className="text-sm text-slate-600">
@@ -260,7 +260,7 @@ export default function WellbeingResults({
                     />
                   </svg>
                   <div className="absolute inset-0 flex flex-col items-center justify-center">
-                    <div className="text-5xl font-bold text-slate-900">{overallScore}</div>
+                    <div className="text-5xl font-bold text-ocean">{overallScore}</div>
                     <div className="text-sm text-slate-600 mt-1">out of 100</div>
                   </div>
                 </div>
@@ -276,7 +276,7 @@ export default function WellbeingResults({
           transition={{ duration: 0.5, delay: 0.2 }}
           className="mb-8"
         >
-          <h2 className="text-2xl font-bold text-slate-900 mb-6">Your Dimension Scores</h2>
+          <h2 className="text-2xl font-bold text-ocean mb-6">Your Dimension Scores</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {dimensionScores.map((ds, index) => {
               const Icon = ds.dimension.icon;
@@ -296,11 +296,11 @@ export default function WellbeingResults({
                       <Icon className={`w-6 h-6 ${dimColors.text}`} />
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-semibold text-slate-900 mb-1">{ds.dimension.name}</h3>
+                      <h3 className="font-semibold text-ocean mb-1">{ds.dimension.name}</h3>
                       <p className="text-sm text-slate-600">{ds.dimension.description}</p>
                     </div>
                     <div className="text-right">
-                      <div className="text-2xl font-bold text-slate-900">{ds.score}</div>
+                      <div className="text-2xl font-bold text-ocean">{ds.score}</div>
                       <div className="text-xs text-slate-500">/ 100</div>
                     </div>
                   </div>
@@ -337,12 +337,12 @@ export default function WellbeingResults({
               <div className="w-10 h-10 bg-purple-100 rounded-xl flex items-center justify-center">
                 <Brain className="w-6 h-6 text-purple-600" />
               </div>
-              <h2 className="text-2xl font-bold text-slate-900">Personalised Recommendations</h2>
+              <h2 className="text-2xl font-bold text-ocean">Personalised Recommendations</h2>
             </div>
 
             <div className="space-y-4">
               {recommendations.map((rec, index) => (
-                <div key={index} className="flex items-start gap-3 p-4 bg-slate-50 rounded-xl">
+                <div key={index} className="flex items-start gap-3 p-4 bg-cream rounded-xl">
                   <div className="w-6 h-6 bg-ocean rounded-full flex items-center justify-center flex-shrink-0 mt-0.5">
                     <span className="text-white text-sm font-bold">{index + 1}</span>
                   </div>
@@ -366,7 +366,7 @@ export default function WellbeingResults({
               <div className="w-10 h-10 bg-ocean rounded-xl flex items-center justify-center">
                 <Heart className="w-6 h-6 text-white" />
               </div>
-              <h3 className="text-xl font-bold text-slate-900">For Employers</h3>
+              <h3 className="text-xl font-bold text-ocean">For Employers</h3>
             </div>
             <p className="text-slate-700 mb-6">
               Support your team's wellbeing with group health insurance. Pre-existing conditions covered, family discounts up to 25%.
@@ -383,7 +383,7 @@ export default function WellbeingResults({
               <div className="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
                 <Download className="w-6 h-6 text-blue-600" />
               </div>
-              <h3 className="text-xl font-bold text-slate-900">Save Your Results</h3>
+              <h3 className="text-xl font-bold text-ocean">Save Your Results</h3>
             </div>
             <p className="text-slate-700 mb-6">
               Want a copy of your results? We can send you a detailed PDF report with all your scores and recommendations.

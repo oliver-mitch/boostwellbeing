@@ -213,7 +213,7 @@ export default function SavingsCalculator() {
               className={`py-4 px-5 text-left transition-colors ${
                 plan === p.code
                   ? "bg-ocean text-white"
-                  : "bg-white text-slate-700 hover:bg-slate-50"
+                  : "bg-white text-slate-700 hover:bg-cream"
               }`}
               aria-pressed={plan === p.code}
             >
@@ -446,7 +446,7 @@ export function HowItWorksAccordion() {
   ];
 
   return (
-    <div className="border border-slate-200 rounded-xl overflow-hidden bg-slate-50">
+    <div className="border border-slate-200 rounded-xl overflow-hidden bg-cream">
       <button
         onClick={() => setOpen(!open)}
         className="w-full flex items-center justify-between p-5 text-left hover:bg-slate-100 transition-colors"

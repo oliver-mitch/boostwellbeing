@@ -84,7 +84,7 @@ export default function ContactPage() {
       <SiteNav variant="dark" />
 
       {/* Hero Section with Video Background */}
-      <section className="relative py-20 bg-slate-900 overflow-hidden">
+      <section className="relative py-20 bg-ocean overflow-hidden">
         <div className="absolute inset-0 -z-0">
           <video
             className="w-full h-full object-cover opacity-40"
@@ -96,7 +96,7 @@ export default function ContactPage() {
           >
             <source src="/videos/office-background.mp4" type="video/mp4" />
           </video>
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-900/60 via-slate-900/40 to-slate-900/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-ocean/60 via-ocean/40 to-ocean/80" />
         </div>
         <div className="relative z-10 container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center mb-12">
@@ -112,14 +112,14 @@ export default function ContactPage() {
           <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
             {/* Contact Form */}
             <div className="bg-white rounded-2xl shadow-2xl p-8">
-              <h2 className="text-3xl font-bold text-slate-900 mb-6">Request Your Free Consultation</h2>
+              <h2 className="text-3xl font-bold text-ocean mb-6">Request Your Free Consultation</h2>
 
               {status === 'success' ? (
                 <div className="text-center py-12">
                   <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <CheckCircle className="w-8 h-8 text-green-600" />
                   </div>
-                  <h3 className="text-2xl font-bold text-slate-900 mb-3">Thank You!</h3>
+                  <h3 className="text-2xl font-bold text-ocean mb-3">Thank You!</h3>
                   <p className="text-slate-600 leading-relaxed">
                     We'll contact you within 24 hours to schedule your consultation
                   </p>

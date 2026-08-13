@@ -27,7 +27,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
     <nav
       className={`sticky top-0 z-50 backdrop-blur-md ${
         isDark
-          ? 'bg-slate-900/80 border-b border-white/10'
+          ? 'bg-ocean/80 border-b border-white/10'
           : 'bg-white/80 border-b border-slate-200/50'
       }`}
     >
@@ -40,7 +40,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
             <div className="flex flex-col">
               <span className="text-2xl font-bold">
                 <span className="text-ocean">Boost</span>
-                <span className={isDark ? 'text-white' : 'text-slate-900'}>Wellbeing</span>
+                <span className={isDark ? 'text-white' : 'text-ocean'}>Wellbeing</span>
               </span>
               {isDark && (
                 <span className="text-xs text-white/70 font-medium">
@@ -63,7 +63,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
                       ? 'text-ocean font-semibold'
                       : isDark
                         ? 'text-white/80 hover:text-white transition-colors font-medium'
-                        : 'text-slate-600 hover:text-slate-900 transition-colors font-medium'
+                        : 'text-slate-600 hover:text-ocean transition-colors font-medium'
                   }
                 >
                   {link.label}
@@ -74,7 +74,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
               href="tel:+6421720710"
               onClick={() => trackEvent('phone_link_click', { location: 'navbar_desktop' })}
               className={`inline-flex items-center gap-1.5 font-medium ${
-                isDark ? 'text-white/80 hover:text-white' : 'text-slate-600 hover:text-slate-900'
+                isDark ? 'text-white/80 hover:text-white' : 'text-slate-600 hover:text-ocean'
               } transition-colors`}
             >
               <Phone className="w-4 h-4" />
@@ -84,7 +84,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
               href="/portal/login"
               onClick={() => trackEvent('client_login_click', { location: 'navbar_desktop' })}
               className={`text-sm font-medium transition-colors ${
-                isDark ? 'text-white/60 hover:text-white' : 'text-slate-500 hover:text-slate-900'
+                isDark ? 'text-white/60 hover:text-white' : 'text-slate-500 hover:text-ocean'
               }`}
             >
               Client Login
@@ -102,7 +102,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
             className={`md:hidden p-2 rounded-lg ${
-              isDark ? 'text-white hover:bg-white/10' : 'text-slate-900 hover:bg-slate-100'
+              isDark ? 'text-white hover:bg-white/10' : 'text-ocean hover:bg-slate-100'
             } transition-colors`}
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
           >
@@ -126,7 +126,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
                         ? 'text-ocean bg-ocean/10'
                         : isDark
                           ? 'text-white/80 hover:text-white hover:bg-white/5'
-                          : 'text-slate-700 hover:text-slate-900 hover:bg-slate-50'
+                          : 'text-slate-700 hover:text-ocean hover:bg-cream'
                     } transition-colors`}
                   >
                     {link.label}
@@ -138,7 +138,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
                 href="tel:+6421720710"
                 onClick={() => trackEvent('phone_link_click', { location: 'navbar_mobile' })}
                 className={`py-3 px-4 rounded-lg text-lg font-medium inline-flex items-center gap-2 ${
-                  isDark ? 'text-white/80 hover:text-white hover:bg-white/5' : 'text-slate-700 hover:text-slate-900 hover:bg-slate-50'
+                  isDark ? 'text-white/80 hover:text-white hover:bg-white/5' : 'text-slate-700 hover:text-ocean hover:bg-cream'
                 } transition-colors`}
               >
                 <Phone className="w-5 h-5" />
@@ -152,7 +152,7 @@ export function SiteNav({ variant = 'dark' }: SiteNavProps) {
                   setMobileOpen(false);
                 }}
                 className={`py-3 px-4 rounded-lg text-lg font-medium ${
-                  isDark ? 'text-white/70 hover:text-white hover:bg-white/5' : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+                  isDark ? 'text-white/70 hover:text-white hover:bg-white/5' : 'text-slate-600 hover:text-ocean hover:bg-cream'
                 } transition-colors`}
               >
                 Client Login

@@ -18,7 +18,7 @@ export default function AboutPage() {
       <SiteNav variant="dark" />
 
       {/* Hero Section with Video Background */}
-      <section className="relative py-20 bg-slate-900 overflow-hidden">
+      <section className="relative py-20 bg-ocean overflow-hidden">
         <div className="absolute inset-0 -z-0">
           <video
             className="w-full h-full object-cover opacity-40"
@@ -30,7 +30,7 @@ export default function AboutPage() {
           >
             <source src="/videos/office-background.mp4" type="video/mp4" />
           </video>
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-900/60 via-slate-900/40 to-slate-900/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-ocean/60 via-ocean/40 to-ocean/80" />
         </div>
         <div className="relative z-10 container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center mb-16">
@@ -53,7 +53,7 @@ export default function AboutPage() {
                     <Users className="w-24 h-24 text-white" />
                   </div>
                   <div className="text-center mt-6">
-                    <h3 className="text-2xl font-bold text-slate-900">Oliver Mitch</h3>
+                    <h3 className="text-2xl font-bold text-ocean">Oliver Mitch</h3>
                     <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-ocean">Boost</span>Wellbeing</p>
                     <div className="flex flex-col items-center gap-2 mt-4">
                       <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">
@@ -89,7 +89,7 @@ export default function AboutPage() {
                     <Heart className="w-24 h-24 text-white" />
                   </div>
                   <div className="text-center mt-6">
-                    <h3 className="text-2xl font-bold text-slate-900">Ashley Griffiths</h3>
+                    <h3 className="text-2xl font-bold text-ocean">Ashley Griffiths</h3>
                     <p className="text-slate-600 font-semibold">Co-Founder, <span className="text-ocean">Boost</span>Wellbeing</p>
                     <div className="flex flex-col items-center gap-2 mt-4">
                       <a href="tel:+6421720710" className="inline-flex items-center gap-2 text-sm text-sky hover:text-sky-dark transition-colors">

@@ -35,16 +35,16 @@
   --color-slate-800: #1E293B;
   /* --color-slate-900 removed: unused var() that duplicated Tailwind's own
      default slate-900 hex, which is also the retired brand-dark value. Use
-     the `slate-900` Tailwind utility (unaffected by this rebrand) instead. */
+     the `ocean` Tailwind utility (the v2.0 replacement) instead. */
 }
 
 @layer base {
   body {
-    @apply bg-gradient-to-br from-slate-50 via-white to-slate-100 min-h-screen text-slate-900;
+    @apply bg-gradient-to-br from-cream via-white to-cream min-h-screen text-ocean;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-bold text-slate-900;
+    @apply font-bold text-ocean;
   }
 
   /* Smooth scrolling */

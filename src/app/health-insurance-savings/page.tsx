@@ -16,13 +16,13 @@ export const metadata: Metadata = {
 
 export default function HealthInsuranceSavingsPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50">
+    <div className="min-h-screen bg-gradient-to-br from-cream via-white to-blue-50">
       <AttributionCapture />
       <SiteNav variant="light" />
 
       {/* Hero */}
       <section className="max-w-3xl mx-auto px-4 sm:px-6 pt-16 pb-10 text-center">
-        <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 leading-tight mb-5">
+        <h1 className="text-4xl sm:text-5xl font-bold text-ocean leading-tight mb-5">
           Save over $1,000 a year on your{" "}
           <span className="text-moss">family&apos;s health insurance</span>
         </h1>

@@ -175,13 +175,13 @@ export default function WorkplaceWellbeingAssessment({ onBack }: { onBack: () =>
   const Icon = currentDimension.icon;
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-cream via-white to-slate-100">
       <div className="container mx-auto px-6 py-8">
         {/* Header */}
         <div className="mb-8">
           <button
             onClick={handleBack}
-            className="flex items-center gap-2 text-slate-600 hover:text-slate-900 transition-colors mb-6"
+            className="flex items-center gap-2 text-slate-600 hover:text-ocean transition-colors mb-6"
           >
             <ArrowLeft className="w-5 h-5" />
             <span>Back</span>
@@ -213,7 +213,7 @@ export default function WorkplaceWellbeingAssessment({ onBack }: { onBack: () =>
               <Icon className={`w-7 h-7 ${colors.text}`} />
             </div>
             <div>
-              <h2 className="text-2xl font-bold text-slate-900">{currentDimension.name}</h2>
+              <h2 className="text-2xl font-bold text-ocean">{currentDimension.name}</h2>
               <p className="text-slate-600">{currentDimension.description}</p>
             </div>
           </div>
@@ -239,7 +239,7 @@ export default function WorkplaceWellbeingAssessment({ onBack }: { onBack: () =>
                       <div className="w-8 h-8 bg-slate-100 rounded-lg flex items-center justify-center flex-shrink-0">
                         <span className="font-semibold text-slate-700">{index + 1}</span>
                       </div>
-                      <p className="text-lg text-slate-900 font-medium pt-1">{question.text}</p>
+                      <p className="text-lg text-ocean font-medium pt-1">{question.text}</p>
                     </div>
                   </div>
 
@@ -324,7 +324,7 @@ export default function WorkplaceWellbeingAssessment({ onBack }: { onBack: () =>
                     ? `${dimColors.bg} border-2 ${dimColors.border}`
                     : isComplete
                     ? 'bg-blue-50 border-2 border-ocean/40'
-                    : 'bg-slate-50 border-2 border-slate-200'
+                    : 'bg-cream border-2 border-slate-200'
                 }`}
               >
                 <div className="flex items-center justify-center mb-2">
@@ -339,7 +339,7 @@ export default function WorkplaceWellbeingAssessment({ onBack }: { onBack: () =>
                   )}
                 </div>
                 <p className={`text-xs font-medium ${
-                  isCurrent || isComplete ? 'text-slate-900' : 'text-slate-500'
+                  isCurrent || isComplete ? 'text-ocean' : 'text-slate-500'
                 }`}>
                   {dim.name.split(' ')[0]}
                 </p>

@@ -148,9 +148,9 @@ export default function TeamHealthCalculator(): JSX.Element {
             {showModules && (
               <div className="space-y-2 mt-3">
                 {moduleCosts.map((mod) => (
-                  <div key={mod.name} className="flex justify-between items-center py-2 px-3 bg-slate-50 rounded-lg">
+                  <div key={mod.name} className="flex justify-between items-center py-2 px-3 bg-cream rounded-lg">
                     <span className="text-sm text-slate-700">{mod.name}</span>
-                    <span className="text-sm font-semibold font-mono text-slate-900">
+                    <span className="text-sm font-semibold font-mono text-ocean">
                       +{formatCurrency(mod.perEmployeeMonthly)}/mo
                     </span>
                   </div>

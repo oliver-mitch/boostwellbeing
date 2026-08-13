@@ -36,7 +36,7 @@ const TRUST_ITEMS = [
 
 export default function SouthernCrossSavingsPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50">
+    <div className="min-h-screen bg-gradient-to-br from-cream via-white to-blue-50">
       <AttributionCapture />
       {/* ── Site header (shared SiteNav) ── */}
       <SiteNav variant="light" />
@@ -52,7 +52,7 @@ export default function SouthernCrossSavingsPage() {
               Southern Cross distribution partner
             </div>
 
-            <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 leading-tight">
+            <h1 className="text-4xl sm:text-5xl font-bold text-ocean leading-tight">
               Same Southern Cross cover. Lower premium.{" "}
               <span className="text-moss">We pay your $500 excess.</span>
             </h1>
@@ -109,7 +109,7 @@ export default function SouthernCrossSavingsPage() {
 
       {/* ── Trust section ── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-14">
-        <h2 className="text-2xl font-bold text-slate-900 text-center mb-10">
+        <h2 className="text-2xl font-bold text-ocean text-center mb-10">
           Why Boost Wellbeing?
         </h2>
         <div className="grid sm:grid-cols-3 gap-6">
@@ -123,7 +123,7 @@ export default function SouthernCrossSavingsPage() {
                 <div className="w-10 h-10 rounded-xl bg-ocean/10 flex items-center justify-center">
                   <Icon className="w-5 h-5 text-ocean" />
                 </div>
-                <h3 className="font-semibold text-slate-900">{item.heading}</h3>
+                <h3 className="font-semibold text-ocean">{item.heading}</h3>
                 <p className="text-sm text-slate-600 leading-relaxed">{item.body}</p>
               </div>
             );

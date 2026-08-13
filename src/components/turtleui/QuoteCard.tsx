@@ -52,7 +52,7 @@ export function QuoteCard({
         {/* Header */}
         <div className="flex items-start justify-between">
           <div className="flex-1">
-            <h3 className="text-lg font-semibold text-slate-900">{title}</h3>
+            <h3 className="text-lg font-semibold text-ocean">{title}</h3>
             {description && (
               <p className="text-sm text-slate-600 mt-1">{description}</p>
             )}
@@ -64,7 +64,7 @@ export function QuoteCard({
 
         {/* Amount */}
         <div className="flex items-baseline gap-2">
-          <span className="text-4xl font-bold text-slate-900 font-mono">
+          <span className="text-4xl font-bold text-ocean font-mono">
             {formatAmount(amount)}
           </span>
           <span className="text-lg text-slate-600">{frequencyLabel[frequency]}</span>
@@ -114,7 +114,7 @@ export function QuoteResultLine({
       </div>
       <div
         className={`text-sm font-semibold font-mono ${
-          highlight ? 'text-ocean' : 'text-slate-900'
+          highlight ? 'text-ocean' : 'text-ocean'
         }`}
       >
         {typeof value === 'number' ? value.toLocaleString() : value}

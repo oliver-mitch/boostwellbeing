@@ -70,7 +70,7 @@ function ResetPasswordForm() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 flex items-center justify-center p-6">
+    <div className="min-h-screen bg-gradient-to-br from-ocean to-ocean-dark flex items-center justify-center p-6">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex items-center gap-3 mb-4">
@@ -91,7 +91,7 @@ function ResetPasswordForm() {
               <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <CheckCircle className="w-8 h-8 text-green-600" />
               </div>
-              <h3 className="text-xl font-bold text-slate-900 mb-3">Password Reset Successful!</h3>
+              <h3 className="text-xl font-bold text-ocean mb-3">Password Reset Successful!</h3>
               <p className="text-slate-600 leading-relaxed mb-6">
                 Your password has been successfully reset. You can now log in with your new password.
               </p>
@@ -152,7 +152,7 @@ function ResetPasswordForm() {
               </button>
 
               <div className="text-center">
-                <Link href="/portal/login" className="text-slate-600 hover:text-slate-900 text-sm font-medium">
+                <Link href="/portal/login" className="text-slate-600 hover:text-ocean text-sm font-medium">
                   Back to Login
                 </Link>
               </div>

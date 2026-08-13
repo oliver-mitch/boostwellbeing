@@ -21,7 +21,7 @@ export function Calculator({ title, description, children, className = '' }: Cal
       <div className="space-y-6">
         {/* Header */}
         <div className="space-y-3">
-          <h2 className="text-3xl font-bold text-slate-900">{title}</h2>
+          <h2 className="text-3xl font-bold text-ocean">{title}</h2>
           {description && (
             <p className="text-lg text-slate-600">{description}</p>
           )}
@@ -58,7 +58,7 @@ export function CalculatorSection({
           onClick={() => setIsOpen(!isOpen)}
           className="flex items-center justify-between w-full text-left mb-4 group"
         >
-          <h3 className="text-xl font-semibold text-slate-900 group-hover:text-ocean transition-colors">
+          <h3 className="text-xl font-semibold text-ocean group-hover:text-ocean transition-colors">
             {title}
           </h3>
           <svg
@@ -77,7 +77,7 @@ export function CalculatorSection({
 
   return (
     <div className="space-y-4">
-      <h3 className="text-xl font-semibold text-slate-900">{title}</h3>
+      <h3 className="text-xl font-semibold text-ocean">{title}</h3>
       <div className="space-y-4">{children}</div>
     </div>
   );
@@ -110,7 +110,7 @@ interface CalculatorResultsProps {
 
 export function CalculatorResults({ children, className = '' }: CalculatorResultsProps) {
   return (
-    <div className={`bg-gradient-to-br from-blue-50 to-slate-50 rounded-2xl p-6 space-y-4 ${className}`}>
+    <div className={`bg-gradient-to-br from-blue-50 to-cream rounded-2xl p-6 space-y-4 ${className}`}>
       {children}
     </div>
   );

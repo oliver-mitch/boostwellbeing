@@ -20,7 +20,7 @@ export default function PortalPage() {
 
   if (status === 'loading') {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center">
+      <div className="min-h-screen bg-gradient-to-br from-cream to-slate-100 flex items-center justify-center">
         <div className="text-center">
           <div className="w-16 h-16 border-4 border-blue-600 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-slate-600">Loading...</p>
@@ -34,7 +34,7 @@ export default function PortalPage() {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-cream to-slate-100">
       {/* Header */}
       <header className="bg-white shadow-sm border-b border-slate-200">
         <div className="container mx-auto px-6 py-4">
@@ -67,7 +67,7 @@ export default function PortalPage() {
       <div className="container mx-auto px-6 py-12">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold text-slate-900 mb-4">
+            <h1 className="text-4xl font-bold text-ocean mb-4">
               Client Portal
             </h1>
             <p className="text-xl text-slate-600">
@@ -81,7 +81,7 @@ export default function PortalPage() {
               <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg">
                 <Heart className="w-8 h-8 text-white" />
               </div>
-              <h2 className="text-2xl font-bold text-slate-900 mb-3">
+              <h2 className="text-2xl font-bold text-ocean mb-3">
                 Health Plan Selector
               </h2>
               <p className="text-slate-600 mb-6">
@@ -100,7 +100,7 @@ export default function PortalPage() {
               <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg">
                 <Shield className="w-8 h-8 text-white" />
               </div>
-              <h2 className="text-2xl font-bold text-slate-900 mb-3">
+              <h2 className="text-2xl font-bold text-ocean mb-3">
                 Your Resources
               </h2>
               <p className="text-slate-600 mb-6">
@@ -109,19 +109,19 @@ export default function PortalPage() {
               <div className="space-y-3">
                 <Link
                   href="/portal/plan-selector"
-                  className="block px-4 py-3 bg-slate-50 hover:bg-slate-100 rounded-lg transition-colors text-slate-700 font-medium"
+                  className="block px-4 py-3 bg-cream hover:bg-slate-100 rounded-lg transition-colors text-slate-700 font-medium"
                 >
                   📊 Your Plan Summary
                 </Link>
                 <Link
                   href="/survey"
-                  className="block px-4 py-3 bg-slate-50 hover:bg-slate-100 rounded-lg transition-colors text-slate-700 font-medium"
+                  className="block px-4 py-3 bg-cream hover:bg-slate-100 rounded-lg transition-colors text-slate-700 font-medium"
                 >
                   📚 Wellbeing Assessment
                 </Link>
                 <Link
                   href="/contact"
-                  className="block px-4 py-3 bg-slate-50 hover:bg-slate-100 rounded-lg transition-colors text-slate-700 font-medium"
+                  className="block px-4 py-3 bg-cream hover:bg-slate-100 rounded-lg transition-colors text-slate-700 font-medium"
                 >
                   💬 Contact Support
                 </Link>
@@ -131,7 +131,7 @@ export default function PortalPage() {
 
           {/* Features Banner */}
           <div className="mt-12 bg-gradient-to-r from-blue-50 to-green-50 border-2 border-blue-200 rounded-2xl p-8">
-            <h3 className="text-xl font-bold text-slate-900 mb-3">
+            <h3 className="text-xl font-bold text-ocean mb-3">
               Your Portal Features
             </h3>
             <p className="text-slate-700 mb-4">

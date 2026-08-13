@@ -89,7 +89,7 @@ function LeadModal({ kind, onClose }: { kind: LeadType; onClose: () => void }) {
 
   return (
     <div
-      className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4"
+      className="fixed inset-0 z-[60] flex items-center justify-center bg-ocean/50 backdrop-blur-sm p-4"
       onClick={onClose}
     >
       <div
@@ -100,7 +100,7 @@ function LeadModal({ kind, onClose }: { kind: LeadType; onClose: () => void }) {
         aria-label={cfg.title}
       >
         <div className="flex items-start justify-between gap-4 mb-1">
-          <h3 className="text-lg font-bold text-slate-900">{cfg.title}</h3>
+          <h3 className="text-lg font-bold text-ocean">{cfg.title}</h3>
           <button onClick={onClose} aria-label="Close" className="text-slate-400 hover:text-slate-600">
             <X className="w-5 h-5" />
           </button>
@@ -109,7 +109,7 @@ function LeadModal({ kind, onClose }: { kind: LeadType; onClose: () => void }) {
         {status === "done" ? (
           <div className="py-6 text-center space-y-3">
             <CheckCircle className="w-12 h-12 text-moss mx-auto" />
-            <p className="font-semibold text-slate-900">Thanks — we've got it.</p>
+            <p className="font-semibold text-ocean">Thanks — we've got it.</p>
             <p className="text-sm text-slate-500">
               {kind === "book_call"
                 ? "An adviser will be in touch shortly."

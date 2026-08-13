@@ -92,7 +92,7 @@ export default function HomePage() {
       <SiteNav variant="dark" />
 
       {/* Hero */}
-      <section className="relative py-32 bg-slate-900 overflow-hidden">
+      <section className="relative py-32 bg-ocean overflow-hidden">
         <div className="absolute inset-0 -z-0">
           <video
             className="w-full h-full object-cover opacity-40"
@@ -105,7 +105,7 @@ export default function HomePage() {
           >
             <source src="/videos/office-background.mp4" type="video/mp4" />
           </video>
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-900/60 via-slate-900/40 to-slate-900/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-ocean/60 via-ocean/40 to-ocean/80" />
         </div>
         <div className="relative z-10 container mx-auto px-6">
           <div className="max-w-5xl mx-auto text-center">
@@ -177,7 +177,7 @@ export default function HomePage() {
           <div className="max-w-5xl mx-auto">
             <ScrollReveal>
               <div className="text-center mb-12">
-                <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6">
+                <h2 className="text-4xl md:text-5xl font-bold text-ocean mb-6">
                   We&apos;re Not Just a Broker
                 </h2>
                 <p className="text-lg text-slate-700 leading-relaxed max-w-3xl mx-auto">
@@ -192,7 +192,7 @@ export default function HomePage() {
                   <div className="w-14 h-14 bg-ocean rounded-2xl flex items-center justify-center mb-5 shadow-lg">
                     <MessageSquare className="w-7 h-7 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-3">Plain Language</h3>
+                  <h3 className="text-xl font-bold text-ocean mb-3">Plain Language</h3>
                   <p className="text-slate-700 leading-relaxed">
                     We translate insurance into practical decisions — no jargon, no pressure. You&apos;ll understand exactly what you&apos;re getting.
                   </p>
@@ -204,7 +204,7 @@ export default function HomePage() {
                   <div className="w-14 h-14 bg-moss rounded-2xl flex items-center justify-center mb-5 shadow-lg">
                     <Users className="w-7 h-7 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-3">Personal Service</h3>
+                  <h3 className="text-xl font-bold text-ocean mb-3">Personal Service</h3>
                   <p className="text-slate-700 leading-relaxed">
                     You work directly with Oliver or Ashley from first call to ongoing support. No rotating account managers.
                   </p>
@@ -216,7 +216,7 @@ export default function HomePage() {
                   <div className="w-14 h-14 bg-sky rounded-2xl flex items-center justify-center mb-5 shadow-lg">
                     <Heart className="w-7 h-7 text-white" />
                   </div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-3">Beyond the Policy</h3>
+                  <h3 className="text-xl font-bold text-ocean mb-3">Beyond the Policy</h3>
                   <p className="text-slate-700 leading-relaxed">
                     We handle employee communications, onboarding, and connect health insurance into your wider wellbeing strategy.
                   </p>
@@ -228,11 +228,11 @@ export default function HomePage() {
       </section>
 
       {/* Why Southern Cross — with condensed business case */}
-      <section id="why-southern-cross" className="relative py-24 bg-gradient-to-br from-slate-50 to-white">
+      <section id="why-southern-cross" className="relative py-24 bg-gradient-to-br from-cream to-white">
         <div className="container mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
                 Why Southern Cross
               </h2>
               <p className="text-xl text-slate-600 max-w-3xl mx-auto">
@@ -301,7 +301,7 @@ export default function HomePage() {
         <div className="relative container mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
                 What Does It Cost?
               </h2>
               <p className="text-xl text-slate-600 max-w-3xl mx-auto">
@@ -312,9 +312,9 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-12">
             <ScrollReveal delay={0.1}>
-              <div className="bg-gradient-to-br from-slate-50 to-white p-8 rounded-2xl border-2 border-slate-200 text-center h-full">
+              <div className="bg-gradient-to-br from-cream to-white p-8 rounded-2xl border-2 border-slate-200 text-center h-full">
                 <p className="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-2">Basic</p>
-                <p className="text-4xl font-bold text-slate-900 mb-1">~$15</p>
+                <p className="text-4xl font-bold text-ocean mb-1">~$15</p>
                 <p className="text-slate-600 mb-4">per person / week</p>
                 <p className="text-sm text-slate-700">
                   Core surgical and hospital cover. A solid foundation for any team.
@@ -328,7 +328,7 @@ export default function HomePage() {
                   Most Popular
                 </div>
                 <p className="text-sm font-semibold text-ocean uppercase tracking-wider mb-2">Comprehensive</p>
-                <p className="text-4xl font-bold text-slate-900 mb-1">~$25</p>
+                <p className="text-4xl font-bold text-ocean mb-1">~$25</p>
                 <p className="text-slate-600 mb-4">per person / week</p>
                 <p className="text-sm text-slate-700">
                   Broader cover including specialists, tests, and day-to-day care.
@@ -337,9 +337,9 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.3}>
-              <div className="bg-gradient-to-br from-slate-50 to-white p-8 rounded-2xl border-2 border-slate-200 text-center h-full">
+              <div className="bg-gradient-to-br from-cream to-white p-8 rounded-2xl border-2 border-slate-200 text-center h-full">
                 <p className="text-sm font-semibold text-slate-500 uppercase tracking-wider mb-2">Premium</p>
-                <p className="text-4xl font-bold text-slate-900 mb-1">~$40+</p>
+                <p className="text-4xl font-bold text-ocean mb-1">~$40+</p>
                 <p className="text-slate-600 mb-4">per person / week</p>
                 <p className="text-sm text-slate-700">
                   Full cover with higher limits, optical, dental, and wellness add-ons.
@@ -374,11 +374,11 @@ export default function HomePage() {
       </section>
 
       {/* Southern Cross in Action */}
-      <section id="case-studies" className="relative py-24 bg-gradient-to-br from-slate-50 to-white">
+      <section id="case-studies" className="relative py-24 bg-gradient-to-br from-cream to-white">
         <div className="container mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-12">
-              <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
                 Southern Cross in Action
               </h2>
               <p className="text-xl text-slate-600 max-w-3xl mx-auto">
@@ -393,7 +393,7 @@ export default function HomePage() {
                 <div className="flex items-center gap-3 mb-4">
                   <Building2 className="w-8 h-8 text-ocean" />
                   <div>
-                    <h3 className="text-2xl font-bold text-slate-900">ORIX New Zealand</h3>
+                    <h3 className="text-2xl font-bold text-ocean">ORIX New Zealand</h3>
                     <p className="text-slate-600">Financial Services</p>
                   </div>
                 </div>
@@ -401,7 +401,7 @@ export default function HomePage() {
                   <div className="flex items-center gap-3">
                     <Award className="w-8 h-8 text-yellow-600" />
                     <div>
-                      <p className="font-bold text-slate-900">2025 Wayfinder Award Winner</p>
+                      <p className="font-bold text-ocean">2025 Wayfinder Award Winner</p>
                       <p className="text-sm text-slate-700">Excellence in Workplace Wellbeing</p>
                     </div>
                   </div>
@@ -427,7 +427,7 @@ export default function HomePage() {
                 <div className="flex items-center gap-3 mb-4">
                   <Building2 className="w-8 h-8 text-ocean" />
                   <div>
-                    <h3 className="text-2xl font-bold text-slate-900">Beca</h3>
+                    <h3 className="text-2xl font-bold text-ocean">Beca</h3>
                     <p className="text-slate-600">Engineering &amp; Professional Services</p>
                   </div>
                 </div>
@@ -456,7 +456,7 @@ export default function HomePage() {
                 <div className="flex items-center gap-3 mb-4">
                   <Building2 className="w-8 h-8 text-sky" />
                   <div>
-                    <h3 className="text-2xl font-bold text-slate-900">Ravensdown</h3>
+                    <h3 className="text-2xl font-bold text-ocean">Ravensdown</h3>
                     <p className="text-slate-600">Agriculture &amp; Fertiliser</p>
                   </div>
                 </div>
@@ -489,7 +489,7 @@ export default function HomePage() {
         <div className="container mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
                 How It Works
               </h2>
               <p className="text-xl text-slate-600 max-w-2xl mx-auto">
@@ -500,13 +500,13 @@ export default function HomePage() {
 
           <div className="max-w-5xl mx-auto space-y-8">
             <ScrollReveal delay={0.1}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-ocean/20">
+              <div className="bg-gradient-to-br from-cream to-white rounded-2xl shadow-lg p-8 border-2 border-ocean/20">
                 <div className="flex items-start gap-6">
                   <div className="w-16 h-16 bg-ocean rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">1</span>
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-slate-900 mb-2">Free Consultation</h3>
+                    <h3 className="text-2xl font-bold text-ocean mb-2">Free Consultation</h3>
                     <p className="text-slate-700 leading-relaxed">
                       We learn about your workforce, budget, and goals. No obligation, no pressure — just a clear picture of your options.
                     </p>
@@ -520,13 +520,13 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.15}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-moss/20">
+              <div className="bg-gradient-to-br from-cream to-white rounded-2xl shadow-lg p-8 border-2 border-moss/20">
                 <div className="flex items-start gap-6">
                   <div className="w-16 h-16 bg-moss rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">2</span>
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-slate-900 mb-2">Tailored Plan Design</h3>
+                    <h3 className="text-2xl font-bold text-ocean mb-2">Tailored Plan Design</h3>
                     <p className="text-slate-700 leading-relaxed">
                       We design a Southern Cross scheme that fits your team — coverage levels, budget, and possible cover for pre-existing conditions.
                     </p>
@@ -540,13 +540,13 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.2}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-sky/20">
+              <div className="bg-gradient-to-br from-cream to-white rounded-2xl shadow-lg p-8 border-2 border-sky/20">
                 <div className="flex items-start gap-6">
                   <div className="w-16 h-16 bg-sky rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">3</span>
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-slate-900 mb-2">Onboarding &amp; Launch</h3>
+                    <h3 className="text-2xl font-bold text-ocean mb-2">Onboarding &amp; Launch</h3>
                     <p className="text-slate-700 leading-relaxed">
                       We handle employee communications and digital enrolment. Your team signs up, and cover begins.
                     </p>
@@ -560,13 +560,13 @@ export default function HomePage() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.25}>
-              <div className="bg-gradient-to-br from-slate-50 to-white rounded-2xl shadow-lg p-8 border-2 border-ocean/20">
+              <div className="bg-gradient-to-br from-cream to-white rounded-2xl shadow-lg p-8 border-2 border-ocean/20">
                 <div className="flex items-start gap-6">
                   <div className="w-16 h-16 bg-ocean rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
                     <span className="text-3xl font-bold text-white">4</span>
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-slate-900 mb-2">Ongoing Support</h3>
+                    <h3 className="text-2xl font-bold text-ocean mb-2">Ongoing Support</h3>
                     <p className="text-slate-700 leading-relaxed">
                       We stay involved — helping with new starters, renewals, and connecting you to BeingWellPlus wellbeing resources.
                     </p>
@@ -597,11 +597,11 @@ export default function HomePage() {
       </section>
 
       {/* FAQ */}
-      <section className="relative py-24 bg-gradient-to-br from-slate-50 to-white">
+      <section className="relative py-24 bg-gradient-to-br from-cream to-white">
         <div className="container mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-16">
-              <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              <h2 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
                 Frequently Asked Questions
               </h2>
             </div>
@@ -610,7 +610,7 @@ export default function HomePage() {
           <div className="max-w-4xl mx-auto space-y-6">
             <ScrollReveal delay={0.1}>
               <div className="bg-white p-8 rounded-2xl border-2 border-slate-200 shadow-sm">
-                <h3 className="text-xl font-bold text-slate-900 mb-3">How many employees do we need?</h3>
+                <h3 className="text-xl font-bold text-ocean mb-3">How many employees do we need?</h3>
                 <p className="text-slate-700 leading-relaxed">
                   Minimum 5 full-time employees who join the scheme. This qualifies you for group scheme pricing, which is significantly better than individual rates.
                 </p>
@@ -619,7 +619,7 @@ export default function HomePage() {
 
             <ScrollReveal delay={0.15}>
               <div className="bg-white p-8 rounded-2xl border-2 border-slate-200 shadow-sm">
-                <h3 className="text-xl font-bold text-slate-900 mb-3">What about pre-existing conditions?</h3>
+                <h3 className="text-xl font-bold text-ocean mb-3">What about pre-existing conditions?</h3>
                 <p className="text-slate-700 leading-relaxed">
                   Southern Cross offers possible cover for pre-existing conditions under group schemes — something that&apos;s often excluded on individual policies. We&apos;ll discuss the specifics during your consultation.
                 </p>
@@ -628,7 +628,7 @@ export default function HomePage() {
 
             <ScrollReveal delay={0.2}>
               <div className="bg-white p-8 rounded-2xl border-2 border-slate-200 shadow-sm">
-                <h3 className="text-xl font-bold text-slate-900 mb-3">How much does it cost?</h3>
+                <h3 className="text-xl font-bold text-ocean mb-3">How much does it cost?</h3>
                 <p className="text-slate-700 leading-relaxed">
                   Group scheme pricing varies by team size, age mix, and coverage level. As a rough guide, basic plans start around $15 per person per week. We provide transparent, no-obligation quotes in your free consultation.
                 </p>
@@ -637,7 +637,7 @@ export default function HomePage() {
 
             <ScrollReveal delay={0.25}>
               <div className="bg-white p-8 rounded-2xl border-2 border-ocean/20 shadow-sm">
-                <h3 className="text-xl font-bold text-slate-900 mb-3">Why work with BoostWellbeing instead of going to Southern Cross directly?</h3>
+                <h3 className="text-xl font-bold text-ocean mb-3">Why work with BoostWellbeing instead of going to Southern Cross directly?</h3>
                 <p className="text-slate-700 leading-relaxed">
                   You absolutely can go direct. But most businesses that do end up with a policy nobody uses. We translate insurance into plain language, help you pick the right plan, handle all the employee communications and onboarding, and stay involved so your scheme actually delivers value.
                 </p>

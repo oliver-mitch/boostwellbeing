@@ -17,7 +17,7 @@ function Panel({
 }) {
   return (
     <div className="mt-6 max-w-lg mx-auto bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8 space-y-4 text-center">
-      <h3 className="text-xl font-bold text-slate-900">{heading}</h3>
+      <h3 className="text-xl font-bold text-ocean">{heading}</h3>
       <p className="text-slate-600 leading-relaxed">{body}</p>
       <div className="pt-2">
         <div className="bg-ocean rounded-2xl p-6 space-y-4">
@@ -66,7 +66,7 @@ export default function InsuranceGate() {
               className={`w-full flex items-center justify-between gap-4 px-5 py-4 rounded-xl border-2 font-medium text-left transition-all ${
                 selected === value
                   ? "border-ocean bg-ocean/5 text-ocean"
-                  : "border-slate-200 text-slate-700 hover:border-ocean/40 hover:bg-slate-50"
+                  : "border-slate-200 text-slate-700 hover:border-ocean/40 hover:bg-cream"
               }`}
             >
               <span className="flex items-center gap-3">
