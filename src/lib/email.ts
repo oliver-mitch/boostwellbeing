@@ -22,6 +22,14 @@ const EMAIL_SHELL_STYLE = "font-family: 'Inter', -apple-system, BlinkMacSystemFo
 const CARD_STYLE = 'background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 32px;';
 const BUTTON_STYLE = 'background: #09436E; color: #ffffff; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-size: 16px; font-weight: 600; display: inline-block;';
 
+// Email clients need an absolute URL and can't rely on next/image — the
+// wordmark is artwork, so this raster export replaces the old CSS-faked
+// "<span>Boost</span>Wellbeing" heading in every template below.
+const EMAIL_LOGO_URL = 'https://boostwellbeing.co.nz/brand/logo-email-300.png';
+const EMAIL_LOGO_HEADER = `<div style="text-align: center; margin-bottom: 32px;">
+            <img src="${EMAIL_LOGO_URL}" width="150" height="50" alt="BoostWellbeing" style="display: inline-block; border: 0;" />
+          </div>`;
+
 // Where landing-page lead notifications are sent. Override with LEADS_NOTIFY_EMAIL.
 const LEADS_NOTIFY_EMAIL = process.env.LEADS_NOTIFY_EMAIL || 'oliver@eighty8.co.nz';
 
@@ -52,11 +60,7 @@ export async function sendRetailSavingEmail(
       subject: `Your estimated Southern Cross saving — ${nzd(s.annualSaving)}/year`,
       html: `
         <div style="${EMAIL_SHELL_STYLE}">
-          <div style="text-align: center; margin-bottom: 32px;">
-            <h1 style="color: #09436E; font-size: 24px; margin: 0;">
-              <span style="color: #09436E;">Boost</span>Wellbeing
-            </h1>
-          </div>
+          ${EMAIL_LOGO_HEADER}
           <div style="${CARD_STYLE}">
             <h2 style="color: #09436E; font-size: 20px; margin: 0 0 16px;">Your estimated saving</h2>
             <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 24px;">Hi${name ? ` ${name}` : ''},</p>
@@ -246,11 +250,7 @@ export async function sendPasswordResetEmail(
       subject: 'Reset your BoostWellbeing password',
       html: `
         <div style="${EMAIL_SHELL_STYLE}">
-          <div style="text-align: center; margin-bottom: 32px;">
-            <h1 style="color: #09436E; font-size: 24px; margin: 0;">
-              <span style="color: #09436E;">Boost</span>Wellbeing
-            </h1>
-          </div>
+          ${EMAIL_LOGO_HEADER}
           <div style="${CARD_STYLE}">
             <h2 style="color: #09436E; font-size: 20px; margin: 0 0 16px;">Reset your password</h2>
             <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 16px;">Hi${userName ? ` ${userName}` : ''},</p>
@@ -297,11 +297,7 @@ export async function sendInviteEmail(
       subject: "You've been invited to your BoostWellbeing client portal",
       html: `
         <div style="${EMAIL_SHELL_STYLE}">
-          <div style="text-align: center; margin-bottom: 32px;">
-            <h1 style="color: #09436E; font-size: 24px; margin: 0;">
-              <span style="color: #09436E;">Boost</span>Wellbeing
-            </h1>
-          </div>
+          ${EMAIL_LOGO_HEADER}
           <div style="${CARD_STYLE}">
             <h2 style="color: #09436E; font-size: 20px; margin: 0 0 16px;">You're invited</h2>
             <p style="color: #475569; font-size: 16px; line-height: 1.6; margin: 0 0 16px;">
