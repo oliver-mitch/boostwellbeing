@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, Shield, Users, Award, CheckCircle, Building2, PhoneCall, MessageSquare, Heart } from 'lucide-react';
+import { ArrowRight, Users, CheckCircle, Building2, PhoneCall, MessageSquare, Heart } from 'lucide-react';
 import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { ScrollReveal, AnimatedCounter } from '@/components/ScrollReveal';
@@ -93,22 +93,16 @@ export default function HomePage() {
 
       {/* Hero */}
       <section className="relative py-32 bg-ocean overflow-hidden">
-        <div className="absolute inset-0 -z-0">
-          <video
-            className="w-full h-full object-cover opacity-40"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            poster="/images/hero-fallback.jpg"
-          >
-            <source src="/videos/office-background.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-gradient-to-b from-ocean/60 via-ocean/40 to-ocean/80" />
+        <div className="absolute inset-0 -z-0" aria-hidden="true">
+          <div className="absolute inset-0 opacity-[0.06]" style={{ backgroundImage: 'radial-gradient(circle, #FFFFF4 1px, transparent 1px)', backgroundSize: '28px 28px' }} />
+          <div className="absolute -top-40 -right-40 w-[36rem] h-[36rem] rounded-full bg-sky/20 blur-3xl" />
+          <div className="absolute -bottom-48 -left-32 w-[32rem] h-[32rem] rounded-full bg-moss/15 blur-3xl" />
         </div>
         <div className="relative z-10 container mx-auto px-6">
           <div className="max-w-5xl mx-auto text-center">
+            <p className="text-sm md:text-base font-semibold uppercase tracking-[0.2em] text-moss mb-6">
+              Better Health Starts at Work
+            </p>
             <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight text-white">
               Health Insurance Your Team Will Actually Use
             </h1>
@@ -122,7 +116,7 @@ export default function HomePage() {
                 href="/contact"
                 eventName="cta_click"
                 eventParams={{ label: 'get_free_consultation', section: 'hero' }}
-                className="group inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
+                className="group inline-flex items-center gap-2 bg-moss hover:bg-white text-ocean px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
               >
                 Get Your Free Consultation
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -223,6 +217,42 @@ export default function HomePage() {
                 </div>
               </ScrollReveal>
             </div>
+
+            {/* Founders strip — backs the "you get Oliver or Ashley directly" claim */}
+            <ScrollReveal delay={0.2}>
+              <div className="mt-12 grid md:grid-cols-2 gap-6">
+                {[
+                  {
+                    initials: 'OM',
+                    name: 'Oliver Mitch',
+                    line: '25+ years in sales and business development. The one who makes insurance make sense.',
+                    accent: 'bg-ocean',
+                  },
+                  {
+                    initials: 'AG',
+                    name: 'Ashley Griffiths',
+                    line: '10+ years in health and employee-benefit insurance. The one who knows the fine print.',
+                    accent: 'bg-moss',
+                  },
+                ].map((founder) => (
+                  <div key={founder.name} className="flex items-center gap-5 bg-cream rounded-2xl border border-slate-200 p-6">
+                    <div className={`w-16 h-16 shrink-0 rounded-full ${founder.accent} text-white flex items-center justify-center text-xl font-bold`}>
+                      {founder.initials}
+                    </div>
+                    <div>
+                      <p className="font-bold text-ocean text-lg">{founder.name}</p>
+                      <p className="text-sm text-slate-600">Co-Founder</p>
+                      <p className="text-slate-700 mt-1 text-sm leading-relaxed">{founder.line}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <p className="text-center mt-6">
+                <Link href="/about" className="inline-flex items-center gap-1 text-sky hover:text-sky-dark font-semibold">
+                  More about us <ArrowRight className="w-4 h-4" />
+                </Link>
+              </p>
+            </ScrollReveal>
           </div>
         </div>
       </section>
@@ -364,7 +394,7 @@ export default function HomePage() {
               href="/group-health#calculator"
               eventName="cta_click"
               eventParams={{ label: 'try_cost_estimator', section: 'pricing' }}
-              className="inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-8 py-4 rounded-lg font-semibold transition-all"
+              className="inline-flex items-center gap-2 bg-ocean hover:bg-ocean-light text-white px-8 py-4 rounded-lg font-semibold transition-all"
             >
               Try the Cost Estimator
               <ArrowRight className="w-5 h-5" />
@@ -373,114 +403,84 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Southern Cross in Action */}
+      {/* What a scheme looks like — worked example + Southern Cross social proof */}
       <section id="case-studies" className="relative py-24 bg-gradient-to-br from-cream to-white">
         <div className="container mx-auto px-6">
           <ScrollReveal>
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-bold text-ocean mb-4">
-                Southern Cross in Action
+                What a Scheme Actually Looks Like
               </h2>
               <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-                Real businesses, real outcomes — powered by Southern Cross workplace schemes
+                A worked example for a typical 40-person business — so you can picture it before we talk
               </p>
             </div>
           </ScrollReveal>
 
-          <div className="grid md:grid-cols-3 gap-8 max-w-7xl mx-auto mb-12">
-            <ScrollReveal delay={0.1}>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-ocean/20 h-full">
-                <div className="flex items-center gap-3 mb-4">
-                  <Building2 className="w-8 h-8 text-ocean" />
-                  <div>
-                    <h3 className="text-2xl font-bold text-ocean">ORIX New Zealand</h3>
-                    <p className="text-slate-600">Financial Services</p>
-                  </div>
-                </div>
-                <div className="bg-gradient-to-r from-yellow-50 to-yellow-100 p-4 rounded-xl border border-yellow-200 mb-4">
-                  <div className="flex items-center gap-3">
-                    <Award className="w-8 h-8 text-yellow-600" />
+          <ScrollReveal delay={0.1}>
+            <div className="max-w-5xl mx-auto bg-white rounded-2xl shadow-lg border-2 border-ocean/20 overflow-hidden">
+              <div className="grid lg:grid-cols-5">
+                <div className="lg:col-span-2 bg-ocean text-white p-8 lg:p-10">
+                  <p className="text-sm font-semibold uppercase tracking-wider text-moss mb-3">Example</p>
+                  <h3 className="text-2xl font-bold mb-4">40 staff, Comprehensive cover</h3>
+                  <p className="text-white/85 leading-relaxed mb-6">
+                    A professional-services firm wants cover its people will actually use — specialists, tests and day-to-day care, not just hospital.
+                  </p>
+                  <div className="space-y-3">
                     <div>
-                      <p className="font-bold text-ocean">2025 Wayfinder Award Winner</p>
-                      <p className="text-sm text-slate-700">Excellence in Workplace Wellbeing</p>
+                      <p className="text-3xl font-bold">~$1,000</p>
+                      <p className="text-sm text-white/75">per week for the whole team (~$25 per person)</p>
+                    </div>
+                    <div>
+                      <p className="text-3xl font-bold">~$52k</p>
+                      <p className="text-sm text-white/75">per year, plus FBT — we walk you through the numbers</p>
                     </div>
                   </div>
                 </div>
-                <p className="text-slate-700 leading-relaxed mb-4">
-                  ORIX NZ designed a comprehensive wellbeing scheme with Southern Cross that won national recognition.
-                </p>
-                <div className="space-y-2">
-                  <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
-                    <span className="text-slate-700">90 staff across four offices covered</span>
+                <div className="lg:col-span-3 p-8 lg:p-10">
+                  <p className="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-4">What the team gets</p>
+                  <div className="space-y-3 mb-8">
+                    {[
+                      'Specialist consultations and diagnostic tests without the public waiting list',
+                      'Surgical and hospital cover, with pre-existing conditions considered under the group scheme',
+                      'Optional family add-ons employees can pay for themselves at group rates',
+                      'Digital enrolment, and Oliver or Ashley on the phone when someone has a claim question',
+                    ].map((item) => (
+                      <div key={item} className="flex items-start gap-3">
+                        <CheckCircle className="w-5 h-5 text-moss mt-0.5 flex-shrink-0" />
+                        <span className="text-slate-700">{item}</span>
+                      </div>
+                    ))}
                   </div>
-                  <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
-                    <span className="text-slate-700">Improved engagement and lower turnover</span>
-                  </div>
+                  <p className="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-3">Why employers do it</p>
+                  <p className="text-slate-700 leading-relaxed">
+                    Attracting and keeping good people, and a visible signal that you invest in them — the kind of benefit staff don&apos;t give up lightly when a competitor comes calling.
+                  </p>
                 </div>
               </div>
-            </ScrollReveal>
+            </div>
+          </ScrollReveal>
 
-            <ScrollReveal delay={0.2}>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-moss/20 h-full">
-                <div className="flex items-center gap-3 mb-4">
-                  <Building2 className="w-8 h-8 text-ocean" />
+          <ScrollReveal delay={0.2}>
+            <div className="max-w-5xl mx-auto mt-8 grid sm:grid-cols-3 gap-4">
+              {[
+                { name: 'ORIX New Zealand', note: '2025 Wayfinder Award for workplace wellbeing' },
+                { name: 'Beca', note: 'Comprehensive cover for staff and families' },
+                { name: 'Ravensdown', note: '600+ employees, fully subsidised' },
+              ].map((client) => (
+                <div key={client.name} className="flex items-center gap-3 bg-white rounded-xl border border-slate-200 px-5 py-4">
+                  <Building2 className="w-6 h-6 text-ocean shrink-0" />
                   <div>
-                    <h3 className="text-2xl font-bold text-ocean">Beca</h3>
-                    <p className="text-slate-600">Engineering &amp; Professional Services</p>
+                    <p className="font-semibold text-ocean">{client.name}</p>
+                    <p className="text-xs text-slate-600">{client.note}</p>
                   </div>
                 </div>
-                <div className="bg-moss/5 p-4 rounded-lg mb-4">
-                  <p className="text-2xl font-bold text-ocean mb-1">&ldquo;A true partner&rdquo;</p>
-                  <p className="text-sm text-slate-700">— Chloe Stewart Tyson</p>
-                </div>
-                <p className="text-slate-700 leading-relaxed mb-4">
-                  NZ&apos;s largest professional services consultancy provides comprehensive health coverage for employees and families.
-                </p>
-                <div className="space-y-2">
-                  <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
-                    <span className="text-slate-700">Immediate specialist care when needed</span>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-ocean mt-1 flex-shrink-0" />
-                    <span className="text-slate-700">Improved talent attraction and loyalty</span>
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal delay={0.3}>
-              <div className="bg-white p-8 rounded-2xl shadow-lg border-2 border-sky/20 h-full">
-                <div className="flex items-center gap-3 mb-4">
-                  <Building2 className="w-8 h-8 text-sky" />
-                  <div>
-                    <h3 className="text-2xl font-bold text-ocean">Ravensdown</h3>
-                    <p className="text-slate-600">Agriculture &amp; Fertiliser</p>
-                  </div>
-                </div>
-                <div className="bg-sky/5 p-4 rounded-lg mb-4">
-                  <p className="text-2xl font-bold text-sky mb-1">600+ employees</p>
-                  <p className="text-sm text-slate-700">Fully subsidised coverage including families</p>
-                </div>
-                <div className="space-y-2">
-                  <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-sky mt-1 flex-shrink-0" />
-                    <span className="text-slate-700">Strong retention in competitive market</span>
-                  </div>
-                  <div className="flex items-start gap-2">
-                    <CheckCircle className="w-5 h-5 text-sky mt-1 flex-shrink-0" />
-                    <span className="text-slate-700">&ldquo;A benefit you don&apos;t give up lightly&rdquo; — Tracey Paterson, GM HR</span>
-                  </div>
-                </div>
-              </div>
-            </ScrollReveal>
-          </div>
-
-          <p className="text-sm text-slate-500 text-center italic">
-            These are Southern Cross clients. BoostWellbeing is a new advisory — we&apos;re building our own client stories and would love yours to be among them.
-          </p>
+              ))}
+            </div>
+            <p className="text-xs text-slate-500 text-center mt-4">
+              Southern Cross workplace scheme clients, shown as examples of the cover we advise on. Example pricing is indicative only, based on Southern Cross workplace scheme rates effective January 2026; final pricing confirmed by underwriting.
+            </p>
+          </ScrollReveal>
         </div>
       </section>
 
@@ -586,7 +586,7 @@ export default function HomePage() {
                 href="/contact"
                 eventName="cta_click"
                 eventParams={{ label: 'get_free_consultation', section: 'how_it_works' }}
-                className="inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-xl transition-all"
+                className="inline-flex items-center gap-2 bg-ocean hover:bg-ocean-light text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-xl transition-all"
               >
                 Get Your Free Consultation
                 <PhoneCall className="w-5 h-5" />

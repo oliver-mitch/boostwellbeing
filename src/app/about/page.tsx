@@ -17,20 +17,11 @@ export default function AboutPage() {
     <div className="min-h-screen">
       <SiteNav variant="dark" />
 
-      {/* Hero Section with Video Background */}
+      {/* Hero Section */}
       <section className="relative py-20 bg-ocean overflow-hidden">
-        <div className="absolute inset-0 -z-0">
-          <video
-            className="w-full h-full object-cover opacity-40"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-          >
-            <source src="/videos/office-background.mp4" type="video/mp4" />
-          </video>
-          <div className="absolute inset-0 bg-gradient-to-b from-ocean/60 via-ocean/40 to-ocean/80" />
+        <div className="absolute inset-0 -z-0" aria-hidden="true">
+          <div className="absolute inset-0 opacity-[0.06]" style={{ backgroundImage: 'radial-gradient(circle, #FFFFF4 1px, transparent 1px)', backgroundSize: '28px 28px' }} />
+          <div className="absolute -top-40 -right-40 w-[36rem] h-[36rem] rounded-full bg-sky/20 blur-3xl" />
         </div>
         <div className="relative z-10 container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center mb-16">
@@ -148,7 +139,7 @@ export default function AboutPage() {
               href="/contact"
               eventName="cta_click"
               eventParams={{ label: 'get_free_consultation', section: 'about_page' }}
-              className="inline-flex items-center gap-2 bg-ocean hover:bg-moss text-white px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
+              className="inline-flex items-center gap-2 bg-moss hover:bg-white text-ocean px-10 py-5 rounded-lg font-semibold text-lg hover:shadow-2xl transition-all"
             >
               Get Your Free Consultation
               <ArrowRight className="w-5 h-5" />

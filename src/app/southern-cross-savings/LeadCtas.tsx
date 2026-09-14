@@ -146,7 +146,7 @@ function LeadModal({ kind, onClose }: { kind: LeadType; onClose: () => void }) {
             <button
               onClick={submit}
               disabled={status === "loading"}
-              className="w-full mt-5 py-3 bg-ocean hover:bg-moss text-white font-semibold rounded-xl transition-colors disabled:opacity-70 flex items-center justify-center gap-2"
+              className="w-full mt-5 py-3 bg-ocean hover:bg-ocean-light text-white font-semibold rounded-xl transition-colors disabled:opacity-70 flex items-center justify-center gap-2"
             >
               {status === "loading" ? <Loader2 className="w-4 h-4 animate-spin" /> : null}
               {cfg.cta}
@@ -195,7 +195,7 @@ export default function LeadCtas() {
         </button>
         <button
           onClick={openStarted}
-          className="inline-flex items-center justify-center gap-2 bg-moss hover:bg-moss-dark text-white font-semibold px-7 py-3.5 rounded-xl transition-colors shadow-lg"
+          className="inline-flex items-center justify-center gap-2 bg-moss hover:bg-ocean-light-dark text-white font-semibold px-7 py-3.5 rounded-xl transition-colors shadow-lg"
         >
           Get started
           <ArrowRight className="w-4 h-4" />

@@ -184,7 +184,7 @@ export default function AdminPage() {
               </div>
               <button
                 onClick={() => setShowInviteForm(!showInviteForm)}
-                className="flex items-center gap-2 bg-ocean text-white px-4 py-2 rounded-lg hover:bg-moss transition-colors"
+                className="flex items-center gap-2 bg-ocean text-white px-4 py-2 rounded-lg hover:bg-ocean-light transition-colors"
               >
                 <Plus className="w-4 h-4" />
                 Create Invite
@@ -211,7 +211,7 @@ export default function AdminPage() {
                   />
                 </div>
                 <div className="flex gap-2">
-                  <button onClick={createInvite} className="bg-ocean text-white px-4 py-2 rounded-lg hover:bg-moss">
+                  <button onClick={createInvite} className="bg-ocean text-white px-4 py-2 rounded-lg hover:bg-ocean-light">
                     Send Invitation
                   </button>
                   <button onClick={() => setShowInviteForm(false)} className="bg-slate-200 text-slate-700 px-4 py-2 rounded-lg hover:bg-slate-300">

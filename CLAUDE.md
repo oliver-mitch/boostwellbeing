@@ -79,4 +79,5 @@ Read the full spec before making any changes. Follow phases in order (1 → 6). 
 - **Font:** Inter throughout — no other fonts permitted
 - **Spelling:** UK English (authorised, organised, colour, etc.)
 - **Insurer:** Southern Cross Health Society is the ONLY insurer — never reference others
-- **Repo:** C:\Users\olive\Dropbox (Personal) (Old)\My PC (DESKTOP-ABR8J8J)\Documents\GitHub\boostwellbeing\
+- **Repo:** `/Users/ollie/Code/boostwellbeing/boostwellbeing` (Mac). Brand source assets: `/Users/ollie/Code/BW ASSETS` (read-only; web copies live in `public/brand/`)
+- **Buttons:** never put white text on Moss — Moss buttons use `text-ocean`; Ocean buttons hover to `ocean-light`, not Moss

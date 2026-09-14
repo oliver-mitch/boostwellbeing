@@ -66,11 +66,11 @@
 
   /* Button styles */
   .btn-primary {
-    @apply px-6 py-3 bg-ocean text-white font-semibold rounded-lg hover:bg-moss transition-colors shadow-lg;
+    @apply px-6 py-3 bg-ocean text-white font-semibold rounded-lg hover:bg-ocean-light transition-colors shadow-lg;
   }
 
   .btn-secondary {
-    @apply px-6 py-3 bg-moss text-white font-semibold rounded-lg hover:bg-moss-dark transition-colors shadow-lg;
+    @apply px-6 py-3 bg-moss text-ocean font-semibold rounded-lg hover:bg-moss-dark transition-colors shadow-lg;
   }
 
   .btn-accent {

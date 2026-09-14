@@ -310,7 +310,7 @@ export default function SavingsCalculator() {
           <button
             onClick={fetchQuote}
             disabled={loading}
-            className="w-full py-3.5 bg-moss hover:bg-moss-dark text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl disabled:opacity-70 flex items-center justify-center gap-2"
+            className="w-full py-3.5 bg-moss hover:bg-ocean-light-dark text-white font-semibold rounded-xl transition-all shadow-lg hover:shadow-xl disabled:opacity-70 flex items-center justify-center gap-2"
           >
             {loading ? (
               <>
@@ -401,7 +401,7 @@ export default function SavingsCalculator() {
                       <button
                         onClick={sendSaving}
                         disabled={savingStatus === "loading"}
-                        className="inline-flex items-center justify-center gap-1.5 bg-ocean hover:bg-moss text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors disabled:opacity-70 whitespace-nowrap"
+                        className="inline-flex items-center justify-center gap-1.5 bg-ocean hover:bg-ocean-light text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors disabled:opacity-70 whitespace-nowrap"
                       >
                         {savingStatus === "loading" ? <Loader2 className="w-4 h-4 animate-spin" /> : <Mail className="w-4 h-4" />}
                         Send me my saving

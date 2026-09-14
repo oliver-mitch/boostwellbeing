@@ -115,7 +115,7 @@ function RegisterForm() {
             <p className="text-slate-600 mb-4">
               Your account has been created. You&apos;ll be redirected to the login page shortly.
             </p>
-            <Link href="/portal/login" className="inline-block bg-ocean text-white px-6 py-2 rounded-lg hover:bg-moss">
+            <Link href="/portal/login" className="inline-block bg-ocean text-white px-6 py-2 rounded-lg hover:bg-ocean-light">
               Go to Login
             </Link>
           </div>
@@ -236,7 +236,7 @@ function RegisterForm() {
 
             <button
               type="submit" disabled={submitting}
-              className="w-full bg-ocean hover:bg-moss text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
+              className="w-full bg-ocean hover:bg-ocean-light text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
             >
               {submitting ? 'Creating Account...' : 'Create Account'}
             </button>
