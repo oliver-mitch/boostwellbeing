@@ -108,8 +108,8 @@ function RegisterForm() {
       <div className="min-h-screen bg-gradient-to-br from-ocean to-ocean-dark flex items-center justify-center p-6">
         <div className="w-full max-w-md">
           <div className="bg-white rounded-2xl shadow-2xl p-8 text-center">
-            <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-              <Shield className="w-8 h-8 text-green-600" />
+            <div className="w-16 h-16 bg-moss/15 rounded-full flex items-center justify-center mx-auto mb-4">
+              <Shield className="w-8 h-8 text-moss-dark" />
             </div>
             <h2 className="text-2xl font-bold text-ocean mb-2">Account Created</h2>
             <p className="text-slate-600 mb-4">
@@ -153,8 +153,8 @@ function RegisterForm() {
         </div>
 
         <div className="bg-white rounded-2xl shadow-2xl p-8">
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
-            <p className="text-sm text-blue-800">
+          <div className="bg-ocean/5 border border-ocean/20 rounded-lg p-4 mb-6">
+            <p className="text-sm text-ocean">
               <strong>Invitation for:</strong><br />
               {inviteData?.email}<br />
               {inviteData?.company_name && <span className="text-ocean">{inviteData.company_name}</span>}

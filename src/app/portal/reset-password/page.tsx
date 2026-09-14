@@ -83,8 +83,8 @@ function ResetPasswordForm() {
         <div className="bg-white rounded-2xl shadow-2xl p-8">
           {success ? (
             <div className="text-center py-8">
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <CheckCircle className="w-8 h-8 text-green-600" />
+              <div className="w-16 h-16 bg-moss/15 rounded-full flex items-center justify-center mx-auto mb-4">
+                <CheckCircle className="w-8 h-8 text-moss-dark" />
               </div>
               <h3 className="text-xl font-bold text-ocean mb-3">Password Reset Successful!</h3>
               <p className="text-slate-600 leading-relaxed mb-6">
@@ -105,7 +105,7 @@ function ResetPasswordForm() {
                     type="password"
                     value={newPassword}
                     onChange={(e) => setNewPassword(e.target.value)}
-                    className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                    className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-ocean focus:border-transparent"
                     placeholder="••••••••"
                     required
                     minLength={8}
@@ -125,7 +125,7 @@ function ResetPasswordForm() {
                     type="password"
                     value={confirmPassword}
                     onChange={(e) => setConfirmPassword(e.target.value)}
-                    className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                    className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-ocean focus:border-transparent"
                     placeholder="••••••••"
                     required
                   />
@@ -141,7 +141,7 @@ function ResetPasswordForm() {
               <button
                 type="submit"
                 disabled={loading || !token}
-                className="w-full bg-gradient-to-r from-blue-500 to-green-500 text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
+                className="w-full bg-gradient-to-r from-ocean to-ocean-light text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
               >
                 {loading ? 'Resetting Password...' : 'Reset Password'}
               </button>

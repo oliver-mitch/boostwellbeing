@@ -31,8 +31,8 @@ export default function PlanSelector({
             onClick={() => onPlanSelect(plan.code)}
             className={`w-full text-left p-4 rounded-lg border-2 transition-all ${
               selectedPlan === plan.code
-                ? 'border-blue-500 bg-blue-50'
-                : 'border-gray-200 hover:border-blue-300 bg-white'
+                ? 'border-ocean bg-ocean/5'
+                : 'border-gray-200 hover:border-ocean/40 bg-white'
             }`}
           >
             <div className="flex items-start justify-between">
@@ -40,7 +40,7 @@ export default function PlanSelector({
                 <div className="flex items-center gap-2">
                   <h3 className="font-semibold text-lg text-gray-800">{plan.name}</h3>
                   {selectedPlan === plan.code && (
-                    <Check className="w-5 h-5 text-blue-500" />
+                    <Check className="w-5 h-5 text-ocean" />
                   )}
                 </div>
                 <p className="text-sm text-gray-600 mt-1">{plan.description}</p>
@@ -74,8 +74,8 @@ export default function PlanSelector({
                   onClick={() => onModuleToggle(module.code)}
                   className={`w-full text-left p-4 rounded-lg border-2 transition-all ${
                     isSelected
-                      ? 'border-green-500 bg-green-50'
-                      : 'border-gray-200 hover:border-green-300 bg-white'
+                      ? 'border-moss bg-moss/10'
+                      : 'border-gray-200 hover:border-moss bg-white'
                   }`}
                 >
                   <div className="flex items-start justify-between">
@@ -83,7 +83,7 @@ export default function PlanSelector({
                       <div className="flex items-center gap-2">
                         <h4 className="font-semibold text-gray-800">{module.name}</h4>
                         {isSelected && (
-                          <Check className="w-4 h-4 text-green-500" />
+                          <Check className="w-4 h-4 text-moss-dark" />
                         )}
                       </div>
                       <p className="text-sm text-gray-600 mt-1">{module.description}</p>
@@ -106,10 +106,10 @@ export default function PlanSelector({
 
       {/* Info Banner */}
       {selectedPlan && (
-        <div className="mt-6 p-4 bg-blue-50 border border-blue-200 rounded-lg">
+        <div className="mt-6 p-4 bg-ocean/5 border border-ocean/20 rounded-lg">
           <div className="flex items-start gap-2">
-            <Info className="w-5 h-5 text-blue-500 flex-shrink-0 mt-0.5" />
-            <div className="text-sm text-blue-800">
+            <Info className="w-5 h-5 text-ocean flex-shrink-0 mt-0.5" />
+            <div className="text-sm text-ocean">
               <p className="font-semibold mb-1">Plan Information</p>
               <p>
                 This is an employee subsidized plan. Your employer contributes to the base rate,

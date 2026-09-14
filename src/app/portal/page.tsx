@@ -22,7 +22,7 @@ export default function PortalPage() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-cream to-slate-100 flex items-center justify-center">
         <div className="text-center">
-          <div className="w-16 h-16 border-4 border-blue-600 border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
+          <div className="w-16 h-16 border-4 border-ocean border-t-transparent rounded-full animate-spin mx-auto mb-4"></div>
           <p className="text-slate-600">Loading...</p>
         </div>
       </div>
@@ -74,8 +74,8 @@ export default function PortalPage() {
 
           <div className="grid md:grid-cols-2 gap-6">
             {/* Plan Selector Card */}
-            <div className="bg-white rounded-2xl shadow-lg border-2 border-blue-100 p-8 hover:shadow-xl transition-shadow">
-              <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg">
+            <div className="bg-white rounded-2xl shadow-lg border-2 border-ocean/15 p-8 hover:shadow-xl transition-shadow">
+              <div className="w-16 h-16 bg-gradient-to-br from-ocean to-ocean-dark rounded-2xl flex items-center justify-center mb-6 shadow-lg">
                 <Heart className="w-8 h-8 text-white" />
               </div>
               <h2 className="text-2xl font-bold text-ocean mb-3">
@@ -86,15 +86,15 @@ export default function PortalPage() {
               </p>
               <Link
                 href="/portal/plan-selector"
-                className="block w-full text-center bg-gradient-to-r from-blue-500 to-green-500 text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all"
+                className="block w-full text-center bg-gradient-to-r from-ocean to-ocean-light text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all"
               >
                 Launch Plan Selector
               </Link>
             </div>
 
             {/* Resources Card */}
-            <div className="bg-white rounded-2xl shadow-lg border-2 border-green-100 p-8 hover:shadow-xl transition-shadow">
-              <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg">
+            <div className="bg-white rounded-2xl shadow-lg border-2 border-moss/20 p-8 hover:shadow-xl transition-shadow">
+              <div className="w-16 h-16 bg-gradient-to-br from-moss to-moss-dark rounded-2xl flex items-center justify-center mb-6 shadow-lg">
                 <Shield className="w-8 h-8 text-white" />
               </div>
               <h2 className="text-2xl font-bold text-ocean mb-3">
@@ -127,7 +127,7 @@ export default function PortalPage() {
           </div>
 
           {/* Features Banner */}
-          <div className="mt-12 bg-gradient-to-r from-blue-50 to-green-50 border-2 border-blue-200 rounded-2xl p-8">
+          <div className="mt-12 bg-gradient-to-r from-cream to-white border-2 border-ocean/20 rounded-2xl p-8">
             <h3 className="text-xl font-bold text-ocean mb-3">
               Your Portal Features
             </h3>
@@ -136,19 +136,19 @@ export default function PortalPage() {
             </p>
             <ul className="space-y-2 text-slate-700">
               <li className="flex items-start gap-2">
-                <span className="text-green-600 font-bold">✓</span>
+                <span className="text-moss-dark font-bold">✓</span>
                 <span>Interactive plan comparison and selection</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-green-600 font-bold">✓</span>
+                <span className="text-moss-dark font-bold">✓</span>
                 <span>Family member management with individual coverage options</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-green-600 font-bold">✓</span>
+                <span className="text-moss-dark font-bold">✓</span>
                 <span>Real-time cost calculations based on age and coverage</span>
               </li>
               <li className="flex items-start gap-2">
-                <span className="text-green-600 font-bold">✓</span>
+                <span className="text-moss-dark font-bold">✓</span>
                 <span>Optional add-on modules for customised coverage</span>
               </li>
             </ul>

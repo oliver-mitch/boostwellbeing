@@ -78,7 +78,7 @@ export default function PlanSelectorPage() {
     return (
       <div className="min-h-screen flex items-center justify-center bg-gray-50">
         <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500 mx-auto mb-4"></div>
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-ocean mx-auto mb-4"></div>
           <p className="text-gray-600">Loading...</p>
         </div>
       </div>
@@ -280,7 +280,7 @@ export default function PlanSelectorPage() {
           <h2 className="text-xl font-bold text-gray-800 mb-4">How It Works</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div>
-              <div className="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center font-bold mb-3">
+              <div className="w-10 h-10 bg-ocean/10 text-sky-dark rounded-full flex items-center justify-center font-bold mb-3">
                 1
               </div>
               <h3 className="font-semibold text-gray-800 mb-2">Select Your Plan</h3>
@@ -289,7 +289,7 @@ export default function PlanSelectorPage() {
               </p>
             </div>
             <div>
-              <div className="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center font-bold mb-3">
+              <div className="w-10 h-10 bg-ocean/10 text-sky-dark rounded-full flex items-center justify-center font-bold mb-3">
                 2
               </div>
               <h3 className="font-semibold text-gray-800 mb-2">Add Family Members</h3>
@@ -298,7 +298,7 @@ export default function PlanSelectorPage() {
               </p>
             </div>
             <div>
-              <div className="w-10 h-10 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center font-bold mb-3">
+              <div className="w-10 h-10 bg-ocean/10 text-sky-dark rounded-full flex items-center justify-center font-bold mb-3">
                 3
               </div>
               <h3 className="font-semibold text-gray-800 mb-2">Customise Modules</h3>
@@ -318,8 +318,8 @@ export default function PlanSelectorPage() {
           disabled={isSaving}
           className={`flex items-center gap-2 px-6 py-3 rounded-full shadow-lg transition-all ${
             saveSuccess
-              ? 'bg-green-500 text-white'
-              : 'bg-blue-500 text-white hover:bg-blue-600'
+              ? 'bg-moss/100 text-white'
+              : 'bg-ocean/50 text-white hover:bg-ocean-light'
           } ${isSaving ? 'opacity-50 cursor-not-allowed' : ''}`}
           title="Save current plan"
         >
@@ -387,7 +387,7 @@ export default function PlanSelectorPage() {
                   {savedPlans.map((plan) => (
                     <div
                       key={plan.id}
-                      className="p-4 border border-gray-200 rounded-lg hover:border-blue-300 transition-colors"
+                      className="p-4 border border-gray-200 rounded-lg hover:border-ocean/40 transition-colors"
                     >
                       <div className="flex items-start justify-between">
                         <div className="flex-1">
@@ -403,7 +403,7 @@ export default function PlanSelectorPage() {
                           <button
                             onClick={() => handleLoadPlan(plan.id)}
                             disabled={isLoading}
-                            className="px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors disabled:opacity-50"
+                            className="px-4 py-2 bg-ocean/50 text-white rounded-lg hover:bg-ocean-light transition-colors disabled:opacity-50"
                           >
                             Load
                           </button>

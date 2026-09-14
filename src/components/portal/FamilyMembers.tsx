@@ -26,7 +26,7 @@ export default function FamilyMembers({
         <h2 className="text-2xl font-bold text-gray-800">Family Members</h2>
         <button
           onClick={onAddMember}
-          className="flex items-center gap-2 px-4 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors"
+          className="flex items-center gap-2 px-4 py-2 bg-ocean/50 text-white rounded-lg hover:bg-ocean-light transition-colors"
         >
           <Plus className="w-4 h-4" />
           Add Member
@@ -43,16 +43,16 @@ export default function FamilyMembers({
               onClick={() => onMemberSelect(member.id)}
               className={`p-4 rounded-lg border-2 cursor-pointer transition-all ${
                 isActive
-                  ? 'border-blue-500 bg-blue-50'
-                  : 'border-gray-200 hover:border-blue-300 bg-white'
+                  ? 'border-ocean bg-ocean/5'
+                  : 'border-gray-200 hover:border-ocean/40 bg-white'
               }`}
             >
               <div className="flex items-start gap-3">
-                <div className={`p-2 rounded-lg ${isActive ? 'bg-blue-100' : 'bg-gray-100'}`}>
+                <div className={`p-2 rounded-lg ${isActive ? 'bg-ocean/10' : 'bg-gray-100'}`}>
                   {member.isEmployee ? (
-                    <User className={`w-5 h-5 ${isActive ? 'text-blue-600' : 'text-gray-600'}`} />
+                    <User className={`w-5 h-5 ${isActive ? 'text-sky-dark' : 'text-gray-600'}`} />
                   ) : (
-                    <Users className={`w-5 h-5 ${isActive ? 'text-blue-600' : 'text-gray-600'}`} />
+                    <Users className={`w-5 h-5 ${isActive ? 'text-sky-dark' : 'text-gray-600'}`} />
                   )}
                 </div>
 
@@ -63,11 +63,11 @@ export default function FamilyMembers({
                       value={member.name}
                       onChange={(e) => onUpdateMember(member.id, { name: e.target.value })}
                       onClick={(e) => e.stopPropagation()}
-                      className="text-lg font-semibold bg-transparent border-b-2 border-transparent hover:border-gray-300 focus:border-blue-500 focus:outline-none transition-colors"
+                      className="text-lg font-semibold bg-transparent border-b-2 border-transparent hover:border-gray-300 focus:border-ocean focus:outline-none transition-colors"
                       placeholder="Member name"
                     />
                     {member.isEmployee && (
-                      <span className="px-2 py-1 text-xs font-semibold bg-green-100 text-green-800 rounded">
+                      <span className="px-2 py-1 text-xs font-semibold bg-moss/15 text-ocean rounded">
                         EMPLOYEE
                       </span>
                     )}
@@ -85,7 +85,7 @@ export default function FamilyMembers({
                         onClick={(e) => e.stopPropagation()}
                         min="0"
                         max="120"
-                        className="w-16 px-2 py-1 text-sm border border-gray-300 rounded focus:border-blue-500 focus:outline-none"
+                        className="w-16 px-2 py-1 text-sm border border-gray-300 rounded focus:border-ocean focus:outline-none"
                       />
                     </div>
 
@@ -97,7 +97,7 @@ export default function FamilyMembers({
                           onUpdateMember(member.id, { isEmployee: e.target.value === 'employee' })
                         }
                         onClick={(e) => e.stopPropagation()}
-                        className="px-2 py-1 text-sm border border-gray-300 rounded focus:border-blue-500 focus:outline-none"
+                        className="px-2 py-1 text-sm border border-gray-300 rounded focus:border-ocean focus:outline-none"
                       >
                         <option value="employee">Employee</option>
                         <option value="dependent">Family Member</option>

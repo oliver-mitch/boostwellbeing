@@ -116,13 +116,13 @@ export default function CostSummary({ selectedPlan, members }: CostSummaryProps)
       <h2 className="text-2xl font-bold mb-6 text-gray-800">Cost Summary</h2>
 
       {/* Total Cost */}
-      <div className="bg-gradient-to-br from-blue-500 to-blue-600 rounded-lg p-6 text-white mb-6">
+      <div className="bg-gradient-to-br from-ocean to-ocean-dark rounded-lg p-6 text-white mb-6">
         <div className="mb-4">
-          <p className="text-blue-100 text-sm mb-1">Monthly Premium</p>
+          <p className="text-white/80 text-sm mb-1">Monthly Premium</p>
           <p className="text-4xl font-bold">${totalMonthlyCost.toFixed(2)}</p>
         </div>
-        <div className="pt-4 border-t border-blue-400">
-          <p className="text-blue-100 text-sm mb-1">Annual Premium</p>
+        <div className="pt-4 border-t border-ocean/40">
+          <p className="text-white/80 text-sm mb-1">Annual Premium</p>
           <p className="text-2xl font-semibold">${totalAnnualCost.toFixed(2)}</p>
         </div>
       </div>
@@ -136,7 +136,7 @@ export default function CostSummary({ selectedPlan, members }: CostSummaryProps)
               key={mc.member.id}
               className={`p-3 rounded-lg border ${
                 mc.isFree
-                  ? 'border-green-300 bg-green-50'
+                  ? 'border-moss/40 bg-moss/10'
                   : 'border-gray-200 bg-gray-50'
               }`}
             >
@@ -147,7 +147,7 @@ export default function CostSummary({ selectedPlan, members }: CostSummaryProps)
                     Age {mc.member.age} • {mc.member.isEmployee ? 'Employee' : 'Family Member'}
                   </p>
                 </div>
-                <p className={`font-bold ${mc.isFree ? 'text-green-600' : 'text-gray-800'}`}>
+                <p className={`font-bold ${mc.isFree ? 'text-moss-dark' : 'text-gray-800'}`}>
                   {mc.isFree ? 'FREE' : `$${mc.monthlyCost.toFixed(2)}`}
                 </p>
               </div>
@@ -179,10 +179,10 @@ export default function CostSummary({ selectedPlan, members }: CostSummaryProps)
 
       {/* Info Banners */}
       {hasFreeMember && (
-        <div className="mb-4 p-3 bg-green-50 border border-green-200 rounded-lg">
+        <div className="mb-4 p-3 bg-moss/10 border border-moss/30 rounded-lg">
           <div className="flex items-start gap-2">
-            <Info className="w-4 h-4 text-green-600 flex-shrink-0 mt-0.5" />
-            <p className="text-sm text-green-800">
+            <Info className="w-4 h-4 text-moss-dark flex-shrink-0 mt-0.5" />
+            <p className="text-sm text-ocean">
               <strong>3rd+ Child Free:</strong> The 3rd and subsequent children are covered at no
               additional cost.
             </p>
@@ -202,10 +202,10 @@ export default function CostSummary({ selectedPlan, members }: CostSummaryProps)
         </div>
       )}
 
-      <div className="p-3 bg-blue-50 border border-blue-200 rounded-lg">
+      <div className="p-3 bg-ocean/5 border border-ocean/20 rounded-lg">
         <div className="flex items-start gap-2">
-          <Info className="w-4 h-4 text-blue-600 flex-shrink-0 mt-0.5" />
-          <p className="text-sm text-blue-800">
+          <Info className="w-4 h-4 text-sky-dark flex-shrink-0 mt-0.5" />
+          <p className="text-sm text-ocean">
             Premiums are calculated based on age and plan selection. Rates effective January 1, 2026.
           </p>
         </div>

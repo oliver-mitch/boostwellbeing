@@ -170,9 +170,9 @@ export default function AdminPage() {
             </div>
           )}
           {success && (
-            <div className="mb-6 bg-green-50 border border-green-200 text-green-700 px-4 py-3 rounded-lg break-words">
+            <div className="mb-6 bg-moss/10 border border-moss/30 text-ocean px-4 py-3 rounded-lg break-words">
               {success}
-              <button onClick={() => setSuccess('')} className="float-right text-green-600 hover:text-green-800">×</button>
+              <button onClick={() => setSuccess('')} className="float-right text-moss-dark hover:text-ocean">×</button>
             </div>
           )}
 
@@ -192,7 +192,7 @@ export default function AdminPage() {
             </div>
 
             {showInviteForm && (
-              <div className="bg-blue-50 p-6 rounded-lg mb-6">
+              <div className="bg-ocean/5 p-6 rounded-lg mb-6">
                 <h3 className="font-semibold mb-4">New Client Invitation</h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                   <input
@@ -248,7 +248,7 @@ export default function AdminPage() {
                           <td className="py-3 px-4">{invite.company_name || '-'}</td>
                           <td className="py-3 px-4">
                             <span className={`px-2 py-1 rounded-full text-xs font-medium ${
-                              invite.used ? 'bg-green-100 text-green-700'
+                              invite.used ? 'bg-moss/15 text-ocean'
                                 : expired ? 'bg-red-100 text-red-700'
                                 : 'bg-yellow-100 text-yellow-700'
                             }`}>
@@ -263,10 +263,10 @@ export default function AdminPage() {
                               {!invite.used && (
                                 <button
                                   onClick={() => copyInviteLink(invite.token)}
-                                  className="p-2 text-ocean hover:bg-blue-50 rounded"
+                                  className="p-2 text-ocean hover:bg-ocean/5 rounded"
                                   title="Copy invite link"
                                 >
-                                  {copiedToken === invite.token ? <CheckCircle className="w-4 h-4 text-green-600" /> : <Copy className="w-4 h-4" />}
+                                  {copiedToken === invite.token ? <CheckCircle className="w-4 h-4 text-moss-dark" /> : <Copy className="w-4 h-4" />}
                                 </button>
                               )}
                               <button onClick={() => deleteInvite(invite.id)} className="p-2 text-red-600 hover:bg-red-50 rounded" title="Delete invite">
@@ -285,7 +285,7 @@ export default function AdminPage() {
 
           <div className="bg-white rounded-2xl shadow-lg border border-slate-200 p-8">
             <div className="flex items-center gap-2 mb-6">
-              <Users className="w-6 h-6 text-green-600" />
+              <Users className="w-6 h-6 text-moss-dark" />
               <h2 className="text-2xl font-bold text-ocean">Registered Users</h2>
             </div>
             <div className="overflow-x-auto">
@@ -314,7 +314,7 @@ export default function AdminPage() {
                         <td className="py-3 px-4">{user.company_name || '-'}</td>
                         <td className="py-3 px-4">
                           <span className={`px-2 py-1 rounded-full text-xs font-medium ${
-                            user.is_admin ? 'bg-purple-100 text-purple-700' : 'bg-blue-100 text-blue-700'
+                            user.is_admin ? 'bg-sky/15 text-ocean' : 'bg-ocean/10 text-ocean'
                           }`}>
                             {user.is_admin ? 'Admin' : 'Client'}
                           </span>

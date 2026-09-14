@@ -62,7 +62,7 @@ export default function LoginPage() {
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-ocean focus:border-transparent"
                   placeholder="you@company.com"
                   required
                 />
@@ -80,7 +80,7 @@ export default function LoginPage() {
                   type="password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                  className="w-full pl-10 pr-4 py-3 border border-slate-300 rounded-lg focus:ring-2 focus:ring-ocean focus:border-transparent"
                   placeholder="••••••••"
                   required
                 />
@@ -94,7 +94,7 @@ export default function LoginPage() {
             )}
 
             <div className="flex items-center justify-end">
-              <Link href="/portal/forgot-password" className="text-sm text-blue-600 hover:text-blue-700 font-medium">
+              <Link href="/portal/forgot-password" className="text-sm text-sky-dark hover:text-ocean font-medium">
                 Forgot password?
               </Link>
             </div>
@@ -102,7 +102,7 @@ export default function LoginPage() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-gradient-to-r from-blue-500 to-green-500 text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
+              className="w-full bg-gradient-to-r from-ocean to-ocean-light text-white py-3 rounded-lg font-semibold hover:shadow-xl transition-all disabled:opacity-50"
             >
               {loading ? 'Signing in...' : 'Sign In'}
             </button>
