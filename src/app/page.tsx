@@ -104,7 +104,7 @@ export default function HomePage() {
               Better Health Starts at Work
             </p>
             <h1 className="text-5xl md:text-7xl font-bold mb-8 leading-tight text-white">
-              Health Insurance Your Team Will Actually Use
+              Workplace health cover that works
             </h1>
 
             <p className="text-xl md:text-2xl mb-12 text-white/90 leading-relaxed max-w-4xl mx-auto">
